@@ -8,16 +8,16 @@
    "say": "In the American West, rival towns fought to be the seat of their county."
   },
   {
-   "say": "Two towns. One hall each."
+   "say": "Twelve years go by in five minutes."
   },
   {
-   "say": "You have five minutes."
+   "say": "Stop to think, and you lose ground."
   }
  ],
  "cards": [
-  "Mark your lots",
-  "Build your town",
-  "Take their last hall"
+  "Think fast",
+  "Build faster",
+  "Every second counts"
  ],
  "art": [
   "../county-seat/art/hero-11.png",
@@ -29,5 +29,26 @@
  "music": {
   "file": "take1.mp3"
  },
- "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "sub": "Real-time strategy for the Atari 2600",
+ "play": {
+  "steps": "steps.txt",
+  "skip": 235,
+  "seconds": 105,
+  "keep": 28
+ },
+ "moments": [
+  8,
+  14,
+  20,
+  26,
+  45,
+  60,
+  70,
+  78,
+  84,
+  88,
+  92
+ ],
+ "hit": 97.5
 }

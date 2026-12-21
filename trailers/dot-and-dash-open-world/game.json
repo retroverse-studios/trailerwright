@@ -2,37 +2,33 @@
  "title": "Dot & Dash\nThe Open World",
  "maker": "RetroVerse Studios",
  "address": "dot-and-dash.retroverse.studio",
- "rom": "../dot-and-dash/site/open-world.bin",
+ "rom": "build/roms/open-world-wire.bin",
  "story": [
   {
-   "say": "The same firm, in a town big enough to get lost in."
+   "say": "Two clerks once laid a private wire under this town."
   },
   {
-   "say": "Sixty rooms. Four districts."
+   "say": "Then they bricked up every door."
   },
   {
-   "say": "One shift, from morning to night."
+   "say": "What they left down there is still waiting."
   }
  ],
  "cards": [
   "Drive the van",
-  "Buy the lorry",
-  "Beat the clock"
+  "Follow the wire",
+  "Three ways to end it"
  ],
  "art": [
   {
-   "file": "../dot-and-dash/art/hero.png",
-   "focus": [
-    0.2,
-    0.5
-   ],
-   "width": 0.75
+   "paint": "A town at night cut away to show what is under it. Above, a small yellow delivery van crosses a wet street between coloured houses. Below the street, a long dark brick tunnel with one glowing copper wire running along its roof. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
   },
   {
-   "paint": "A rainy town at night seen from above, a small yellow delivery van crossing between coloured blocks of houses, wet streets shining. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+   "paint": "Two people in long 1930s coats, seen from behind, laying the last bricks across an old doorway in a brick tunnel, a single oil lamp on the ground, a copper wire disappearing through the wall. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
   },
   {
-   "paint": "A courier's scooter, van and lorry lined up outside a small depot at dawn. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+   "paint": "A huge shut iron door with heavy rivets at the end of a dark brick tunnel, lit by the headlights of a small plain unmarked yellow van seen from behind, one glowing copper wire running along the roof of the tunnel and into the wall above the door. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no signs, no text, no letters, no logos.",
+   "seed": 7
   }
  ],
  "music": {
@@ -42,21 +38,26 @@
  "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
  "say_title": "Dot and Dash. The Open World",
  "moments": [
-  9.5,
+  10.5,
+  16.9,
+  28.4,
+  30.5,
+  34,
+  26.5,
+  39,
   13,
-  18,
-  22,
-  27,
-  69.5,
-  45,
-  11,
-  24,
-  52,
-  71
+  24.5,
+  41,
+  43.9
  ],
- "hit": 67.6,
+ "hit": 45.02,
  "play": {
-  "steps": "_150 F6 _120 F6 _120 F6 _120",
-  "wander": "LRUD"
- }
+  "steps": "steps.txt",
+  "seconds": 50
+ },
+ "lines": 198,
+ "focus": [
+  1.0,
+  1.0
+ ]
 }

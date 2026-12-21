@@ -15,9 +15,9 @@
   }
  ],
  "cards": [
-  "Sing",
-  "Play",
-  "Every verse"
+  "Sing along",
+  "Then play it",
+  "Hit every note"
  ],
  "art": [
   {
@@ -34,5 +34,28 @@
   "genre": "cinematic orchestral uplifting choral trailer",
   "about": "epic movie trailer score about people singing together at Christmas. Opens very quiet: one child's voice humming, then a second"
  },
- "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "play": {
+  "steps": "steps.txt",
+  "left": "A",
+  "seconds": 79
+ },
+ "moments": [
+  9,
+  14,
+  32,
+  36,
+  45,
+  50,
+  55,
+  60,
+  18,
+  64,
+  40
+ ],
+ "hit": 73.4,
+ "focus": [
+  0.5,
+  0.0
+ ]
 }

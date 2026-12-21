@@ -27,7 +27,7 @@ W, H = (960, 540) if DRAFT else (1920, 1080)
 K = H / 1080
 FONT = "/System/Library/Fonts/Supplemental/Copperplate.ttc"
 GOLD, PALE = (244, 196, 98), (236, 226, 208)
-LINES = 192                                   # TV lines shown of each game picture
+LINES = 192                                   # TV lines shown of each game picture, unless the shot says otherwise
 
 
 SHADE = Image.fromarray((np.clip((np.linspace(0, 1, H)[:, None] - 0.5) / 0.35, 0, 1) * np.full((1, W), 190)).astype(np.uint8))
@@ -97,7 +97,7 @@ def clip_frames(shot, n):
     w, h = meta["width"], meta["height"]
     raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{shot['from']:.4f}", "-i", B / "clips" / f"{shot['clip']}.mkv",
                           "-frames:v", str(n + 1), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
-    film = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)[:, :LINES]
+    film = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)[:, :shot.get("lines", LINES)]
     if meta.get("halves") and len(film) > 1:         # half the picture on each frame: join them, as a television's glow does
         film = np.concatenate([np.maximum(film[:-1], film[1:]), np.maximum(film[-2:-1], film[-1:])])
     return film
@@ -125,8 +125,8 @@ def render(job):
             small = Image.fromarray(film[min(f, len(film) - 1)])
             back = small.resize((20, 12), Image.BOX).resize((W, H), Image.BICUBIC).point(lambda v: v * 0.38)
             pw = H * 4 // 3
-            tall = small.resize((1440, LINES * 6), Image.NEAREST)
-            game = tall.resize((pw, H), Image.BILINEAR, box=window(p, zoom, focus, 1440, LINES * 6))
+            tall = small.resize((1440, small.height * 6), Image.NEAREST)
+            game = tall.resize((pw, H), Image.BILINEAR, box=window(p, zoom, focus, 1440, small.height * 6))
             back.paste(game, ((W - pw) // 2, 0))
             frame = back
         elif "art" in shot:

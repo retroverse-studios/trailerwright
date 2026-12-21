@@ -13,6 +13,9 @@ changed are remade. In it:
     play                       direct the robot: {"steps": "_60 F6 (R40 F6)*3", "wander": "LRF", "seconds": 75}. Hold
                                U D L R (stick), F (fire), S (Select), X (Reset) or _ (nothing) for so many frames.
                                "skip": 60 keeps the title, then jumps ahead to that many seconds
+                               ("keep": 28 keeps the first 28 seconds instead of just the title).
+                               "steps": "steps.txt" reads them from a file beside this one (tools/plans writes those),
+                               and "left": "A" sets the left difficulty switch
     story                      three lines: "say" is spoken (and shown, unless there is a "show")
     cards                      three short cards, spoken and shown
     art                        three pictures, as a path, or {"file", "focus": [x, y], "width": 0 to 1} for a part of one,
@@ -21,6 +24,9 @@ changed are remade. In it:
     voice                      a voice on the Voicebox server
     music                      {"file": "take1.mp3"} from build/music/GAME, or {"genre", "about"} to compose one
     credit                     what generative AI models made, for the last card
+    focus                      which part of the game's picture to keep when it is cut to a wide screen: [0.5, 1.0] is the
+                               bottom, [0.5, 0.0] the top
+    lines                      how many TV lines tall the game's picture is, if it draws below line 192
     moments, hit, opening      times in seconds in the robot's play, to choose the gameplay yourself
 """
 import hashlib, json, os, pathlib, shutil, subprocess, sys
@@ -47,6 +53,8 @@ def stale(mark, *what):
 
 def play(name, g):
     out, rom, how = B / "clips" / name, (ROOT / g["rom"]).resolve(), g.get("play", {})
+    if how.get("steps", "").endswith(".txt"):
+        how = {**how, "steps": " ".join((ROOT / "trailers" / name / how["steps"]).read_text().split())}
     done = stale(out / ".made", hashlib.sha256(rom.read_bytes()).hexdigest(), g.get("cart"), g.get("seed", 1), how, (ROOT / "app/play.js").read_text(), (ROOT / "tools/robot.mjs").read_text())
     if done:
         run("node", B / "robot.mjs", rom, out, "--seed", g.get("seed", 1), *(["--cart", g["cart"]] if g.get("cart") else []),
@@ -156,10 +164,10 @@ def cut(name, g, meta, score):
     hit, opening = g.get("hit", meta["marks"]["hit"]), g.get("opening", 0.5)
     show = [s.get("show", s["say"].rstrip(".")).upper() for s in g["story"]]
     film, S = f"{name}/play", []
-    low = [0.5, 1.0]
+    low = g.get("focus", [0.5, 1.0])
 
     def clip(at, start, **k):
-        S.append({"at": at, "clip": film, "from": round(start, 4), "focus": low, "sound": 0.4, "zoom": [1.0, 1.08], **k})
+        S.append({"at": at, "clip": film, "from": round(start, 4), "focus": low, "sound": 0.4, "zoom": [1.0, 1.08], **({"lines": g["lines"]} if "lines" in g else {}), **k})
 
     def still(at, n, words, **k):
         S.append({"at": at, "art": f"{name}/{n}", "over": words, "caption": True, "size": 66, "y": 0.79, **k})

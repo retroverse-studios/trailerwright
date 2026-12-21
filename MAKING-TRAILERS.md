@@ -1,0 +1,138 @@
+# Making the trailers
+
+How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. The other 33 follow the formula below and are made by one command.
+
+## In short
+
+```bash
+python3 tools/make.py county-seat            # makes build/county-seat.mp4 and county-seat.vtt
+make watch                                   # every finished trailer on one page
+```
+
+Each game has one file, `trailers/GAME/game.json`. It holds the words, the pictures, the music and the directions for the gameplay. Change it and run the command again. Only the parts that changed are made again.
+
+| To change | Do this |
+| --- | --- |
+| The words | Edit `story` (three lines) or `cards` (three short ones). Only the changed lines are voiced again |
+| The voice, once | `python3 tools/make.py county-seat --voice bm_lewis` |
+| The voice, for good | Add `"voice": "bm_lewis"` to the game's file |
+| A picture | Point `art` at another file, or change the description in `paint`. The same description with another `"seed"` gives another try |
+| The music | `python3 tools/make.py county-seat --new music`, or change `about` |
+| The gameplay | `--moments` makes a sheet of the play with times under it. Put the times you like in `moments`, and the big one in `hit` |
+| How it is played | `play`: directions for the robot. See Gameplay below |
+
+A small, quick version comes from adding `--draft`.
+
+## The formula
+
+Every trailer lasts 52.5 seconds and is cut to the same clock. The music's biggest hit is moved to land at 41.25 seconds.
+
+| Seconds | What is on screen | What is said |
+| --- | --- | --- |
+| 0 | RETROVERSE STUDIOS PRESENTS | |
+| 2.5 | The cartridge's own title screen | |
+| 7.5 | Picture 1 | Story line 1, the setting |
+| 12.5 | The game, quietly | |
+| 15 | Picture 2 | Story line 2 |
+| 18.75 | Picture 3 | Story line 3, the trouble |
+| 22.5 | Card 1 | Two or three words |
+| 23.75 | The game | |
+| 26.25 | Card 2 | Two or three words |
+| 27.5 | The game, two shots | |
+| 30 | Card 3 | Two to five words |
+| 31.25 | The game, three shots, then four very short ones | |
+| 37.5 | One long shot closing in | |
+| 41.25 | The big moment | |
+| 42.5 | The title, over picture 1 | The game's name |
+| 47.5 | Play it now in your browser, the address, the credits | |
+
+## The words
+
+- They come from the game's own manual, page or story. Nothing is promised that the cartridge does not do.
+- Three story lines: where we are, what happened, what is at stake. A line has to be said in the time it has: about five seconds for the first, three for the others.
+- The cards are what the player does. Short words are best, because a card is up for 1.25 seconds.
+- Say why a rule matters, not only what it is. County Seat first said "You have five minutes," which sounds like a limit. It now says "Twelve years go by in five minutes. Stop to think, and you lose ground," because the point is that the game does not wait for you.
+- A secret is hinted at and not given away. The Dot & Dash open-world trailer stops at the shut door.
+- `sub` changes the line under the title. County Seat's is "Real-time strategy for the Atari 2600".
+
+## The voice
+
+| Setting | Value |
+| --- | --- |
+| Where | A Voicebox server of our own. Its address and key are read from the environment or `.env`, which git ignores |
+| Voice | `am_adam` for every trailer, on the server's `kokoro` engine |
+| Pitch | Played at 86% speed, which lowers it by about two and a half semitones, then sped up 4% |
+| Tone | Low end up 6 dB at 130 Hz, high end up 2 dB above 4.5 kHz, compressed 4 to 1 |
+| Room | Three echoes, at 55, 110 and 190 thousandths of a second |
+| Loudness | Each line is brought to −15 LUFS |
+
+The treatment matters more than the voice. Without it `am_adam` sounds like a radio announcer. It is one line, `BIG`, at the top of [`tools/voice.py`](tools/voice.py). To use another engine on the server, change `"engine"` in the same file, and every trailer is voiced again the next time it is made.
+
+A name that reads badly aloud can be spelled another way for the voice: `"say_title": "Dot and Dash"`.
+
+## The music
+
+| Setting | Value |
+| --- | --- |
+| Made with | [Canturía](https://github.com/michael-borck/canturia), using its `stable-audio` engine (`MUSIC_ENGINE` changes it) |
+| Length | 56 seconds, with no singing |
+| Asked for | `genre`, such as "cinematic orchestral deep sea trailer", and `about`, which says how it opens |
+| Added to every one | "Low drums join and build. Then huge orchestral hits, choir and brass at full power, ending on one final massive hit that rings out" |
+
+It is never the music from the cartridge. The program looks for the biggest rise after 36 seconds and slides the music so that it lands on the big moment. `"hit"` inside `music` sets that by hand when it picks the wrong one. If the music starts late or dies away before the last card, its own quiet opening is played again under the gap.
+
+## The pictures
+
+Three for each game. About half the games had paintings already, and those are used first. The rest are painted by [Limn](https://github.com/michael-borck/limn) at 1344 by 768 from the description in the game's file. Every description ends with the same words, so the trailers look like one family:
+
+> Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.
+
+Look at every picture before using it. Things that went wrong: a rotary telephone in 1879, a television in 1871, and a yellow van that came out with something like a real courier firm's badge on it.
+
+## Gameplay
+
+The footage is always the cartridge running in an emulator. Nothing in it is generated. There are three ways to play it:
+
+1. **The robot by itself.** It tries the title's choices, starts the game, then wanders and fires. This was enough for about 18 of the games.
+2. **The robot with directions.** `"play": {"steps": "_120 F6 _90 (R40 F6)*3", "wander": "LRF"}`. U, D, L and R are the stick, F is fire, S is Select, X is Reset and _ is nothing, each with a number of frames. There are 60 frames in a second.
+3. **A planned run.** For games that need to be played well, a small program in [`tools/plans/`](tools/plans/) plays the game first and writes down what it pressed, in `trailers/GAME/steps.txt`. `make plans` runs them all.
+
+| Plan | How it plays |
+| --- | --- |
+| County Seat | The game's own computer player takes the first stick against the cartridge's rival, for the whole five minutes. Three players were tried at the same level. The one used stayed close to the rival all the way, and won by 41 people to 38 |
+| Two Voices | It watches the screen. When a bar comes down to the line it points the stick at that lane and presses fire. It hits 97 notes out of 97 |
+| Dot & Dash, the open world | It drives by the van's place in the console's memory: some streets, the chapel, the hidden door, and the passage as far as the shut door |
+
+Some cartridges are not quite the ones on the games' pages. `make roms` builds them from the same source:
+
+| Trailer | The difference |
+| --- | --- |
+| Keepers: Junction, Paddock, Roadside, Island, Airfield | They start with a busy board |
+| Dot & Dash, the open world | Every clue has already been heard, so the hidden door is there from the start, and the van is not stopped by cars or people |
+
+Other settings: `skip` and `keep` leave out the middle of a long game, `"left": "A"` sets the left difficulty switch (Two Voices needs it for three lanes), `focus` chooses the part of the picture to keep, and `lines` shows a game that draws lower on the screen than most.
+
+## The mix
+
+The voice pushes the music down while it speaks. The game's own sound is kept, quietly, and comes up at the big moment. Low booms sit under the first card, the big moment and the title, with wind under the opening. The whole mix is brought to −15 LUFS with one steady gain, so the quiet parts stay quiet. The film is 1920 by 1080 at 60 frames a second.
+
+## Checking one
+
+1. `--moments` first: is the game being played, and is there something to see?
+2. Look at stills from the finished film. Are words in the game cut off at the edge? Is the big moment worth it?
+3. The length, the size and the loudness every two and a half seconds are measured by program.
+4. Listen to it. No program here can tell whether a word is said oddly.
+
+## Notes on the games
+
+| Trailer | Notes |
+| --- | --- |
+| Last Spur | Has its own play script and shot list in `trailers/last-spur/`, and its own music |
+| Wake Diver, County Seat, Piton | The first three made with the formula. Their music is a chosen take, `take1.mp3`, so `--new music` does nothing until `music` is changed to a `genre` and an `about` |
+| Phosphor Deep | Follows a route found by that game's own test program, from the first floor to the dragon |
+| Keepers: Arcade | Starts empty and buys four machines |
+| Hands-on labs | A tour of the rooms: seven each in AI and Algorithms, four in Security |
+| Dot & Dash | The arcade game and the open world have a trailer each. The old wire is only in the open world, so only that trailer hints at it |
+| Two Voices | One trailer for the series, filmed on the Christmas cartridge that is on its page |
+
+Not made: Stella's Journey and Stella Was Aware, which are not finished; Twenty-Seven Fields and Mind the Walls, which are patches of other people's games so far; and Spell Caster.

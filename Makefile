@@ -22,7 +22,16 @@ roms:
 	cd ../keepers/games/04-roadside && dasm src/road.asm -Isrc -I../../shared -f3 -DDEMO=1 -o../../../trailerwright/build/roms/04-roadside.bin
 	cd ../keepers/games/05-island && dasm src/island.asm -Isrc -I../../shared -f3 -DDEMO=1 -o../../../trailerwright/build/roms/05-island.bin
 	cd ../keepers/games/06-airfield && dasm src/field.asm -Isrc -I../../shared -f3 -DDEMO=1 -o../../../trailerwright/build/roms/06-airfield.bin
+# The open world with every clue heard, so the hidden door is there. Its own Makefile calls this testwire.
+	cd ../dot-and-dash/open-world && dasm src/openworld.asm -Ibuild -Isrc -I$$(dirname $$(dirname $$(readlink -f $$(which dasm))))/machines/atari2600 -f3 -v0 -DTESTWIRE=1 -o../../trailerwright/build/roms/open-world-wire.bin
+# Play the games that need playing well, and write down what was pressed. County Seat takes about five minutes.
+BUNDLE = npx esbuild --bundle --platform=node --format=esm --log-level=warning --outdir=build/plans --out-extension:.js=.mjs '--banner:js=import{createRequire}from"module";const require=createRequire(import.meta.url);'
+plans: node_modules
+	$(BUNDLE) tools/plans/two-voices.mjs tools/plans/dot-and-dash-open-world.mjs
+	node build/plans/two-voices.mjs ../two-voices/site/two-voices-christmas.bin > build/plans/two-voices.txt && mv build/plans/two-voices.txt trailers/two-voices/steps.txt
+	node build/plans/dot-and-dash-open-world.mjs build/roms/open-world-wire.bin > build/plans/open-world.txt && mv build/plans/open-world.txt trailers/dot-and-dash-open-world/steps.txt
+	python3 -B tools/plans/county-seat.py bank normal > build/plans/county-seat.txt && mv build/plans/county-seat.txt trailers/county-seat/steps.txt
 # One page with every trailer that has been made, to watch in a browser.
 watch:
 	python3 tools/watch.py && open build/watch.html
-.PHONY: roms watch trailer draft record voice
+.PHONY: roms plans watch trailer draft record voice

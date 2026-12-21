@@ -39,3 +39,13 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **The rest of the games.** Michael watched the first three and asked for the rest: 30 more, on 2026-12-21. Every game got its own words, music and three pictures. About half the games had paintings already; 45 pictures were painted for the others.
 
 **The robot needed directing.** Left alone it played about 18 games well enough. In the Keepers games it got stuck in menus, in Phosphor Deep it never found the stairs, and in the labs it sat in one room. So a game's file can now hold stage directions: which buttons, for how many frames. Arcade buys four machines, Downclimb takes the ladders, and the labs tour seven rooms each. Keepers already had builds that start with a busy board, made for pictures. Phosphor Deep already had a program that finds a way through its dungeons, so its trailer follows that route from the first floor to the dragon.
+
+**"Overall fantastic."** Michael watched them all and asked for three changes, and for the process to be written down, which is `MAKING-TRAILERS.md`.
+
+**County Seat: why five minutes?** "You have five minutes" sounded like a limit. The point is that it is a real-time strategy game, and thinking too long costs you. So the words became "Twelve years go by in five minutes. Stop to think, and you lose ground." The robot had been a poor mayor, so the game's own computer players were tried on the first stick until two towns came out nearly level. The film now has the empty land, the crowded border, the clock turning red and the last count: 41 people to 38.
+
+**Dot & Dash: what is the town hiding?** He asked for a hint of the endings. The old wire under the town is only in the open world, so that trailer was made again around it: two clerks, a wire, bricked-up doors. It ends on the cartridge's own words, A SHUT DOOR, and says there are three ways to end it without saying what they are.
+
+**Two Voices: show the falling bars.** The first trailer only sang. The emulator had the left difficulty switch at B, which puts every note in one lane, so the switch became a setting. A program that watches the bars and presses fire hit all 97 notes.
+
+**Found on the way.** Dot & Dash draws a few lines lower than the other games, so the open world's street names were cut in half at the bottom, and the arcade game's score at the top. Both are fixed.

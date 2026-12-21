@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making the trailers · Trailerwright</title>
+<meta name="description" content="How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. The other 33 follow…">
+<meta name="theme-color" content="#0b0a0c">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-making-trailers">
+<header class="bar"><div class="wrap">
+  <a class="brand" href="./">Trailerwright</a>
+  <nav><a href="./#example">The example</a><a href="./#models">Your own AI models</a><a href="./#who">Who made this</a><a href="https://github.com/retroverse-studios/trailerwright">GitHub</a></nav>
+</div></header>
+
+<header class="doc-head"><div class="wrap"><h1>Making the trailers</h1></div></header>
+<main class="wrap doc-wrap">
+
+<article class="doc">
+<p>How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. The other 33 follow the formula below and are made by one command.</p>
+<h2 id="in-short">In short</h2>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/make.py county-seat            <span class="co"># makes build/county-seat.mp4 and county-seat.vtt</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> watch                                   <span class="co"># every finished trailer on one page</span></span></code></pre></div>
+<p>Each game has one file, <code>trailers/GAME/game.json</code>. It holds the words, the pictures, the music and the directions for the gameplay. Change it and run the command again. Only the parts that changed are made again.</p>
+<table>
+<thead>
+<tr>
+<th>To change</th>
+<th>Do this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The words</td>
+<td>Edit <code>story</code> (three lines) or <code>cards</code> (three short ones). Only the changed lines are voiced again</td>
+</tr>
+<tr>
+<td>The voice, once</td>
+<td><code>python3 tools/make.py county-seat --voice bm_lewis</code></td>
+</tr>
+<tr>
+<td>The voice, for good</td>
+<td>Add <code>"voice": "bm_lewis"</code> to the game's file</td>
+</tr>
+<tr>
+<td>A picture</td>
+<td>Point <code>art</code> at another file, or change the description in <code>paint</code>. The same description with another <code>"seed"</code> gives another try</td>
+</tr>
+<tr>
+<td>The music</td>
+<td><code>python3 tools/make.py county-seat --new music</code>, or change <code>about</code></td>
+</tr>
+<tr>
+<td>The gameplay</td>
+<td><code>--moments</code> makes a sheet of the play with times under it. Put the times you like in <code>moments</code>, and the big one in <code>hit</code></td>
+</tr>
+<tr>
+<td>How it is played</td>
+<td><code>play</code>: directions for the robot. See Gameplay below</td>
+</tr>
+</tbody>
+</table>
+<p>A small, quick version comes from adding <code>--draft</code>.</p>
+<h2 id="the-formula">The formula</h2>
+<p>Every trailer lasts 52.5 seconds and is cut to the same clock. The music's biggest hit is moved to land at 41.25 seconds.</p>
+<table>
+<thead>
+<tr>
+<th>Seconds</th>
+<th>What is on screen</th>
+<th>What is said</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>RETROVERSE STUDIOS PRESENTS</td>
+<td></td>
+</tr>
+<tr>
+<td>2.5</td>
+<td>The cartridge's own title screen</td>
+<td></td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>Picture 1</td>
+<td>Story line 1, the setting</td>
+</tr>
+<tr>
+<td>12.5</td>
+<td>The game, quietly</td>
+<td></td>
+</tr>
+<tr>
+<td>15</td>
+<td>Picture 2</td>
+<td>Story line 2</td>
+</tr>
+<tr>
+<td>18.75</td>
+<td>Picture 3</td>
+<td>Story line 3, the trouble</td>
+</tr>
+<tr>
+<td>22.5</td>
+<td>Card 1</td>
+<td>Two or three words</td>
+</tr>
+<tr>
+<td>23.75</td>
+<td>The game</td>
+<td></td>
+</tr>
+<tr>
+<td>26.25</td>
+<td>Card 2</td>
+<td>Two or three words</td>
+</tr>
+<tr>
+<td>27.5</td>
+<td>The game, two shots</td>
+<td></td>
+</tr>
+<tr>
+<td>30</td>
+<td>Card 3</td>
+<td>Two to five words</td>
+</tr>
+<tr>
+<td>31.25</td>
+<td>The game, three shots, then four very short ones</td>
+<td></td>
+</tr>
+<tr>
+<td>37.5</td>
+<td>One long shot closing in</td>
+<td></td>
+</tr>
+<tr>
+<td>41.25</td>
+<td>The big moment</td>
+<td></td>
+</tr>
+<tr>
+<td>42.5</td>
+<td>The title, over picture 1</td>
+<td>The game's name</td>
+</tr>
+<tr>
+<td>47.5</td>
+<td>Play it now in your browser, the address, the credits</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-words">The words</h2>
+<ul>
+<li>They come from the game's own manual, page or story. Nothing is promised that the cartridge does not do.</li>
+<li>Three story lines: where we are, what happened, what is at stake. A line has to be said in the time it has: about five seconds for the first, three for the others.</li>
+<li>The cards are what the player does. Short words are best, because a card is up for 1.25 seconds.</li>
+<li>Say why a rule matters, not only what it is. County Seat first said "You have five minutes," which sounds like a limit. It now says "Twelve years go by in five minutes. Stop to think, and you lose ground," because the point is that the game does not wait for you.</li>
+<li>A secret is hinted at and not given away. The Dot &amp; Dash open-world trailer stops at the shut door.</li>
+<li><code>sub</code> changes the line under the title. County Seat's is "Real-time strategy for the Atari 2600".</li>
+</ul>
+<h2 id="the-voice">The voice</h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where</td>
+<td>A Voicebox server of our own. Its address and key are read from the environment or <code>.env</code>, which git ignores</td>
+</tr>
+<tr>
+<td>Voice</td>
+<td><code>am_adam</code> for every trailer, on the server's <code>kokoro</code> engine</td>
+</tr>
+<tr>
+<td>Pitch</td>
+<td>Played at 86% speed, which lowers it by about two and a half semitones, then sped up 4%</td>
+</tr>
+<tr>
+<td>Tone</td>
+<td>Low end up 6 dB at 130 Hz, high end up 2 dB above 4.5 kHz, compressed 4 to 1</td>
+</tr>
+<tr>
+<td>Room</td>
+<td>Three echoes, at 55, 110 and 190 thousandths of a second</td>
+</tr>
+<tr>
+<td>Loudness</td>
+<td>Each line is brought to −15 LUFS</td>
+</tr>
+</tbody>
+</table>
+<p>The treatment matters more than the voice. Without it <code>am_adam</code> sounds like a radio announcer. It is one line, <code>BIG</code>, at the top of <a href="https://github.com/retroverse-studios/trailerwright/blob/main/tools/voice.py"><code>tools/voice.py</code></a>. To use another engine on the server, change <code>"engine"</code> in the same file, and every trailer is voiced again the next time it is made.</p>
+<p>A name that reads badly aloud can be spelled another way for the voice: <code>"say_title": "Dot and Dash"</code>.</p>
+<h2 id="the-music">The music</h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Made with</td>
+<td><a href="https://github.com/michael-borck/canturia">Canturía</a>, using its <code>stable-audio</code> engine (<code>MUSIC_ENGINE</code> changes it)</td>
+</tr>
+<tr>
+<td>Length</td>
+<td>56 seconds, with no singing</td>
+</tr>
+<tr>
+<td>Asked for</td>
+<td><code>genre</code>, such as "cinematic orchestral deep sea trailer", and <code>about</code>, which says how it opens</td>
+</tr>
+<tr>
+<td>Added to every one</td>
+<td>"Low drums join and build. Then huge orchestral hits, choir and brass at full power, ending on one final massive hit that rings out"</td>
+</tr>
+</tbody>
+</table>
+<p>It is never the music from the cartridge. The program looks for the biggest rise after 36 seconds and slides the music so that it lands on the big moment. <code>"hit"</code> inside <code>music</code> sets that by hand when it picks the wrong one. If the music starts late or dies away before the last card, its own quiet opening is played again under the gap.</p>
+<h2 id="the-pictures">The pictures</h2>
+<p>Three for each game. About half the games had paintings already, and those are used first. The rest are painted by <a href="https://github.com/michael-borck/limn">Limn</a> at 1344 by 768 from the description in the game's file. Every description ends with the same words, so the trailers look like one family:</p>
+<blockquote>
+<p>Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.</p>
+</blockquote>
+<p>Look at every picture before using it. Things that went wrong: a rotary telephone in 1879, a television in 1871, and a yellow van that came out with something like a real courier firm's badge on it.</p>
+<h2 id="gameplay">Gameplay</h2>
+<p>The footage is always the cartridge running in an emulator. Nothing in it is generated. There are three ways to play it:</p>
+<ol type="1">
+<li><strong>The robot by itself.</strong> It tries the title's choices, starts the game, then wanders and fires. This was enough for about 18 of the games.</li>
+<li><strong>The robot with directions.</strong> <code>"play": {"steps": "_120 F6 _90 (R40 F6)*3", "wander": "LRF"}</code>. U, D, L and R are the stick, F is fire, S is Select, X is Reset and _ is nothing, each with a number of frames. There are 60 frames in a second.</li>
+<li><strong>A planned run.</strong> For games that need to be played well, a small program in <a href="https://github.com/retroverse-studios/trailerwright/tree/main/tools/plans"><code>tools/plans/</code></a> plays the game first and writes down what it pressed, in <code>trailers/GAME/steps.txt</code>. <code>make plans</code> runs them all.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>How it plays</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>County Seat</td>
+<td>The game's own computer player takes the first stick against the cartridge's rival, for the whole five minutes. Three players were tried at the same level. The one used stayed close to the rival all the way, and won by 41 people to 38</td>
+</tr>
+<tr>
+<td>Two Voices</td>
+<td>It watches the screen. When a bar comes down to the line it points the stick at that lane and presses fire. It hits 97 notes out of 97</td>
+</tr>
+<tr>
+<td>Dot &amp; Dash, the open world</td>
+<td>It drives by the van's place in the console's memory: some streets, the chapel, the hidden door, and the passage as far as the shut door</td>
+</tr>
+</tbody>
+</table>
+<p>Some cartridges are not quite the ones on the games' pages. <code>make roms</code> builds them from the same source:</p>
+<table>
+<thead>
+<tr>
+<th>Trailer</th>
+<th>The difference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Keepers: Junction, Paddock, Roadside, Island, Airfield</td>
+<td>They start with a busy board</td>
+</tr>
+<tr>
+<td>Dot &amp; Dash, the open world</td>
+<td>Every clue has already been heard, so the hidden door is there from the start, and the van is not stopped by cars or people</td>
+</tr>
+</tbody>
+</table>
+<p>Other settings: <code>skip</code> and <code>keep</code> leave out the middle of a long game, <code>"left": "A"</code> sets the left difficulty switch (Two Voices needs it for three lanes), <code>focus</code> chooses the part of the picture to keep, and <code>lines</code> shows a game that draws lower on the screen than most.</p>
+<h2 id="the-mix">The mix</h2>
+<p>The voice pushes the music down while it speaks. The game's own sound is kept, quietly, and comes up at the big moment. Low booms sit under the first card, the big moment and the title, with wind under the opening. The whole mix is brought to −15 LUFS with one steady gain, so the quiet parts stay quiet. The film is 1920 by 1080 at 60 frames a second.</p>
+<h2 id="checking-one">Checking one</h2>
+<ol type="1">
+<li><code>--moments</code> first: is the game being played, and is there something to see?</li>
+<li>Look at stills from the finished film. Are words in the game cut off at the edge? Is the big moment worth it?</li>
+<li>The length, the size and the loudness every two and a half seconds are measured by program.</li>
+<li>Listen to it. No program here can tell whether a word is said oddly.</li>
+</ol>
+<h2 id="notes-on-the-games">Notes on the games</h2>
+<table>
+<thead>
+<tr>
+<th>Trailer</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Last Spur</td>
+<td>Has its own play script and shot list in <code>trailers/last-spur/</code>, and its own music</td>
+</tr>
+<tr>
+<td>Wake Diver, County Seat, Piton</td>
+<td>The first three made with the formula. Their music is a chosen take, <code>take1.mp3</code>, so <code>--new music</code> does nothing until <code>music</code> is changed to a <code>genre</code> and an <code>about</code></td>
+</tr>
+<tr>
+<td>Phosphor Deep</td>
+<td>Follows a route found by that game's own test program, from the first floor to the dragon</td>
+</tr>
+<tr>
+<td>Keepers: Arcade</td>
+<td>Starts empty and buys four machines</td>
+</tr>
+<tr>
+<td>Hands-on labs</td>
+<td>A tour of the rooms: seven each in AI and Algorithms, four in Security</td>
+</tr>
+<tr>
+<td>Dot &amp; Dash</td>
+<td>The arcade game and the open world have a trailer each. The old wire is only in the open world, so only that trailer hints at it</td>
+</tr>
+<tr>
+<td>Two Voices</td>
+<td>One trailer for the series, filmed on the Christmas cartridge that is on its page</td>
+</tr>
+</tbody>
+</table>
+<p>Not made: Stella's Journey and Stella Was Aware, which are not finished; Twenty-Seven Fields and Mind the Walls, which are patches of other people's games so far; and Spell Caster.</p>
+
+</article>
+</main>
+<footer><div class="wrap">
+  <span><a href="https://retroverse.studio/">RetroVerse Studios</a> · <a href="https://2600.retroverse.studio/">More for the 2600</a></span>
+  <span>MIT licence · <a href="licences.txt">Licences of the parts</a> · <a href="ai-use.html">How AI is used</a></span>
+</div></footer>
+</body>
+</html>

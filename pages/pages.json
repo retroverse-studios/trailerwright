@@ -2,6 +2,10 @@
   "repo": "https://github.com/retroverse-studios/trailerwright",
   "pages": [
     {
+      "from": "MAKING-TRAILERS.md",
+      "to": "making-trailers.html"
+    },
+    {
       "from": "AI-USE.md",
       "to": "ai-use.html"
     },

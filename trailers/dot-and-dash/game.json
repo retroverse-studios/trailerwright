@@ -48,5 +48,10 @@
  },
  "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
  "say_title": "Dot and Dash",
- "hit": 47
+ "hit": 47,
+ "lines": 198,
+ "focus": [
+  0.5,
+  0.0
+ ]
 }

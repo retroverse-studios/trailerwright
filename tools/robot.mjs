@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Let the page's own robot play a cartridge, and keep the whole film.
-//   node tools/robot.mjs ROM OUTDIR [--cart 3E] [--seed 1] [--seconds 75] [--sheet]
+//   node tools/robot.mjs ROM OUTDIR [--cart 3E] [--seed 1] [--seconds 75] [--skip 235] [--keep 5.5] [--left A] [--sheet]
 // Writes OUTDIR/play.mkv, play.wav and play.json, with the moments it would cut from.
 import { spawn, execFileSync } from 'node:child_process';
 import { once } from 'node:events';
@@ -10,11 +10,11 @@ import { makeConsole, palette } from '../app/console.js';
 import { robot, moments, change, flickers } from '../app/play.js';
 
 const argv = process.argv.slice(2), opt = (n, d) => { const i = argv.indexOf('--' + n); return i < 0 ? d : argv.splice(i, 2)[1]; };
-const cart = opt('cart', ''), seed = Number(opt('seed', 1)), seconds = Number(opt('seconds', 75)), steps = opt('steps', ''), wander = opt('wander', ''), skip = Math.round(Number(opt('skip', 0)) * 60), si = argv.indexOf('--sheet'), sheet = si >= 0 && argv.splice(si, 1);
+const cart = opt('cart', ''), seed = Number(opt('seed', 1)), seconds = Number(opt('seconds', 75)), steps = opt('steps', ''), wander = opt('wander', ''), left = opt('left', 'B'), skip = Math.round(Number(opt('skip', 0)) * 60), keep = Math.round(Number(opt('keep', 5.5)) * 60), si = argv.indexOf('--sheet'), sheet = si >= 0 && argv.splice(si, 1);
 const [rom, out] = argv; fs.mkdirSync(out, { recursive: true });
-const con = await makeConsole(new Uint8Array(fs.readFileSync(rom)), cart ? 'bankswitch_' + cart : '', 7), player = robot(seed * 31 + 5, { steps, wander }), frames = [];
+const con = await makeConsole(new Uint8Array(fs.readFileSync(rom)), cart ? 'bankswitch_' + cart : '', 7, left), player = robot(seed * 31 + 5, { steps, wander }), frames = [];
 let moved = 1;
-for (let f = 0; f < skip; f++) { const one = con.frame(player(f, 1)); if (f < 330) frames.push(one); }      // keep the title, then jump ahead
+for (let f = 0; f < skip; f++) { const one = con.frame(player(f, 1)); if (f < keep) frames.push(one); }      // keep the opening, then jump ahead
 for (let f = frames.length; f < seconds * 60; f++) { frames.push(con.frame(player(f, moved))); if (f > 2) moved = change(frames[f].px, frames[f - 2].px); }
 const { width: W, height: H } = con, film = { frames, width: W, height: H, start: 300 }, m = moments(film, palette, seed);
 const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb0', '-s', `${W}x${H}`, '-r', '60', '-i', '-', '-c:v', 'ffv1', '-g', '30', '-pix_fmt', 'bgr0', path.join(out, 'play.mkv')], { stdio: ['pipe', 'inherit', 'inherit'] }), closed = once(ff, 'close');
