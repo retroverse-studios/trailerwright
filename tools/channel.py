@@ -1,6 +1,6 @@
 """Make the pictures for the YouTube channel itself: the banner, the profile picture and the watermark.
 
-    python3 tools/channel.py        writes build/youtube-channel/
+    python3 tools/channel.py        writes build/youtube-channel/, with the channel's description
 
 The banner is 2560 by 1440. YouTube shows all of it only on a television: a computer shows a strip
 across the middle, and a phone shows the middle 1544 by 422, so the name stays inside that.
@@ -18,6 +18,13 @@ PAINT = ("vintage airbrushed 1980s game box art, very wide panorama, desert plai
          "of the picture, deep navy starry sky above fading to a thin band of orange and magenta light at the horizon, dark empty foreground, "
          "calm, rich painted texture, no people, no buildings, no words, no letters")
 SEED = 11
+ABOUT = """New games for the Atari 2600, a console from 1977, with a trailer for one of them each week: Westerns, wreck dives, city building, puzzles and singalongs.
+
+Every game plays free in your browser, and most have a ROM for Stella or a real console:
+https://2600.retroverse.studio/
+
+Made by Michael Borck of RetroVerse Studios in Perth, Australia, with the help of generative AI models. Each game's page says what they did. The play in the trailers is recorded from the games themselves.
+"""
 # Left to right. The two in the middle are the ones a phone shows.
 GAMES = ["cloudbase", "two-voices", "last-spur", "wake-diver", "dot-and-dash-open-world", "piton"]
 AT = {e["game"]: e["thumb"]["at"] for e in json.loads((ROOT / "trailers" / "youtube.json").read_text())}
@@ -102,8 +109,8 @@ def banner():
     lit = both.getbbox()
     assert lit[0] >= SAFE[0] and lit[1] >= SAFE[1] and lit[2] <= SAFE[2] and lit[3] <= SAFE[3], ("words outside the part a phone shows", lit)
     im.save(OUT / "banner.jpg", quality=93, subsampling=0)
-    im.crop((0, SAFE[1], W, SAFE[3])).save(OUT / "banner-on-a-computer.jpg", quality=90)
-    im.crop(SAFE).save(OUT / "banner-on-a-phone.jpg", quality=90)
+    im.crop((0, SAFE[1], W, SAFE[3])).save(OUT / "previews-do-not-upload" / "computer.jpg", quality=90)
+    im.crop(SAFE).save(OUT / "previews-do-not-upload" / "phone.jpg", quality=90)
 
 
 def joystick(size, ground):
@@ -124,8 +131,9 @@ def joystick(size, ground):
 
 
 if __name__ == "__main__":
-    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "previews-do-not-upload").mkdir(parents=True, exist_ok=True)
     banner()
+    (OUT / "description.txt").write_text(ABOUT)
     joystick(832, True).convert("RGB").save(OUT / "profile.png")
     joystick(304, False).save(OUT / "watermark.png")
     for f in ("banner.jpg", "profile.png", "watermark.png"):
