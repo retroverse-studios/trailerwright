@@ -1,6 +1,7 @@
 // Plays a trailer in the hero's place. From retroverse-studios/trailerwright.
 // A link <a data-trailer data-captions="x.vtt" href="x.mp4"><img ...></a> is all a page needs, and
-// without scripts it opens the film by itself.
+// without scripts it opens the film by itself. data-made changes the line under the film, and an element
+// marked data-trailer-stage is the one the film takes the place of.
 (() => {
   const make = (tag, props = {}, ...inside) => { const e = Object.assign(document.createElement(tag), props); e.append(...inside); return e; };
   let shut = null;
@@ -14,7 +15,7 @@
     if (new URL(card.href).origin !== location.origin) film.crossOrigin = 'anonymous';
     film.append(make('source', { src: card.href, type: 'video/mp4' }));
     if (card.dataset.captions) film.append(make('track', { kind: 'captions', src: card.dataset.captions, srclang: 'en', label: 'English' }));
-    const note = make('p', { className: 'rv-made', textContent: 'The gameplay is recorded from the cartridge. The paintings, music and voice were made with generative AI models.' });
+    const note = make('p', { className: 'rv-made', textContent: card.dataset.made || 'The gameplay is recorded from the cartridge. The paintings, music and voice were made with generative AI models.' });
     film.querySelector('source').addEventListener('error', () => { note.replaceChildren('The film did not load. ', make('a', { href: card.href, textContent: 'Open the file' }), '.'); });
     const full = make('button', { type: 'button', textContent: 'Full screen' }), close = make('button', { type: 'button', textContent: 'Close' });
     const bar = make('div', { className: 'rv-bar' }, full, close);

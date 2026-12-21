@@ -9,8 +9,12 @@ a page sits between comments, so running it again changes only that. Nothing is 
 In pages.json: "on" is a hero with a painting, which gets a large play button; "beside" is the element
 in a two-column hero that the card takes the place of, and "keep" how large that element stays under the card (0 drops it, "40%" is a width).
 "top" moves the button down a painting; "first" puts it before the words, for a hero that cannot reorder them on a phone.
+"button" is an element, in a hero's row of buttons, that a "Watch the trailer" button goes after; it takes "class" from
+the page's own buttons, and the film plays in place of the element that starts with "stage".
+"own" is for a page made by a program that writes the button itself: only the files are copied.
+"made" changes the line under the film, for a trailer with no cartridge in it. "url" is the live page, for tools/test-pages.mjs.
 """
-import html, json, pathlib, re, shutil, sys
+import html, json, pathlib, re, shutil, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ALL, W, P = ROOT.parent, ROOT / "build" / "web", ROOT / "tools" / "player"
@@ -29,16 +33,25 @@ def end_of(s, i):
     raise ValueError("no end to " + s[i:i + 60])
 
 
-def card(name, many, on_painting):
+def seconds(name):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", W / f"{name}.mp4"], capture_output=True, text=True, check=True)
+    return round(float(out.stdout))
+
+
+def card(name, many, kind, entry):
     g = json.loads((ROOT / "trailers" / name / "game.json").read_text())
     title = html.escape(g["title"].replace("\n", ": "))
     words = f"{title.split(': ')[-1]}: the trailer" if many else "Watch the trailer"
-    link = f'data-trailer data-captions="trailer/{name}.vtt" href="trailer/{name}.mp4" aria-label="Watch the {title} trailer, 52 seconds"'
+    s = seconds(name)
+    made = f' data-made="{html.escape(entry["made"])}"' if "made" in entry else ""
+    link = f'data-trailer data-captions="trailer/{name}.vtt" href="trailer/{name}.mp4"{made} aria-label="Watch the {title} trailer, {s} seconds"'
     play = '<span class="rv-play" aria-hidden="true"></span>'
-    if on_painting:
-        return f'<a class="rv-go" data-poster="trailer/{name}.jpg" {link}>{play}<span class="rv-words">{words} <span>0:52</span></span></a>'
+    if kind == "button":
+        return f'<a class="{entry["class"]}" data-poster="trailer/{name}.jpg" {link}>{words} <span class="rv-time">0:{s}</span></a>'
+    if kind == "on":
+        return f'<a class="rv-go" data-poster="trailer/{name}.jpg" {link}>{play}<span class="rv-words">{words} <span>0:{s}</span></span></a>'
     return (f'<a class="rv-card" {link}><img src="trailer/{name}.jpg" width="1280" height="720" alt="">'
-            f'{play}<span class="rv-label"><span>{words}</span><span>0:52</span></span></a>')
+            f'{play}<span class="rv-label"><span>{words}</span><span>0:{s}</span></span></a>')
 
 
 def place(entry):
@@ -53,13 +66,22 @@ def place(entry):
                 print(f"  not made yet: {n}.{ext}")
     for f in ("player.css", "player.js"):
         shutil.copyfile(P / f, out / f)
+    if entry.get("own"):
+        print(entry["page"], "(files only)")
+        return
     s = page.read_text(encoding="utf-8")
     side = "beside" in entry
-    cards = "".join(card(n, len(entry["trailers"]) > 1, not side) for n in entry["trailers"])
+    kind = "button" if "button" in entry else "beside" if side else "on"
+    cards = "".join(card(n, len(entry["trailers"]) > 1, kind, entry) for n in entry["trailers"])
     at = f' style="--rv-top:{entry["top"]}"' if "top" in entry else ""
     block = f'<!-- trailer --><div class="{"rv-side" if side else "rv-float"}"{at}>{cards}{"" if side else "</div>"}<!-- /trailer -->'
+    if kind == "button":
+        block = f"<!-- trailer -->{cards}<!-- /trailer -->"
     if "<!-- trailer -->" in s:
         s = re.sub(r"<!-- trailer -->.*?<!-- /trailer -->", lambda m: block, s, flags=re.S)
+    elif kind == "button":
+        i = s.index(entry["button"])
+        s = s[:end_of(s, i)] + "\n" + block + s[end_of(s, i):]
     elif side:
         i = s.index(entry["beside"])
         j, k = end_of(s, i), entry["keep"]
@@ -69,6 +91,10 @@ def place(entry):
         i = s.index(entry["on"])
         j = s.index(">", i) + 1 if entry.get("first") else s.rindex("</", i, end_of(s, i))
         s = s[:j] + "  " + block + "\n" + s[j:]
+    if kind == "button" and "data-trailer-stage" not in s:
+        i = s.index(entry["stage"])
+        j = s.index(">", i)
+        s = s[:j] + " data-trailer-stage" + s[j:]
     if "trailer/player.js" not in s:
         s = s.replace("</head>", '<link rel="stylesheet" href="trailer/player.css">\n<script src="trailer/player.js" defer></script>\n</head>', 1)
     page.write_text(s, encoding="utf-8")

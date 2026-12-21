@@ -67,3 +67,5 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **A cartridge that would not be painted.** Cartridge Worlds needed a shelf of old cartridges. Several tries gave cassette tapes, video recorders and boxes with nonsense on them. In the end the shelf was drawn by a program, each plain black cartridge carrying a strip of one world's painting. Drawn that way they could also change places on the words "Now play them in a new order".
 
 **The order.** He asked for them to go at the end of the YouTube list unless they belonged somewhere else. The end of the list is eight months away, so Cartwright went to week 6 and Cartridge Worlds to week 11.
+
+**On their pages.** He watched both and asked for them on their pages. They have no painted hero to put a play button on, so the button sits with the others and the film takes the place of the carousel or the map.

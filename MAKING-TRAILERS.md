@@ -125,6 +125,8 @@ The first run at the big moment had the ghost catch the player one second after 
 
 **Cartridge Worlds** (`make worlds-pictures`) has no game footage, because that project shows no other maker's screens, boxes or labels. [`tools/plans/cartridge-worlds.py`](tools/plans/cartridge-worlds.py) puts its pictures together from the project's own paintings: a shelf of plain cartridges, the worlds three at a time, and the map at twice its size on the page. The narration names the worlds and none of the games.
 
+Neither page has a painting at the top, so each gets a "Watch the trailer" button in its row of buttons, and the film plays in place of the big picture below: the tab carousel on Cartwright's page, the map on the Cartridge Worlds hub. The hub is written by `tools/build.py` in that repo, which makes the button itself from `"trailer"` in `worlds/hub.json`; `place.py` only copies the files there. The line under the film says there is no cartridge footage in them.
+
 ## The mix
 
 The voice pushes the music down while it speaks. The game's own sound is kept, quietly, and comes up at the big moment. Low booms sit under the first card, the big moment and the title, with wind under the opening. The whole mix is brought to −15 LUFS with one steady gain, so the quiet parts stay quiet. The film is 1920 by 1080 at 60 frames a second.

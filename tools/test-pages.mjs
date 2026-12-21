@@ -10,7 +10,7 @@ for (const g of JSON.parse(fs.readFileSync(root + 'trailers/gallery.json'))) for
 const todo = [...pages.flatMap((p) => p.trailers.map((t, i) => [t, i, p.page])), ['last-spur', 0, 'last-spur/site/index.html']].filter(([t]) => !only.length || only.includes(t));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms)); let bad = 0;
 const one = async ([name, i, page]) => {
-  const url = base === 'live' ? live[name] : base + page, said = [];
+  const url = base === 'live' ? (pages.find((p) => p.page === page)?.url || live[name]) : base + page, said = [];
   for (const [kind, size] of [['desktop', { width: 1440, height: 900 }], ['phone', { width: 390, height: 844, mobile: true }]]) {
     let c; try {
       c = await chrome(url, size);

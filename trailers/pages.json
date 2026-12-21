@@ -29,5 +29,7 @@
  {"page": "deep-six/hub/undercut/index.html", "trailers": ["undercut"], "beside": "<img class=\"box\"", "keep": "38%"},
  {"page": "deep-six/hub/piton/index.html", "trailers": ["piton"], "beside": "<img class=\"box\"", "keep": "38%"},
  {"page": "deep-six/hub/rail-ghost/index.html", "trailers": ["rail-ghost"], "beside": "<img class=\"box\"", "keep": "38%"},
- {"page": "deep-six/hub/cloudbase/index.html", "trailers": ["cloudbase"], "beside": "<img class=\"box\"", "keep": "38%"}
+ {"page": "deep-six/hub/cloudbase/index.html", "trailers": ["cloudbase"], "beside": "<img class=\"box\"", "keep": "38%"},
+ {"page": "cartwright/site/index.html", "trailers": ["cartwright"], "button": "<a class=\"button\" id=\"hero-all\"", "class": "button", "stage": "<div class=\"shot\" id=\"hero-showcase\"", "made": "The app was recorded as it ran, with the drawing sped up. The paintings, music and voice were made with generative AI models.", "url": "https://cartwright.retroverse.studio/"},
+ {"page": "cartridge-world/site/index.html", "trailers": ["cartridge-worlds"], "own": true, "url": "https://worlds.retroverse.studio/"}
 ]
