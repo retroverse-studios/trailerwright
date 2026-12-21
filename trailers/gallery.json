@@ -1,0 +1,42 @@
+[
+ {"group": "Adventures", "films": [
+  ["last-spur", "Last Spur", "An open-world Western, where news travels by telegraph wire", "https://last-spur.retroverse.studio/"],
+  ["wake-diver", "Wake Diver", "First-person salvage in six wrecks, on one tank of air", "https://wake-diver.retroverse.studio/"],
+  ["dot-and-dash-open-world", "Dot & Dash: The Open World", "The courier firm in a town big enough to get lost in", "https://dot-and-dash.retroverse.studio/"],
+  ["phosphor-deep", "Phosphor Deep", "A roguelike in green phosphor text", "https://phosphor-deep.retroverse.studio/"],
+  ["please-go-on", "Please Go On", "A detective game you play by talking", "https://please-go-on.retroverse.studio/"],
+  ["many-worlds", "Many Worlds", "Six small worlds. Answer left or right, and every answer costs", "https://many-worlds.retroverse.studio/"],
+  ["long-haul", "Long Haul", "Space trading across a universe where news travels at the speed of ships. Still being built", "https://long-haul.retroverse.studio/"]]},
+ {"group": "The Deep Six", "films": [
+  ["soundings", "Soundings", "Game 1 of 6, on a plain 4K cartridge", "https://deep-six.retroverse.studio/soundings/"],
+  ["downclimb", "Downclimb", "Game 2 of 6, on a plain 4K cartridge", "https://deep-six.retroverse.studio/downclimb/"],
+  ["undercut", "Undercut", "Game 3 of 6, on a plain 4K cartridge", "https://deep-six.retroverse.studio/undercut/"],
+  ["piton", "Piton", "Game 4 of 6: throw, swing, let go", "https://deep-six.retroverse.studio/piton/"],
+  ["rail-ghost", "Rail Ghost", "Game 5 of 6, on a plain 4K cartridge", "https://deep-six.retroverse.studio/rail-ghost/"],
+  ["cloudbase", "Cloudbase", "Game 6 of 6: a wing with no engine", "https://deep-six.retroverse.studio/cloudbase/"]]},
+ {"group": "Building and strategy", "films": [
+  ["county-seat", "County Seat", "Real-time strategy: two rival towns and one border", "https://county-seat.retroverse.studio/"],
+  ["lot-and-block", "Lot & Block", "A city builder, complete with traffic", "https://lot-and-block.retroverse.studio/"],
+  ["stake-and-claim", "Stake & Claim", "Two realms take turns over one land", "https://stake-and-claim.retroverse.studio/"],
+  ["collateral", "Collateral", "You owe the bank for the ship. The ship is the security", "https://collateral.retroverse.studio/"]]},
+ {"group": "Keepers", "films": [
+  ["keepers-arcade", "Arcade", "A video arcade, 1981 to 1983", "https://keepers.retroverse.studio/arcade/"],
+  ["keepers-junction", "Junction", "A country railway, 1890 to 1899", "https://keepers.retroverse.studio/junction/"],
+  ["keepers-paddock", "Paddock", "A dinosaur park, 1925 to 1934", "https://keepers.retroverse.studio/paddock/"],
+  ["keepers-roadside", "Roadside", "A highway town, 1950 to 1959", "https://keepers.retroverse.studio/roadside/"],
+  ["keepers-island", "Island", "An island settlement, 1720 to 1729", "https://keepers.retroverse.studio/island/"],
+  ["keepers-airfield", "Airfield", "A country airstrip, 1946 to 1955", "https://keepers.retroverse.studio/airfield/"]]},
+ {"group": "Arcade, puzzles and songs", "films": [
+  ["dot-and-dash", "Dot & Dash", "Collect a parcel and beat the clock", "https://dot-and-dash.retroverse.studio/"],
+  ["stella-was-alone", "Stella Was Alone", "A red rectangle in a black room, in 4K", "https://stellasevolution.retroverse.studio/"],
+  ["stella-was-together", "Stella Was Together", "The second game of Stella's Evolution", "https://stellasevolution.retroverse.studio/"],
+  ["still-life", "Still Life", "Falling blocks that come alive", "https://still-life.retroverse.studio/"],
+  ["two-voices", "Two Voices", "Singalong cartridges: sing it, or play it", "https://two-voices.retroverse.studio/"]]},
+ {"group": "Labs and life", "films": [
+  ["b3s23", "B3/S23", "Conway's Game of Life, with Red v Blue", "https://b3s23.retroverse.studio/"],
+  ["agar", "Agar", "Living patterns in jars", "https://agar.retroverse.studio/"],
+  ["hands-on-ai-lab", "Hands-on AI Lab", "Early AI ideas, with knobs to turn", "https://hands-on-ai.retroverse.studio/"],
+  ["hands-on-security-lab", "Hands-on Security Lab", "Watch the console crack your password", "https://hands-on-security.retroverse.studio/"],
+  ["hands-on-algorithms-lab", "Hands-on Algorithms Lab", "Everyday problems, and the tricks that solve them", "https://hands-on-algorithms.retroverse.studio/"],
+  ["hands-on-ca-lab", "Hands-on CA Lab", "Small rules that every cell follows at once", "https://hands-on-ca.retroverse.studio/"]]}
+]

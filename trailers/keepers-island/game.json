@@ -40,5 +40,6 @@
  "play": {
   "steps": "_120 F6 _90",
   "wander": "LRUD"
- }
+ },
+ "poster": 1
 }

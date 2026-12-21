@@ -52,6 +52,8 @@ If the robot plays a game badly, direct it. `"play": {"steps": "_120 F6 _90 (R40
 
 `make watch` puts every finished trailer on one page. `make roms` builds the five Keepers cartridges that start with a busy board; the other cartridges are read from their own folders beside this one.
 
+`make pages` puts them on the games' own pages and on [one page of all the trailers](https://2600.retroverse.studio/trailers.html).
+
 **[Making the trailers](MAKING-TRAILERS.md)** has the whole recipe: the clock every trailer is cut to, the voice and its settings, the music, the pictures, the gameplay and notes on each game.
 
 Change the file and run it again. Only the parts that changed are remade. The top of [`tools/make.py`](tools/make.py) lists everything the file can hold. The Last Spur trailer has its own shot list instead, which is the way to make one by hand:

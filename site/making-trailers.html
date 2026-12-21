@@ -299,6 +299,34 @@
 <li>The length, the size and the loudness every two and a half seconds are measured by program.</li>
 <li>Listen to it. No program here can tell whether a word is said oddly.</li>
 </ol>
+<h2 id="putting-them-on-the-web-pages">Putting them on the web pages</h2>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> pages                <span class="co"># web copies, posters, every game&#39;s page, and the page of all the trailers</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> test-pages           <span class="co"># tries every one in a real browser, at desktop and phone width</span></span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tools/web.py</code></td>
+<td>Makes the smaller films (6 to 11 MB, still 1080p), the posters and the captions, in <code>build/web/</code>. The full-size films in <code>build/</code> are the ones for YouTube</td>
+</tr>
+<tr>
+<td><code>tools/place.py</code></td>
+<td>Copies them to a <code>trailer/</code> folder beside each game's page and puts the trailer in the page's hero. <code>trailers/pages.json</code> says where. Run it again after remaking a trailer; it changes only the part it added</td>
+</tr>
+<tr>
+<td><code>tools/gallery.py</code></td>
+<td>Writes <a href="https://2600.retroverse.studio/trailers.html">the page of every trailer</a> from <code>trailers/gallery.json</code>. The films play from the games' own sites, so there is one copy of each</td>
+</tr>
+</tbody>
+</table>
+<p>The poster is one of the trailer's three paintings. <code>"poster": 1</code> in <code>game.json</code> picks the second one. A title card made a poor poster: it is dim, and the play button sits on the words.</p>
+<p>On a page with a painting across the top, the painting is the poster and gets a large play button. On a page with words on one side and a picture on the other, the trailer takes the picture's place, or sits above it. A click plays the film where the hero was, with sound, and there is a button for full screen. When it ends the hero comes back. With scripts off, the link opens the film.</p>
+<p>These commands change files in the games' own repos and commit nothing.</p>
 <h2 id="notes-on-the-games">Notes on the games</h2>
 <table>
 <thead>

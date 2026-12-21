@@ -51,3 +51,7 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **Found on the way.** Dot & Dash draws a few lines lower than the other games, so the open world's street names were cut in half at the bottom, and the arcade game's score at the top. Both are fixed.
 
 **Piton: show the swing.** Michael said it was hard to see the game: throw, swing, let go, throw again, and cross by swinging. The robot mostly fell in the pit, and the shots were too short to follow. The game has a physics model that matches the cartridge frame by frame, so a search on it found 26 swings in a row across ten chambers, and the cartridge followed it exactly. The end of the trailer is now one unbroken shot of eleven seconds.
+
+**On the games' pages.** On 2026-12-21 Michael asked for the trailer to be the hero on every game's page, and for one page on the 2600 site with all of them. He will put one a week on YouTube. The first try used each trailer's title card as the poster, in a card floating on the page's painting. It was dim, and it covered the games' names. So the posters became the paintings, and a page that already has a painting across the top got a big play button on it and nothing else.
+
+**Two Voices again.** Its cartridge changed on the same day, with an options screen and bars that change colour as the streak grows, so its trailer was filmed again. The same planner played the new cartridge and hit all 97 notes.

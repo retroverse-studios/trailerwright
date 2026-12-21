@@ -126,6 +126,25 @@ The voice pushes the music down while it speaks. The game's own sound is kept, q
 3. The length, the size and the loudness every two and a half seconds are measured by program.
 4. Listen to it. No program here can tell whether a word is said oddly.
 
+## Putting them on the web pages
+
+```sh
+make pages                # web copies, posters, every game's page, and the page of all the trailers
+make test-pages           # tries every one in a real browser, at desktop and phone width
+```
+
+| Step | What it does |
+| --- | --- |
+| `tools/web.py` | Makes the smaller films (6 to 11 MB, still 1080p), the posters and the captions, in `build/web/`. The full-size films in `build/` are the ones for YouTube |
+| `tools/place.py` | Copies them to a `trailer/` folder beside each game's page and puts the trailer in the page's hero. `trailers/pages.json` says where. Run it again after remaking a trailer; it changes only the part it added |
+| `tools/gallery.py` | Writes [the page of every trailer](https://2600.retroverse.studio/trailers.html) from `trailers/gallery.json`. The films play from the games' own sites, so there is one copy of each |
+
+The poster is one of the trailer's three paintings. `"poster": 1` in `game.json` picks the second one. A title card made a poor poster: it is dim, and the play button sits on the words.
+
+On a page with a painting across the top, the painting is the poster and gets a large play button. On a page with words on one side and a picture on the other, the trailer takes the picture's place, or sits above it. A click plays the film where the hero was, with sound, and there is a button for full screen. When it ends the hero comes back. With scripts off, the link opens the film.
+
+These commands change files in the games' own repos and commit nothing.
+
 ## Notes on the games
 
 | Trailer | Notes |

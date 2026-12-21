@@ -50,5 +50,6 @@
  "play": {
   "steps": "_150 F6 _60",
   "wander": "LRDDD"
- }
+ },
+ "poster": 2
 }

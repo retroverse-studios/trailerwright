@@ -41,5 +41,6 @@
  "music": {
   "file": "take1.mp3"
  },
- "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "poster": 1
 }

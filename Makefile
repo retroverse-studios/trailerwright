@@ -35,4 +35,12 @@ plans: node_modules
 # One page with every trailer that has been made, to watch in a browser.
 watch:
 	python3 tools/watch.py && open build/watch.html
-.PHONY: roms plans watch trailer draft record voice
+.PHONY: roms plans watch trailer draft record voice pages test-pages
+# The trailers on the games' own pages, and the page of all of them on the 2600 site. Commits nothing.
+pages:
+	python3 tools/web.py
+	python3 tools/place.py
+	python3 tools/gallery.py
+test-pages: node_modules
+	node tools/test-pages.mjs live
+	node tools/test-gallery.mjs
