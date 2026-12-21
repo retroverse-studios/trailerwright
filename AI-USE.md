@@ -11,7 +11,7 @@
 - **Site:** designed and wrote the page in `site/`.
 - **Documents:** wrote the brief, the journal, the README and this file, from conversations with Michael Borck.
 
-The trailers for the other games were made the same way. Their words come from each game's own manual or page. Some of their paintings were already made for those games, and the rest were painted for the trailer. A program plays each game, following short directions written by the model. Five of the Keepers trailers use a build of the game that starts with a busy board, and the Phosphor Deep trailer follows a route found by that game's own test program. In the County Seat trailer the game's own computer player holds the stick, in Two Voices a program watches the falling bars, and the Dot & Dash open-world trailer uses a build in which every clue has been heard.
+The trailers for the other games were made the same way. Their words come from each game's own manual or page. Some of their paintings were already made for those games, and the rest were painted for the trailer. A program plays each game, following short directions written by the model. Five of the Keepers trailers use a build of the game that starts with a busy board, and the Phosphor Deep trailer follows a route found by that game's own test program. In the County Seat trailer the game's own computer player holds the stick, in Piton a program finds a long run of swings on the game's own physics model, in Two Voices a program watches the falling bars, and the Dot & Dash open-world trailer uses a build in which every clue has been heard.
 
 The page works without any AI model. It can use models that belong to the person using it, and the trailer's last card then says which parts they made.
 
@@ -27,7 +27,7 @@ The emulator is 6502.ts, by Christian Speckner and contributors. ffmpeg joins th
 
 ## How the work is checked
 
-Michael checks a trailer by watching it, approved the first one, and after watching the full set asked for changes to three. He does not review the code line by line; the checks below do that job.
+Michael checks a trailer by watching it, approved the first one, and after watching the full set asked for changes to four. He does not review the code line by line; the checks below do that job.
 
 The recorder stops with a message if a game stops drawing, and says so if a moment it waits for never comes. The trailer maker says so if a shot is longer than its clip. Automated tests load cartridges into the page in a real Chrome, save the video and check the file. They also try playing by hand, the settings window, and that the local server refuses other websites.
 

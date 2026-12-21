@@ -30,7 +30,7 @@
 <li><strong>Site:</strong> designed and wrote the page in <code>site/</code>.</li>
 <li><strong>Documents:</strong> wrote the brief, the journal, the README and this file, from conversations with Michael Borck.</li>
 </ul>
-<p>The trailers for the other games were made the same way. Their words come from each game's own manual or page. Some of their paintings were already made for those games, and the rest were painted for the trailer. A program plays each game, following short directions written by the model. Five of the Keepers trailers use a build of the game that starts with a busy board, and the Phosphor Deep trailer follows a route found by that game's own test program. In the County Seat trailer the game's own computer player holds the stick, in Two Voices a program watches the falling bars, and the Dot &amp; Dash open-world trailer uses a build in which every clue has been heard.</p>
+<p>The trailers for the other games were made the same way. Their words come from each game's own manual or page. Some of their paintings were already made for those games, and the rest were painted for the trailer. A program plays each game, following short directions written by the model. Five of the Keepers trailers use a build of the game that starts with a busy board, and the Phosphor Deep trailer follows a route found by that game's own test program. In the County Seat trailer the game's own computer player holds the stick, in Piton a program finds a long run of swings on the game's own physics model, in Two Voices a program watches the falling bars, and the Dot &amp; Dash open-world trailer uses a build in which every clue has been heard.</p>
 <p>The page works without any AI model. It can use models that belong to the person using it, and the trailer's last card then says which parts they made.</p>
 <p>The gameplay in a trailer is not generated. It is recorded from the real cartridge, and the button presses are listed in the play script. On the page, the program or the visitor plays. A trailer's last card says which parts are which.</p>
 <h2 id="what-michael-did">What Michael did</h2>
@@ -38,7 +38,7 @@
 <h2 id="what-ai-did-not-make">What AI did not make</h2>
 <p>The emulator is 6502.ts, by Christian Speckner and contributors. ffmpeg joins the video and sound, and Pillow draws the pictures. The Atari 2600 belongs to the people who made it.</p>
 <h2 id="how-the-work-is-checked">How the work is checked</h2>
-<p>Michael checks a trailer by watching it, approved the first one, and after watching the full set asked for changes to three. He does not review the code line by line; the checks below do that job.</p>
+<p>Michael checks a trailer by watching it, approved the first one, and after watching the full set asked for changes to four. He does not review the code line by line; the checks below do that job.</p>
 <p>The recorder stops with a message if a game stops drawing, and says so if a moment it waits for never comes. The trailer maker says so if a shot is longer than its clip. Automated tests load cartridges into the page in a real Chrome, save the video and check the file. They also try playing by hand, the settings window, and that the local server refuses other websites.</p>
 <p>Mistakes may remain. If you find one, please open an issue or send a pull request: <a href="https://github.com/retroverse-studios/trailerwright/issues">https://github.com/retroverse-studios/trailerwright/issues</a></p>
 <h2 id="history">History</h2>

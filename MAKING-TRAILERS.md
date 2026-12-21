@@ -100,6 +100,7 @@ The footage is always the cartridge running in an emulator. Nothing in it is gen
 | Plan | How it plays |
 | --- | --- |
 | County Seat | The game's own computer player takes the first stick against the cartridge's rival, for the whole five minutes. Three players were tried at the same level. The one used stayed close to the rival all the way, and won by 41 people to 38 |
+| Piton | It searches the game's own physics model for the run that is best to watch: 26 swings in a row across ten chambers, each let go going forward, with the next piton thrown in mid-air |
 | Two Voices | It watches the screen. When a bar comes down to the line it points the stick at that lane and presses fire. It hits 97 notes out of 97 |
 | Dot & Dash, the open world | It drives by the van's place in the console's memory: some streets, the chapel, the hidden door, and the passage as far as the shut door |
 
@@ -109,6 +110,8 @@ Some cartridges are not quite the ones on the games' pages. `make roms` builds t
 | --- | --- |
 | Keepers: Junction, Paddock, Roadside, Island, Airfield | They start with a busy board |
 | Dot & Dash, the open world | Every clue has already been heard, so the hidden door is there from the start, and the van is not stopped by cars or people |
+
+Most trailers cut quickly near the end. A game whose moves take time to see can have `"unbroken": true`, which shows the last eleven seconds before the title in one shot, with no zoom. Piton uses it, because a swing cannot be read in a one-second shot.
 
 Other settings: `skip` and `keep` leave out the middle of a long game, `"left": "A"` sets the left difficulty switch (Two Voices needs it for three lanes), `focus` chooses the part of the picture to keep, and `lines` shows a game that draws lower on the screen than most.
 

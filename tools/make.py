@@ -24,6 +24,8 @@ changed are remade. In it:
     voice                      a voice on the Voicebox server
     music                      {"file": "take1.mp3"} from build/music/GAME, or {"genre", "about"} to compose one
     credit                     what generative AI models made, for the last card
+    unbroken                   true shows the ten seconds before the big moment in one shot, with no zoom, for a game
+                               whose moves take time to see. It uses the first three moments and the hit
     focus                      which part of the game's picture to keep when it is cut to a wide screen: [0.5, 1.0] is the
                                bottom, [0.5, 0.0] the top
     lines                      how many TV lines tall the game's picture is, if it draws below line 192
@@ -181,19 +183,29 @@ def cut(name, g, meta, score):
     clip(12.5, c[0], sound=0.3)
     still(15, 1, show[1], zoom=[1.04, 1.18], **{"in": "fade", "in_time": 0.3})
     still(18.75, 2, show[2], zoom=[1.02, 1.16], **{"in": "fade", "in_time": 0.3})
-    card(22.5, 0)
-    clip(23.75, c[1])
-    card(26.25, 1)
-    clip(27.5, c[2])
-    clip(28.75, c[3], zoom=[1.1, 1.2])
-    card(30, 2)
-    clip(31.25, c[4])
-    clip(32.5, c[5], zoom=[1.12, 1.02])
-    clip(33.75, c[6])
-    for i in range(4):
-        clip(35 + i * 0.625, c[7 + i], zoom=[1.05, 1.12], **{"in": "flash"})
-    clip(37.5, hit - LEAD, zoom=[1.0, 1.25], sound=0.6, **{"in": "fade", "in_time": 0.3})
-    clip(HIT, hit, zoom=[1.25, 1.05], sound=1.2, **{"in": "flash"})
+    if g.get("unbroken"):                            # longer looks, and the last eleven seconds in one shot
+        whole = {"zoom": [1.0, 1.0]}
+        card(22.5, 0)
+        clip(23.75, c[1], **whole)
+        card(26.25, 1)
+        clip(27.5, c[2], **whole)
+        card(30, 2)
+        clip(31.25, hit - 10, **whole)
+        clip(HIT, hit, sound=1.2, **whole)
+    else:
+        card(22.5, 0)
+        clip(23.75, c[1])
+        card(26.25, 1)
+        clip(27.5, c[2])
+        clip(28.75, c[3], zoom=[1.1, 1.2])
+        card(30, 2)
+        clip(31.25, c[4])
+        clip(32.5, c[5], zoom=[1.12, 1.02])
+        clip(33.75, c[6])
+        for i in range(4):
+            clip(35 + i * 0.625, c[7 + i], zoom=[1.05, 1.12], **{"in": "flash"})
+        clip(37.5, hit - LEAD, zoom=[1.0, 1.25], sound=0.6, **{"in": "fade", "in_time": 0.3})
+        clip(HIT, hit, zoom=[1.25, 1.05], sound=1.2, **{"in": "flash"})
     S.append({"at": 42.5, "art": f"{name}/0", "dim": 0.42, "zoom": [1.14, 1.0], "over": g["title"].upper(), "small": g.get("sub", "For the Atari 2600").upper(),
               "size": 150 if "\n" in g["title"] else 230, "small_size": 50, "in": "flash", "out": "fade"})
     S.append({"at": 47.5, "card": g.get("end", "Play it now in your browser").upper(), "small": g["address"], "size": 60, "small_size": 46,

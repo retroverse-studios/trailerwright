@@ -49,3 +49,5 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **Two Voices: show the falling bars.** The first trailer only sang. The emulator had the left difficulty switch at B, which puts every note in one lane, so the switch became a setting. A program that watches the bars and presses fire hit all 97 notes.
 
 **Found on the way.** Dot & Dash draws a few lines lower than the other games, so the open world's street names were cut in half at the bottom, and the arcade game's score at the top. Both are fixed.
+
+**Piton: show the swing.** Michael said it was hard to see the game: throw, swing, let go, throw again, and cross by swinging. The robot mostly fell in the pit, and the shots were too short to follow. The game has a physics model that matches the cartridge frame by frame, so a search on it found 26 swings in a row across ten chambers, and the cartridge followed it exactly. The end of the trailer is now one unbroken shot of eleven seconds.

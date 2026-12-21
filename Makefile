@@ -30,6 +30,7 @@ plans: node_modules
 	$(BUNDLE) tools/plans/two-voices.mjs tools/plans/dot-and-dash-open-world.mjs
 	node build/plans/two-voices.mjs ../two-voices/site/two-voices-christmas.bin > build/plans/two-voices.txt && mv build/plans/two-voices.txt trailers/two-voices/steps.txt
 	node build/plans/dot-and-dash-open-world.mjs build/roms/open-world-wire.bin > build/plans/open-world.txt && mv build/plans/open-world.txt trailers/dot-and-dash-open-world/steps.txt
+	python3 -B tools/plans/piton.py 26 > build/plans/piton.txt && mv build/plans/piton.txt trailers/piton/steps.txt
 	python3 -B tools/plans/county-seat.py bank normal > build/plans/county-seat.txt && mv build/plans/county-seat.txt trailers/county-seat/steps.txt
 # One page with every trailer that has been made, to watch in a browser.
 watch:

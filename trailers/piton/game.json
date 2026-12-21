@@ -48,17 +48,14 @@
  },
  "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
  "moments": [
-  6.6,
-  55.0,
-  16.5,
-  22.8,
-  56.3,
-  21.0,
-  31.5,
-  7.6,
-  17.0,
-  23.0,
-  32.0
+  28.5,
+  5.85,
+  8.35
  ],
- "hit": 57.8
+ "hit": 20.18,
+ "play": {
+  "steps": "steps.txt",
+  "seconds": 32
+ },
+ "unbroken": true
 }
