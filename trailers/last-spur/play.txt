@@ -1,0 +1,93 @@
+# Last Spur, played for its trailer.
+cart 3E
+wait 10
+clip title                  # the title screen; the choices change; set out
+wait 150
+press down
+wait 30
+press up
+wait 40
+press down
+wait 25
+press up
+wait 35
+press fire
+wait 45
+cut
+
+wait 10
+clip ride                   # north from Redwater, then a look around
+wait 40
+hold up 170
+wait 15
+hold right 45
+wait 20
+hold left 45
+hold up 120
+cut
+
+press select
+wait 30
+clip map                    # the survey map and its three overlays
+wait 30
+press up
+wait 14
+press up
+wait 14
+press left
+wait 25
+press select
+wait 60
+press select
+wait 60
+cut
+
+press reset                 # a fresh start, for the town
+wait 20
+press fire
+wait 40
+press fire
+wait 14
+clip street                 # a town at dusk
+wait 55
+hold right until st_rx>=54 max 200
+wait 10
+press fire
+wait 20
+cut
+clip depot                  # step inside
+press up
+wait 150
+cut
+
+press select
+wait 14
+press fire
+wait 6
+hold left until st_rx<=20 max 220
+wait 6
+press fire
+wait 10
+press up
+wait 46
+press down
+wait 8
+press down
+wait 8
+press down
+wait 8
+clip card                   # the marshal's contract
+press fire
+wait 110
+cut
+press fire
+wait 12
+clip showdown               # hold steady ... draw
+wait 175
+press fire
+wait until sh_state==2 max 600
+wait 5
+mark shot
+press fire
+wait 130
+cut

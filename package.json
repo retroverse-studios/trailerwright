@@ -1,0 +1,7 @@
+{
+  "name": "trailerwright",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": { "6502.ts": "1.1.4" }
+}
