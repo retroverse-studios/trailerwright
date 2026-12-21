@@ -1,0 +1,797 @@
+[
+ {
+  "game": "two-voices",
+  "title": "Two Voices: sing along with an Atari 2600 this Christmas | Trailer",
+  "hook": "Christmas carols on an Atari 2600, with the words on screen and a bouncing ball.",
+  "about": "The console has two sound channels. One plays the tune and the other plays the bass. Sing the words as the ball bounces along them, or play the tune yourself: press fire as each note lands, and it only sounds if you hit it.\n\nThis is the Christmas cartridge, with Jingle Bells, Deck the Halls, Silent Night and more. There are five others so far: sea shanties, party songs, nursery rhymes, marching songs and music hall.",
+  "cart": "32K cartridge, 1 player",
+  "url": "https://two-voices.retroverse.studio/",
+  "repo": "two-voices",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "christmas",
+   "christmas carols",
+   "singalong",
+   "rhythm game",
+   "karaoke",
+   "jingle bells"
+  ],
+  "thumb": {
+   "words": "Two\nVoices",
+   "art": 0,
+   "at": 25.5,
+   "zoom": 1.18
+  }
+ },
+ {
+  "game": "last-spur",
+  "title": "Last Spur: an open-world Western for the Atari 2600 | Trailer",
+  "hook": "An open-world Western on an Atari 2600, where the law travels only as fast as a rider or a telegraph wire.",
+  "about": "Three years ago the wire north went dead. Tonight it is sending.\n\nRide the Cinder Basin under a changing sky, steering by mesas and camp smoke. Visit the towns, camp at dusk, stand your ground in a showdown, and cut the wire if you need to outrun the news.",
+  "cart": "64K cartridge, 1 player",
+  "url": "https://last-spur.retroverse.studio/",
+  "repo": "last-spur",
+  "playlist": "Adventures",
+  "tags": [
+   "western",
+   "open world",
+   "cowboy",
+   "telegraph"
+  ],
+  "thumb": {
+   "words": "Last\nSpur",
+   "art": "rider",
+   "at": 40,
+   "side": "right"
+  }
+ },
+ {
+  "game": "wake-diver",
+  "title": "Wake Diver: six wrecks, one tank of air | Atari 2600 trailer",
+  "hook": "First-person salvage in six sunken ships, on an Atari 2600.",
+  "about": "For thirty years Ruth Calder went down alone. Last spring they found her boat, empty, with a chart on the table addressed to you.\n\nSix wrecks are marked on it. Walk through each ship by lamplight, find what she carried, and get back to the ladder before your air runs out. Something lives aboard every one.",
+  "cart": "256K cartridge, 1 player",
+  "url": "https://wake-diver.retroverse.studio/",
+  "repo": "wake-diver",
+  "playlist": "Adventures",
+  "tags": [
+   "first person",
+   "dungeon crawler",
+   "diving",
+   "shipwreck",
+   "underwater",
+   "horror"
+  ],
+  "thumb": {
+   "words": "Wake\nDiver",
+   "art": 1,
+   "at": 28,
+   "zoom": 1.3
+  }
+ },
+ {
+  "game": "county-seat",
+  "title": "County Seat: real-time strategy on an Atari 2600 | Trailer",
+  "hook": "Two rival towns, one border, and a whole game in five minutes.",
+  "about": "Twelve years go by in five minutes, so every second you spend thinking is one your rival spends building.\n\nMark lots for houses, shops and works, and your town builds on them by itself. Where the two towns meet, the stronger takes lots from the weaker. Play the computer or a friend. When the time runs out, the Turning Point Replay shows you the month it turned.",
+  "cart": "1 or 2 players, early build",
+  "url": "https://county-seat.retroverse.studio/",
+  "repo": "county-seat",
+  "playlist": "Building and strategy",
+  "tags": [
+   "strategy",
+   "rts",
+   "real time strategy",
+   "town builder",
+   "two player"
+  ],
+  "thumb": {
+   "words": "County\nSeat",
+   "art": 0,
+   "at": 40
+  },
+  "check": "The description says it is an early build."
+ },
+ {
+  "game": "piton",
+  "title": "Piton: a swinging game with no jump button | Atari 2600 trailer",
+  "hook": "You cannot jump. Throw the piton, swing, and let go at the right moment.",
+  "about": "The floor fell away under your boots. Now you hang in the Hollow, a ring of 255 chambers round the centre of the world, and the pit glows below you like a furnace door.\n\nCross the gaps on a rope and follow the echo round the ring before your lamp burns out. Game 4 of The Deep Six, six games on plain 4K cartridges that tell one journey through the world.",
+  "cart": "4K cartridge, 1 player",
+  "url": "https://deep-six.retroverse.studio/piton/",
+  "repo": "deep-six",
+  "playlist": "The Deep Six",
+  "tags": [
+   "rope swing",
+   "caving",
+   "4k",
+   "platformer"
+  ],
+  "thumb": {
+   "words": "Piton",
+   "art": 0,
+   "at": 40
+  },
+  "note": "In this trailer a program is playing. It found a long run of swings for the camera."
+ },
+ {
+  "game": "dot-and-dash",
+  "title": "Dot & Dash: a courier van against the clock | Atari 2600 trailer",
+  "hook": "Somewhere in this town an address is blinking, and the clock is already running.",
+  "about": "Collect the parcel. Deliver it. Do it again with less time. Watch the traffic, give way to people, and hold fire if you need the map. Lose three parcels and your shift is over.\n\nThis is the arcade game. There is a bigger one too, in a town of sixty rooms with something hidden underneath, and its trailer is coming to this channel.",
+  "cart": "8K cartridge, 1 player, test build",
+  "url": "https://dot-and-dash.retroverse.studio/",
+  "repo": "dot-and-dash",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "driving game",
+   "arcade",
+   "delivery game",
+   "courier"
+  ],
+  "thumb": {
+   "words": "Dot &\nDash",
+   "art": 1,
+   "at": 13,
+   "zoom": 1.15
+  },
+  "check": "It says the open-world trailer is still to come, so post this one first."
+ },
+ {
+  "game": "b3s23",
+  "title": "B3/S23: Conway's Game of Life on an Atari 2600 | Trailer",
+  "hook": "7,680 living cells on a 1977 console, with no processor in the cartridge.",
+  "about": "Set down a handful of cells, press the button and stand back. Each one lives or dies by its neighbours, and by nothing else.\n\nThen change the rule and watch the same cells build mazes and coral instead. Or fight over one board: in the duel, red and blue share the rule, and every newborn cell takes the side that most of its parents are on.",
+  "cart": "16K cartridge with 2K of RAM, 1 or 2 players",
+  "url": "https://b3s23.retroverse.studio/",
+  "repo": "b3s23",
+  "playlist": "Labs and life",
+  "tags": [
+   "conway's game of life",
+   "game of life",
+   "cellular automata",
+   "6502"
+  ],
+  "thumb": {
+   "words": "B3/S23",
+   "art": 0,
+   "at": 34,
+   "zoom": 1.12
+  }
+ },
+ {
+  "game": "keepers-arcade",
+  "title": "Arcade: can you survive the crash of '83? | Atari 2600 trailer",
+  "hook": "Run a video arcade from 1981 to 1983, on an Atari 2600.",
+  "about": "January 1981. You have an empty room, a few thousand dollars and a loan.\n\nBuy machines and the crowds come. Empty the coin boxes before they fill, and fix what breaks. Yesterday's hit gathers dust as newer ones come out. The crowds peak in 1982, and then they thin, month by month. Stay open until the end of 1983.\n\nGame 1 of Keepers, six games about looking after a place through good years and bad.",
+  "cart": "32K cartridge, 1 player, early build",
+  "url": "https://keepers.retroverse.studio/arcade/",
+  "repo": "keepers",
+  "playlist": "Keepers",
+  "tags": [
+   "management sim",
+   "tycoon",
+   "video game crash",
+   "1983",
+   "arcade"
+  ],
+  "thumb": {
+   "words": "Arcade",
+   "art": 0,
+   "at": 34,
+   "tag": "Keepers"
+  },
+  "check": "The description says it is an early build."
+ },
+ {
+  "game": "soundings",
+  "title": "Soundings: a submarine, a ping and the dark | Atari 2600 trailer",
+  "hook": "You can only see the trench by sonar, and every ping costs you air.",
+  "about": "The ping went down, and the sea floor sent it back. Then something underneath sent it back again.\n\nTake a one-pilot submarine down six thousand fathoms, on one tank of air, to a hatch that should not be there. This is where The Deep Six begins: six games on plain 4K cartridges that tell one journey through the world.",
+  "cart": "4K cartridge, 1 player",
+  "url": "https://deep-six.retroverse.studio/soundings/",
+  "repo": "deep-six",
+  "playlist": "The Deep Six",
+  "tags": [
+   "submarine",
+   "sonar",
+   "underwater",
+   "4k"
+  ],
+  "thumb": {
+   "words": "Soundings",
+   "art": 1,
+   "at": 28,
+   "zoom": 1.1
+  }
+ },
+ {
+  "game": "still-life",
+  "title": "Still Life: the falling blocks are alive | Atari 2600 trailer",
+  "hook": "A falling block game with no lines to clear. Every piece that lands comes alive.",
+  "about": "The pieces obey Conway's Game of Life. Squares sit tight, loose ends wither, and a careless T boils up the well.\n\nBuild shapes that hold still and they pay you on every landing. Build them too high and they bury you. There are 999 numbered games to share, and a two-player war fought with gliders.",
+  "cart": "32K cartridge, 1 or 2 players",
+  "url": "https://still-life.retroverse.studio/",
+  "repo": "still-life",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "falling blocks",
+   "puzzle game",
+   "conway's game of life",
+   "block puzzle"
+  ],
+  "thumb": {
+   "words": "Still\nLife",
+   "art": 2,
+   "at": 34.5,
+   "zoom": 1.2
+  }
+ },
+ {
+  "game": "phosphor-deep",
+  "title": "Phosphor Deep: a text roguelike on an Atari 2600 | Trailer",
+  "hook": "The Atari 2600 has no text mode. This is a roguelike drawn in 24 columns of letters.",
+  "about": "Long ago something fell into the Ember Waste, and it is still burning down there. Its splinters lie in six dungeons.\n\nBring back four and the way into the Deep opens. There the glow goes from green to amber to red, a dragon sleeps on the stone, and the dead get up to stop you leaving.",
+  "cart": "32K cartridge, 1 player, prototype",
+  "url": "https://phosphor-deep.retroverse.studio/",
+  "repo": "phosphor-deep",
+  "playlist": "Adventures",
+  "tags": [
+   "roguelike",
+   "rogue",
+   "dungeon crawler",
+   "ascii",
+   "dragon"
+  ],
+  "thumb": {
+   "words": "Phosphor\nDeep",
+   "art": 2,
+   "at": 28,
+   "side": "right",
+   "light": 1.2
+  },
+  "check": "The description says it is a prototype."
+ },
+ {
+  "game": "lot-and-block",
+  "title": "Lot & Block: a city builder on an Atari 2600 | Trailer",
+  "hook": "Found a town on empty land and make it a city, one lot at a time.",
+  "about": "Lay a road. Mark some lots. Build a power station. People move in when the town has what they want.\n\nThen pay for it. Tax comes in at the end of the year and upkeep goes out, and a town that cannot pay two years running is bankrupt. You have until year 25 to reach 200 people.",
+  "cart": "32K cartridge, 1 player, early build",
+  "url": "https://lot-and-block.retroverse.studio/",
+  "repo": "lot-and-block",
+  "playlist": "Building and strategy",
+  "tags": [
+   "city builder",
+   "simulation",
+   "town builder",
+   "strategy"
+  ],
+  "thumb": {
+   "words": "Lot &\nBlock",
+   "art": 1,
+   "at": 40
+  },
+  "check": "The description says it is an early build."
+ },
+ {
+  "game": "downclimb",
+  "title": "Downclimb: the rope you hang is your only way back | Atari 2600",
+  "hook": "Climb down a shaft under the sea floor. Then climb back out.",
+  "about": "The hatch on the sea floor opened inward, onto air. Under it hung a rope that was not old.\n\nYou have a few coils of rope. Any you hang stay hung, and they are your only way up again. Follow the ping down to the shovel the diggers left, then carry it out before the clock runs down. Game 2 of The Deep Six.",
+  "cart": "4K cartridge, 1 player",
+  "url": "https://deep-six.retroverse.studio/downclimb/",
+  "repo": "deep-six",
+  "playlist": "The Deep Six",
+  "tags": [
+   "platformer",
+   "climbing",
+   "caving",
+   "4k"
+  ],
+  "thumb": {
+   "words": "Downclimb",
+   "art": 2,
+   "at": 28,
+   "zoom": 1.2
+  }
+ },
+ {
+  "game": "keepers-paddock",
+  "title": "Paddock: run a dinosaur park in 1925 | Atari 2600 trailer",
+  "hook": "Feed them, fence them, and pray for a quiet 1931.",
+  "about": "An expedition came home from a lost valley, and it did not come home alone. You have one pen, one iguanodon and a loan.\n\nThe feeding is at one end of the pen and the fence is at the other, and there is only one of you. Leave a fence too long and an animal is loose among the visitors. After 1929 the crowds stop coming, and the animals eat as much as ever.\n\nGame 3 of Keepers, six games about looking after a place through good years and bad.",
+  "cart": "32K cartridge, 1 player, early build",
+  "url": "https://keepers.retroverse.studio/paddock/",
+  "repo": "keepers",
+  "playlist": "Keepers",
+  "tags": [
+   "dinosaurs",
+   "dinosaur park",
+   "management sim",
+   "tycoon"
+  ],
+  "thumb": {
+   "words": "Paddock",
+   "art": 1,
+   "at": 13,
+   "tag": "Keepers",
+   "zoom": 1.06
+  },
+  "note": "The Keepers cartridge in this trailer starts with a busy board, so there is something to see. The one you download starts from scratch.",
+  "check": "The description says it is an early build."
+ },
+ {
+  "game": "many-worlds",
+  "title": "Many Worlds: rule a kingdom, or be the cat | Atari 2600 trailer",
+  "hook": "One stick, two answers, and no taking it back.",
+  "about": "Six small worlds on one cartridge. Rule a kingdom, be a cat, deliver a pizza to Neptune. Each one asks you a question, and you push the stick left or right.\n\nIt remembers. Spare the witch and she may come back with a cure for your gout. Put the dragon on the payroll and it will want a rise. There are 48 ways to lose and 18 ways to win.",
+  "cart": "128K cartridge, 1 player",
+  "url": "https://many-worlds.retroverse.studio/",
+  "repo": "many-worlds",
+  "playlist": "Adventures",
+  "tags": [
+   "choices matter",
+   "interactive fiction",
+   "card game",
+   "funny",
+   "dragon"
+  ],
+  "thumb": {
+   "words": "Many\nWorlds",
+   "art": 2,
+   "at": 25,
+   "zoom": 1.12
+  }
+ },
+ {
+  "game": "stella-was-alone",
+  "title": "Stella Was Alone: a platformer in 4K for the Atari 2600 | Trailer",
+  "hook": "She is a red rectangle in a black room. She can walk, and she can jump. She does not know why.",
+  "about": "Find a friend, find the light, and wait for the world to turn over.\n\nThe whole game fits in 4,096 bytes. It is the first of Stella's Evolution, four games planned for one console, one for each size of cartridge the machine lived through. The series was inspired by Mike Bithell's Thomas Was Alone, and Stella was the code name for the Atari 2600 while it was being designed.",
+  "cart": "4K cartridge, 1 player, release candidate",
+  "url": "https://stellasevolution.retroverse.studio/",
+  "repo": "stellas-evolution",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "puzzle platformer",
+   "platformer",
+   "4k",
+   "thomas was alone"
+  ],
+  "thumb": {
+   "words": "Stella\nWas\nAlone",
+   "art": 1,
+   "at": 25
+  }
+ },
+ {
+  "game": "undercut",
+  "title": "Undercut: dig, and outrun the roof | Atari 2600 trailer",
+  "hook": "Dig a thousand rows down, through earth that keeps every tunnel you cut.",
+  "about": "The ping came from rock that nobody had ever cut. So you dig.\n\nBoulders hang above you, held up only by what is under them. Grubs follow you down, worms chew across, and the roof creeps lower all the time. A thousand rows down, the floor gives way. Game 3 of The Deep Six.",
+  "cart": "4K cartridge, 1 player",
+  "url": "https://deep-six.retroverse.studio/undercut/",
+  "repo": "deep-six",
+  "playlist": "The Deep Six",
+  "tags": [
+   "digging game",
+   "boulders",
+   "mining",
+   "4k"
+  ],
+  "thumb": {
+   "words": "Undercut",
+   "art": 2,
+   "at": 28,
+   "zoom": 1.1
+  }
+ },
+ {
+  "game": "hands-on-security-lab",
+  "title": "Watch an Atari 2600 crack a password | Hands-on Security Lab trailer",
+  "hook": "Three walls, sixteen controls, and one attacker who is four pixels wide.",
+  "about": "Five rooms of security ideas you can play with. Slow an attacker down with your walls. Watch the console crack a password. Put six firewall rules in the right order. Set the alarm level, and find out who has to read 3,659 alerts a day. Break a cipher by counting letters.\n\nThe console does every sum itself. Risk never reaches zero.",
+  "cart": "128K cartridge, 1 player",
+  "url": "https://hands-on-security.retroverse.studio/",
+  "repo": "hands-on-security-lab",
+  "playlist": "Labs and life",
+  "tags": [
+   "cyber security",
+   "password cracking",
+   "firewall",
+   "learn security",
+   "education"
+  ],
+  "thumb": {
+   "words": "Hands-on\nSecurity\nLab",
+   "art": 2,
+   "at": 28,
+   "zoom": 1.1
+  }
+ },
+ {
+  "game": "stake-and-claim",
+  "title": "Stake & Claim: a turn-based strategy game for the Atari 2600 | Trailer",
+  "hook": "Two realms, one land, and a rival who plans against you.",
+  "about": "You start in one corner and your rival starts in the other. Take turns to claim land, build on it and fortify it, a square at a time. Take the other side's home square and the game is yours. If time runs out first, whoever holds more land wins.\n\nThe whole land is on one screen. When it is over, a report card shows what each realm did, and one thing to try next time.",
+  "cart": "32K cartridge, 1 player, early build",
+  "url": "https://stake-and-claim.retroverse.studio/",
+  "repo": "stake-and-claim",
+  "playlist": "Building and strategy",
+  "tags": [
+   "4x",
+   "turn based strategy",
+   "strategy",
+   "board game"
+  ],
+  "thumb": {
+   "words": "Stake &\nClaim",
+   "art": 0,
+   "at": 40,
+   "zoom": 1.05
+  },
+  "check": "The description says it is an early build."
+ },
+ {
+  "game": "keepers-junction",
+  "title": "Junction: keep the trains running through the slump | Atari 2600",
+  "hook": "Run a country railway from 1890 to 1899, on an Atari 2600.",
+  "about": "Spring 1890. You are the stationmaster, with one track, one small engine and a loan.\n\nA train runs out and back by itself, then stands at its platform until you walk over and turn it round. Choose the loads, and borrow to open the lines to the farm, the forest and the port. In 1893 the prices fall and stay low for four years. The bills do not.\n\nGame 2 of Keepers, six games about looking after a place through good years and bad.",
+  "cart": "32K cartridge, 1 player, early build",
+  "url": "https://keepers.retroverse.studio/junction/",
+  "repo": "keepers",
+  "playlist": "Keepers",
+  "tags": [
+   "trains",
+   "railway game",
+   "steam trains",
+   "management sim",
+   "tycoon"
+  ],
+  "thumb": {
+   "words": "Junction",
+   "art": 2,
+   "at": 28,
+   "tag": "Keepers"
+  },
+  "note": "The Keepers cartridge in this trailer starts with a busy board, so there is something to see. The one you download starts from scratch.",
+  "check": "The description says it is an early build."
+ },
+ {
+  "game": "please-go-on",
+  "title": "Please Go On: a detective game you play by talking | Atari 2600",
+  "hook": "Four witnesses, and one of them is lying. No typing, just a joystick.",
+  "about": "Gannet Rock, 1871. The lamp went dark for an hour, and by morning the supply boat was on the reef. The keeper swears the light never went out.\n\nYou have no gun and no notebook. You have words. The witnesses answer the way ELIZA did in the 1960s, so ask the right person the right thing and the truth comes out a sentence at a time. There are three endings to find, and three more books on the cartridge's shelf.",
+  "cart": "128K cartridge, 1 player",
+  "url": "https://please-go-on.retroverse.studio/",
+  "repo": "please-go-on",
+  "playlist": "Adventures",
+  "tags": [
+   "detective game",
+   "eliza",
+   "text adventure",
+   "mystery",
+   "lighthouse"
+  ],
+  "thumb": {
+   "words": "Please\nGo On",
+   "art": 0,
+   "at": 13,
+   "light": 1.5
+  }
+ },
+ {
+  "game": "rail-ghost",
+  "title": "Rail Ghost: do not look back | Atari 2600 trailer",
+  "hook": "Your cart will not stop, and behind you comes another with no one in it.",
+  "about": "Someone dug down from the other side. Their rail still runs, and their carts still roll.\n\nRide 400 segments of track to daylight. Jump the pits, duck where the roof dips, dodge the bats, and jump into the flames to refill your lantern. The darker it gets, the closer the ghost comes. Game 5 of The Deep Six.",
+  "cart": "4K cartridge, 1 player, early release",
+  "url": "https://deep-six.retroverse.studio/rail-ghost/",
+  "repo": "deep-six",
+  "playlist": "The Deep Six",
+  "tags": [
+   "mine cart",
+   "endless runner",
+   "ghost",
+   "4k"
+  ],
+  "thumb": {
+   "words": "Rail\nGhost",
+   "art": 2,
+   "at": 28,
+   "zoom": 1.12
+  },
+  "check": "The description says it is an early release."
+ },
+ {
+  "game": "dot-and-dash-open-world",
+  "title": "Dot & Dash, The Open World: what is under this town? | Atari 2600",
+  "hook": "Two clerks once laid a private wire under this town. Then they bricked up every door.",
+  "about": "The courier firm again, in a town big enough to get lost in: sixty rooms in four districts, with rain, traffic and named addresses. Earn your pay, buy a scooter or a lorry, and mind the police.\n\nThen start listening to people. What the clerks left down there is still waiting, and there are three ways to end it.",
+  "cart": "32K cartridge, 1 player, still changing",
+  "url": "https://dot-and-dash.retroverse.studio/",
+  "repo": "dot-and-dash",
+  "playlist": "Adventures",
+  "tags": [
+   "open world",
+   "driving game",
+   "mystery",
+   "delivery game"
+  ],
+  "thumb": {
+   "words": "Dot & Dash\nThe Open\nWorld",
+   "art": 1,
+   "at": 28,
+   "side": "right",
+   "zoom": 1.2,
+   "light": 1.25,
+   "wide": 880
+  },
+  "note": "The end of this trailer uses a test build in which every clue has already been heard, so the hidden door is there.",
+  "check": "The description says it is still changing."
+ },
+ {
+  "game": "hands-on-ai-lab",
+  "title": "An Atari 2600 that learns | Hands-on AI Lab trailer",
+  "hook": "A machine from 1977 with 128 bytes of memory, training a neural network while you watch.",
+  "about": "Thirty-six rooms, each one idea about artificial intelligence you can play with. Train a network. Loose a flock with nobody in charge. Ask a sorting machine one question and get two confident answers.\n\nThere is no processor in the cartridge. The console does every sum itself, at 1.19 MHz.",
+  "cart": "256K cartridge, 1 player",
+  "url": "https://hands-on-ai.retroverse.studio/",
+  "repo": "hands-on-ai-lab",
+  "playlist": "Labs and life",
+  "tags": [
+   "neural network",
+   "machine learning",
+   "artificial intelligence",
+   "how ai works",
+   "education",
+   "6502"
+  ],
+  "thumb": {
+   "words": "Hands-on\nAI Lab",
+   "art": 2,
+   "at": 25,
+   "zoom": 1.12
+  }
+ },
+ {
+  "game": "cloudbase",
+  "title": "Cloudbase: a wing with no engine | Atari 2600 trailer",
+  "hook": "Climb out of a gorge on air you cannot see.",
+  "about": "The mine opens in daylight. You hang under a wing with no engine, and almost everywhere the air is sinking.\n\nListen for the beeps that mean it is rising, and climb there. Climb past the eagles and up into the cloud before the sun goes down. This is the last game of The Deep Six.",
+  "cart": "4K cartridge, 1 player, early release",
+  "url": "https://deep-six.retroverse.studio/cloudbase/",
+  "repo": "deep-six",
+  "playlist": "The Deep Six",
+  "tags": [
+   "paragliding",
+   "flying game",
+   "gliding",
+   "4k"
+  ],
+  "thumb": {
+   "words": "Cloudbase",
+   "art": 2,
+   "at": 40,
+   "zoom": 1.25,
+   "side": "right"
+  },
+  "check": "It is an early release: the ending was still to come when this was written."
+ },
+ {
+  "game": "keepers-roadside",
+  "title": "Roadside: a highway town before the bypass | Atari 2600 trailer",
+  "hook": "Serve the car at the door before it drives on.",
+  "about": "Spring 1950. You own a gas station on a two-lane highway, and a loan.\n\nA car that turns off the road wants fuel, a meal, a bed or a film, and it waits four seconds for it. Build on the empty lots, put a diner beside a motel, and hire hands when there are more doors than you can reach. The road gets busier every year until 1957, when the bypass opens.\n\nGame 4 of Keepers, six games about looking after a place through good years and bad.",
+  "cart": "32K cartridge, 1 player, early build",
+  "url": "https://keepers.retroverse.studio/roadside/",
+  "repo": "keepers",
+  "playlist": "Keepers",
+  "tags": [
+   "1950s",
+   "diner",
+   "management sim",
+   "tycoon"
+  ],
+  "thumb": {
+   "words": "Roadside",
+   "art": 1,
+   "at": 28,
+   "tag": "Keepers"
+  },
+  "note": "The Keepers cartridge in this trailer starts with a busy board, so there is something to see. The one you download starts from scratch.",
+  "check": "The description says it is an early build."
+ },
+ {
+  "game": "collateral",
+  "title": "Collateral: you owe the bank for the ship | Atari 2600 trailer",
+  "hook": "The ship is the security.",
+  "about": "Captain one small ship and a crew of four at the edge of settled space. Trade between the ports, take jobs, keep her flying, and pay off the loan before the bank takes her back.\n\nThis is a first playable build, with trading, jobs and the loan. Still to come: the patrol, the story, and news that travels no faster than a ship.",
+  "cart": "128K cartridge, 1 player, first build",
+  "url": "https://collateral.retroverse.studio/",
+  "repo": "collateral",
+  "playlist": "Building and strategy",
+  "tags": [
+   "space trading",
+   "space game",
+   "strategy",
+   "turn based"
+  ],
+  "thumb": {
+   "words": "Collateral",
+   "art": 0,
+   "at": 40,
+   "zoom": 1.1,
+   "light": 1.3
+  },
+  "check": "It lists what is still to come: the patrol, the story and the news."
+ },
+ {
+  "game": "stella-was-together",
+  "title": "Stella Was Together: three heroes, eleven floors | Atari 2600 trailer",
+  "hook": "This time she is not alone, and nobody reaches the top alone.",
+  "about": "Stella jumps highest, Alex slips under low ledges, and Marcus fits where neither of them can. The tower was built for three, and sometimes standing on a friend is the only way up.\n\nThis is the second game of Stella's Evolution, four games planned for one 1977 console, and the cartridge has doubled to 8K. The series was inspired by Mike Bithell's Thomas Was Alone.",
+  "cart": "8K cartridge, 1 player, release candidate",
+  "url": "https://stellasevolution.retroverse.studio/",
+  "repo": "stellas-evolution",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "puzzle platformer",
+   "platformer",
+   "8k",
+   "thomas was alone"
+  ],
+  "thumb": {
+   "words": "Stella\nWas\nTogether",
+   "art": 1,
+   "at": 40,
+   "zoom": 1.2
+  }
+ },
+ {
+  "game": "agar",
+  "title": "Agar: grow a living culture in a jar | Atari 2600 trailer",
+  "hook": "You cannot tell it what to do. You can only change its world.",
+  "about": "Take a bottle off the shelf, pour it into a jar, and see what lives. The culture follows a rule, the way the cells in Conway's Game of Life do.\n\nGive it light, water and warmth. Cut it back. Put the lid on. Then set a time lapse and let the console run the experiment as fast as it can.",
+  "cart": "32K cartridge, 1 player, early version",
+  "url": "https://agar.retroverse.studio/",
+  "repo": "agar",
+  "playlist": "Labs and life",
+  "tags": [
+   "cellular automata",
+   "virtual pet",
+   "conway's game of life",
+   "terrarium",
+   "moss"
+  ],
+  "thumb": {
+   "words": "Agar",
+   "art": 0,
+   "at": 34,
+   "side": "right",
+   "light": 1.35,
+   "zoom": 1.15,
+   "wide": 800
+  },
+  "check": "The description says it is an early version."
+ },
+ {
+  "game": "keepers-island",
+  "title": "Island: govern sixteen settlers in 1720 | Atari 2600 trailer",
+  "hook": "For six years the rain is kind.",
+  "about": "Spring 1720. A trading company has put sixteen settlers on a small island and made you their governor, with a farm, a block of houses and a debt.\n\nGather what the farms and boats make before it spoils. House the people. Mend what the storm breaks, because it stays broken until you walk there. From 1726 the rain fails.\n\nGame 5 of Keepers, six games about looking after a place through good years and bad.",
+  "cart": "32K cartridge, 1 player, early build",
+  "url": "https://keepers.retroverse.studio/island/",
+  "repo": "keepers",
+  "playlist": "Keepers",
+  "tags": [
+   "colony sim",
+   "island game",
+   "management sim",
+   "tycoon"
+  ],
+  "thumb": {
+   "words": "Island",
+   "art": 2,
+   "at": 28,
+   "tag": "Keepers"
+  },
+  "note": "The Keepers cartridge in this trailer starts with a busy board, so there is something to see. The one you download starts from scratch.",
+  "check": "The description says it is an early build."
+ },
+ {
+  "game": "hands-on-algorithms-lab",
+  "title": "The obvious answer is wrong | Hands-on Algorithms Lab, Atari 2600",
+  "hook": "Fifteen everyday problems, and the tricks that solve them, on an Atari 2600.",
+  "about": "Put a shelf in order. Find one page in a million. Pack a bag. Shuffle a deck, and find out that the obvious way is not fair.\n\nEach room shows one idea working and gives you the stick. Then it finds the moment where common sense goes wrong. The console does every sum itself.",
+  "cart": "128K cartridge, 1 player",
+  "url": "https://hands-on-algorithms.retroverse.studio/",
+  "repo": "hands-on-algorithms-lab",
+  "playlist": "Labs and life",
+  "tags": [
+   "algorithms",
+   "sorting algorithms",
+   "computer science",
+   "fisher yates",
+   "education"
+  ],
+  "thumb": {
+   "words": "Hands-on\nAlgorithms\nLab",
+   "art": 1,
+   "at": 28
+  }
+ },
+ {
+  "game": "keepers-airfield",
+  "title": "Airfield: keep a country airstrip in 1946 | Atari 2600 trailer",
+  "hook": "Fuel them, mend them, and keep the grass down.",
+  "about": "Spring 1946. You have a grass runway, two places to park, a shed and a debt.\n\nWalk out to each plane that lands, fuel it, and mend it if it came in with trouble. It leaves after two weeks, happy or not. The grass keeps growing, and planes will not land on a rough strip. Build while the flying is good, because from 1951 it falls away.\n\nGame 6 of Keepers, six games about looking after a place through good years and bad.",
+  "cart": "32K cartridge, 1 player, early build",
+  "url": "https://keepers.retroverse.studio/airfield/",
+  "repo": "keepers",
+  "playlist": "Keepers",
+  "tags": [
+   "aviation",
+   "airport game",
+   "planes",
+   "management sim",
+   "tycoon"
+  ],
+  "thumb": {
+   "words": "Airfield",
+   "art": 1,
+   "at": 28,
+   "tag": "Keepers"
+  },
+  "note": "The Keepers cartridge in this trailer starts with a busy board, so there is something to see. The one you download starts from scratch.",
+  "check": "The description says it is an early build."
+ },
+ {
+  "game": "hands-on-ca-lab",
+  "title": "Small rules, big surprises | Hands-on CA Lab, Atari 2600 trailer",
+  "hook": "Each rule would fit on the back of your hand. Nobody told them to do this.",
+  "about": "Nine rooms of cellular automata, which are grids of cells where each cell looks only at its neighbours. Weave Rule 30. Follow Langton's ant until it builds a road. Drop one grain on a sandpile. Set a forest alight. Play the Game of Life as a music box.\n\nThe console does every sum itself.",
+  "cart": "32K cartridge, 1 player",
+  "url": "https://hands-on-ca.retroverse.studio/",
+  "repo": "hands-on-ca-lab",
+  "playlist": "Labs and life",
+  "tags": [
+   "cellular automata",
+   "rule 30",
+   "langton's ant",
+   "sandpile",
+   "conway's game of life",
+   "education"
+  ],
+  "thumb": {
+   "words": "Hands-on\nCA Lab",
+   "art": 2,
+   "at": 28,
+   "zoom": 1.3
+  }
+ },
+ {
+  "game": "long-haul",
+  "title": "Long Haul: news travels at the speed of ships | Atari 2600 trailer",
+  "hook": "An open-world space trader for the Atari 2600, with 256 quadrants and one sector no chart can fill.",
+  "about": "Fly a small freighter. Plot a course, trade on old rumours, and follow a cartographer's ghost toward the one gap on every chart.\n\nThe whole galaxy grows from a single 16-bit number, and nothing in it travels faster than a ship. That includes the news. Long Haul is still being built, and you can play the work in progress.",
+  "cart": "32K cartridge, 1 player, still being built",
+  "url": "https://long-haul.retroverse.studio/",
+  "repo": "long-haul",
+  "playlist": "Adventures",
+  "tags": [
+   "space trading",
+   "open world",
+   "space game"
+  ],
+  "thumb": {
+   "words": "Long\nHaul",
+   "art": 0,
+   "at": 28,
+   "zoom": 1.18,
+   "light": 1.5
+  },
+  "check": "It says the game is still being built. Change that if it is finished by now."
+ }
+]

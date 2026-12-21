@@ -35,7 +35,10 @@ plans: node_modules
 # One page with every trailer that has been made, to watch in a browser.
 watch:
 	python3 tools/watch.py && open build/watch.html
-.PHONY: roms plans watch trailer draft record voice pages test-pages
+# A folder a week for YouTube: film, captions, thumbnail, title and description.
+youtube:
+	python3 tools/youtube.py && open build/youtube/index.html
+.PHONY: youtube roms plans watch trailer draft record voice pages test-pages
 # The trailers on the games' own pages, and the page of all of them on the 2600 site. Commits nothing.
 pages:
 	python3 tools/web.py
