@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trailerwright: movie trailers for Atari 2600 games</title>
+<meta name="description" content="Load an Atari 2600 ROM and get a movie trailer for it: real gameplay, big title cards and music that builds to a hit. It all happens in your browser. Free and open source.">
+<meta property="og:title" content="Trailerwright: movie trailers for Atari 2600 games">
+<meta property="og:description" content="Real gameplay, big title cards, paintings, a narrator, and music that builds to a hit.">
+<meta property="og:image" content="https://trailerwright.retroverse.studio/poster.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0a0c">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="./">Trailerwright</a>
+  <nav><a href="#example">The example</a><a href="#models">Your own AI models</a><a href="#who">Who made this</a><a href="https://github.com/retroverse-studios/trailerwright">GitHub</a></nav>
+</div></header>
+
+<main>
+<section class="screen" id="make">
+  <div class="wrap wide">
+    <h1>Load a ROM. Get an epic trailer.</h1>
+    <div class="bench">
+      <div class="booth">
+        <div class="stage" id="stage">
+          <canvas id="view" width="1280" height="720" tabindex="0" aria-label="The trailer"></canvas>
+          <div class="drop" id="drop">
+            <p class="big">Drop an Atari 2600 ROM here</p>
+            <p><button type="button" class="btn" id="choose">Choose a ROM</button> <button type="button" class="btn quiet" id="try">Try it with Last Spur</button></p>
+            <p class="note">The ROM stays in your browser. Nothing is uploaded.</p>
+          </div>
+          <div class="busy" id="busy" role="status" hidden></div>
+        </div>
+        <input type="file" id="file" accept=".bin,.a26,.rom,application/octet-stream" hidden>
+        <div class="deck" id="deck" hidden>
+          <button type="button" class="btn" id="play">Play</button>
+          <input type="range" id="seek" min="0" max="52.5" step="0.05" value="0" aria-label="Where in the trailer">
+          <span id="clock">0:00 / 0:52</span>
+          <button type="button" class="btn" id="save">Save video</button>
+        </div>
+        <div class="deck low" id="tools" hidden>
+          <button type="button" class="btn quiet" id="shuffle">Different moments</button>
+          <button type="button" class="btn quiet" id="self">Play the game myself</button>
+          <button type="button" class="btn quiet" id="another">Another ROM</button>
+          <label>Size <select id="size"><option value="1080">1080p</option><option value="720">720p</option></select></label>
+        </div>
+        <p class="message" id="message" role="status"></p>
+        <details class="cart"><summary>Cartridge not recognised?</summary>
+          <label>Type <select id="type"><option value="">Work it out</option></select></label>
+          <p class="note">Most cartridges are recognised by themselves. If the picture is wrong or the game will not start, choose its bankswitching type and load it again.</p>
+        </details>
+      </div>
+
+      <form class="panel" id="panel" autocomplete="off" inert>
+        <h2>The words</h2>
+        <label>Game <input id="w-title" maxlength="40"></label>
+        <label>Made by <input id="w-studio" maxlength="40"></label>
+        <fieldset><legend>The story, in three lines</legend>
+          <input id="w-story0" maxlength="120" aria-label="Story, line 1"><input id="w-story1" maxlength="120" aria-label="Story, line 2"><input id="w-story2" maxlength="120" aria-label="Story, line 3">
+        </fieldset>
+        <fieldset class="three"><legend>Three big cards</legend>
+          <input id="w-card0" maxlength="28" aria-label="Card 1"><input id="w-card1" maxlength="28" aria-label="Card 2"><input id="w-card2" maxlength="28" aria-label="Card 3">
+        </fieldset>
+        <div class="two-in"><label>Last card <input id="w-end" maxlength="50"></label><label>Web address <input id="w-address" maxlength="60"></label></div>
+
+        <h2>Pictures and sound</h2>
+        <fieldset class="pics"><legend>Pictures for the story (yours, or stills from the game)</legend>
+          <label class="pic" id="pic0"><input type="file" accept="image/*"><span>Add 1</span></label>
+          <label class="pic" id="pic1"><input type="file" accept="image/*"><span>Add 2</span></label>
+          <label class="pic" id="pic2"><input type="file" accept="image/*"><span>Add 3</span></label>
+        </fieldset>
+        <div class="two-in">
+          <label>Music <select id="mood"><option value="epic">Built in: epic</option><option value="dark">Built in: dark</option><option value="heroic">Built in: heroic</option><option value="own">My own file…</option></select></label>
+          <label class="tick"><input type="checkbox" id="gamesound" checked> Game sounds</label>
+        </div>
+        <input type="file" id="musicfile" accept="audio/*" hidden>
+
+        <h2>With your AI models</h2>
+        <p class="note" id="ai-none">Optional. Connect your own models to write the words, paint the pictures, speak the lines or compose the music.</p>
+        <label id="about-row" hidden>What is the game about? <textarea id="about" rows="3" maxlength="1500"></textarea></label>
+        <div class="ai" id="ai"></div>
+        <p><button type="button" class="btn quiet" id="settings-open">Settings</button></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="example" class="wrap">
+  <h2>The example: Last Spur</h2>
+  <p>This trailer is for <a href="https://last-spur.retroverse.studio/">Last Spur</a>, our open-world Western. It was made with Trailerwright's command line tools, a hand-written shot list, and our own models for the paintings, the music and the narrator. The page above follows the same formula.</p>
+  <video id="film" controls playsinline preload="none" poster="poster.jpg">
+    <source src="last-spur-trailer.mp4" type="video/mp4">
+    <track kind="captions" src="captions.vtt" srclang="en" label="English">
+  </video>
+  <p>Press a shot to watch from there. Everything marked Cartridge is the real game, with the sounds the console makes. The gunshot at 0:44 is the game's own, placed on the biggest hit in the music.</p>
+  <ol class="strip">
+    <li class="card"><button type="button" data-at="0"><img src="shots/00.jpg" width="320" height="180" loading="lazy" alt=""><span>0:00 · Card</span><b>RetroVerse Studios</b></button></li>
+    <li class="cartridge"><button type="button" data-at="2.7"><img src="shots/01.jpg" width="320" height="180" loading="lazy" alt=""><span>0:02 · Cartridge</span><b>The title screen</b></button></li>
+    <li class="painting"><button type="button" data-at="8.75"><img src="shots/02.jpg" width="320" height="180" loading="lazy" alt=""><span>0:08 · Painting</span><b>The rider</b></button></li>
+    <li class="cartridge"><button type="button" data-at="14.9"><img src="shots/03.jpg" width="320" height="180" loading="lazy" alt=""><span>0:14 · Cartridge</span><b>Riding the horizon</b></button></li>
+    <li class="painting"><button type="button" data-at="17.86"><img src="shots/04.jpg" width="320" height="180" loading="lazy" alt=""><span>0:17 · Painting</span><b>The broken wire</b></button></li>
+    <li class="painting"><button type="button" data-at="21.7"><img src="shots/05.jpg" width="320" height="180" loading="lazy" alt=""><span>0:21 · Painting</span><b>The telegraph key</b></button></li>
+    <li class="card"><button type="button" data-at="25.5"><img src="shots/06.jpg" width="320" height="180" loading="lazy" alt=""><span>0:25 · Card</span><b>Ride the frontier</b></button></li>
+    <li class="cartridge"><button type="button" data-at="26.79"><img src="shots/07.jpg" width="320" height="180" loading="lazy" alt=""><span>0:26 · Cartridge</span><b>Riding the horizon</b></button></li>
+    <li class="card"><button type="button" data-at="29.04"><img src="shots/08.jpg" width="320" height="180" loading="lazy" alt=""><span>0:29 · Card</span><b>Cut the wire</b></button></li>
+    <li class="cartridge"><button type="button" data-at="30.83"><img src="shots/09.jpg" width="320" height="180" loading="lazy" alt=""><span>0:30 · Cartridge</span><b>The territory map</b></button></li>
+    <li class="cartridge"><button type="button" data-at="32.19"><img src="shots/10.jpg" width="320" height="180" loading="lazy" alt=""><span>0:32 · Cartridge</span><b>A town at dusk</b></button></li>
+    <li class="card"><button type="button" data-at="33.99"><img src="shots/11.jpg" width="320" height="180" loading="lazy" alt=""><span>0:33 · Card</span><b>Outrun the news</b></button></li>
+    <li class="cartridge"><button type="button" data-at="35.6"><img src="shots/12.jpg" width="320" height="180" loading="lazy" alt=""><span>0:35 · Cartridge</span><b>Riding the horizon</b></button></li>
+    <li class="painting"><button type="button" data-at="36.92"><img src="shots/13.jpg" width="320" height="180" loading="lazy" alt=""><span>0:36 · Painting</span><b>The street at noon</b></button></li>
+    <li class="cartridge"><button type="button" data-at="39.55"><img src="shots/14.jpg" width="320" height="180" loading="lazy" alt=""><span>0:39 · Cartridge</span><b>The showdown</b></button></li>
+    <li class="cartridge"><button type="button" data-at="44.13"><img src="shots/15.jpg" width="320" height="180" loading="lazy" alt=""><span>0:44 · Cartridge</span><b>The showdown</b></button></li>
+    <li class="painting"><button type="button" data-at="45.84"><img src="shots/16.jpg" width="320" height="180" loading="lazy" alt=""><span>0:45 · Painting</span><b>Last Spur</b></button></li>
+    <li class="card"><button type="button" data-at="50.4"><img src="shots/17.jpg" width="320" height="180" loading="lazy" alt=""><span>0:50 · Card</span><b>Play it now in your browser</b></button></li>
+  </ol>
+</section>
+
+<section id="models" class="wrap">
+  <h2>Your own AI models</h2>
+  <p>The page needs none. It plays the game, picks the moments and performs its own score. If you have models of your own, there are two ways to add them, and neither gives this website a key or an address.</p>
+  <div class="two">
+    <div>
+      <h3>Run Trailerwright on your computer</h3>
+      <p>The small server that comes with it looks for Ollama, <a href="https://limn.borck.dev">Limn</a>, <a href="https://michael-borck.github.io/canturia/">Canturía</a> and a Voicebox server in your own setup, and uses what it finds. The page is told only their names.</p>
+<pre>git clone https://github.com/retroverse-studios/trailerwright
+cd trailerwright
+npm install
+npm start</pre>
+    </div>
+    <div>
+      <h3>Type an address here</h3>
+      <p>In Settings you can give the address of any service that speaks the OpenAI way, with its key if it needs one. Both are kept in your browser, and requests go straight from your browser to that address.</p>
+      <p>Some local programs refuse requests from websites until you allow them. Ollama does; its <code>OLLAMA_ORIGINS</code> setting is where you allow this page. Running Trailerwright on your own computer avoids that.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="who">
+  <h2>Who made this, and how</h2>
+  <p>I am Michael Borck. I have watched the Atari 2600 scene for a long time, and I make things for it with generative AI models. I had the idea and direct the work. The models wrote the code and this page, including the built-in score, and made the example's paintings, music and voice. The gameplay is always recorded from the cartridge. <a href="ai-use.html">How AI is used here</a> has the full account, and the <a href="journal.html">journal</a> tells how it came about.</p>
+  <p>The emulator is <a href="https://github.com/6502ts/6502.ts">6502.ts</a>, by Christian Speckner and contributors. The example's music is Powered by Stability AI. Use Trailerwright with games you made or have permission to show.</p>
+</section>
+</main>
+
+<dialog id="settings" aria-labelledby="settings-title">
+  <form method="dialog" autocomplete="off">
+    <h2 id="settings-title">Settings: your own AI models</h2>
+    <p id="found"></p>
+    <div id="own"></div>
+    <label class="tick"><input type="checkbox" id="remember"> Remember these in this browser</label>
+    <p class="note">Without that, they are forgotten when you close the tab. On a shared computer, leave it off.</p>
+    <p class="row"><button class="btn" value="keep">Use these</button> <button class="btn quiet" value="cancel" formnovalidate>Cancel</button> <button type="button" class="btn quiet" id="forget">Forget everything</button></p>
+  </form>
+</dialog>
+
+<footer><div class="wrap">
+  <span><a href="https://retroverse.studio/">RetroVerse Studios</a> · <a href="https://2600.retroverse.studio/">More for the 2600</a></span>
+  <span>MIT licence · <a href="licences.txt">Licences of the parts</a> · <a href="ai-use.html">How AI is used</a></span>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>

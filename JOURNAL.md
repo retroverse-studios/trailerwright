@@ -19,3 +19,13 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **"I think we have the formula."** Michael watched it and called it pretty epic. The voice stays for now; he is working on his voice server for better ones.
 
 **Where the trailer goes.** He asked whether the Last Spur page should get a "Watch the trailer" button or have its hero picture replaced. The hero turned out to be a moving horizon with an empty right side and six buttons already under it. So the trailer went in the empty space as a poster with a play button, the horizon stayed, and there is no seventh button. The same trailer is the demo on Trailerwright's own page, with its eighteen shots laid out under it.
+
+**The front page is the app.** Michael looked at a landing page with the trailer on top and said no: Trailerwright is to be an app where people load their own ROM and it builds the trailer, so the front page should be that, with Last Spur as the example. The first site was never published. It became the lower half of the new one.
+
+**Who wrote the narration?** He asked whether another model had. The model he was working with wrote it, from the game's manual and gazetteer. The page can now ask a model of the visitor's own to do the same.
+
+**Protecting his models.** He was not sure how to share the app without sharing his own servers, and suggested a settings window or finding models in the environment. Both are in. The public page knows nothing about his servers. On his own computer a small server finds the tools and does the asking, so the page never sees a key.
+
+**No AI needed.** A visitor may have no models at all, so the page performs a score of its own, written to the same clock as the shots. The default words are about the console: "In a world 160 pixels wide, one machine had 128 bytes of memory. It was enough."
+
+**The robot player.** The page knows nothing about a game, so it presses what a curious person would: down, up, Select, Reset, Fire, then it wanders and shoots. On Last Spur it found the town and the saloon by itself. The first cuts included menus, blank screens and half-drawn stills, because County Seat draws alternate lines on alternate frames. Trying four different cartridges showed all of that, and playing by hand in a test found a crash on the very first frame.

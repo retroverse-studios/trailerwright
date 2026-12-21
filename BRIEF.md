@@ -8,9 +8,16 @@ First, RetroVerse Studios: a trailer for every cartridge, made from the command 
 
 ## Parts
 
-1. **Command line** (started). One folder per game in `trailers/`: a play script and a shot list.
-2. **Web page** (next). Load a ROM, play it while the page notes the button presses, pick the best moments, type the cards, add your own music and pictures, save a video. Everything stays in the browser and the ROM is never uploaded. A visitor has no art, music or voice server, so the page works without them.
-3. **Desktop app** (maybe). The page plus the visitor's own Limn, Canturía and Voicebox servers.
+1. **Command line** (made). One folder per game in `trailers/`: a play script and a shot list.
+2. **Web page** (first version made). The front page is the tool. Load a ROM; the page plays it, picks the moments, performs a score and saves an MP4. Words, pictures, music and the play itself can be changed. No server, and the ROM is not uploaded.
+3. **On your own computer** (made). `npm start` serves the same page and finds the owner's own models for words, pictures, voice and music.
+4. **Desktop app** (maybe). The same thing without a terminal.
+
+## Keeping models and keys private
+
+- The public page holds no address and no key of ours. It never offers our models to visitors.
+- On your own computer, the server does the asking. The page is told only the names of what was found.
+- A visitor can type an address and a key for their own service. They stay in that browser, for as long as the tab is open unless "Remember" is ticked.
 
 ## Decided
 
@@ -22,8 +29,8 @@ First, RetroVerse Studios: a trailer for every cartridge, made from the command 
 
 ## To do
 
-- Record a person's play in the browser and turn it into a play script.
-- A free title font in the repo, so it runs the same on any computer.
-- Find the hits in the music and suggest where to cut.
+- Save what a person plays on the page as a play script for the command line.
+- Use the page's free title font (Cinzel) in the command line too.
+- Drag a chosen moment to a different one, shot by shot.
+- A narrator that runs inside the browser, so a voice needs no server.
 - Shorter and upright versions for phones.
-- Automated tests.

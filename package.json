@@ -3,5 +3,7 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "dependencies": { "6502.ts": "1.1.4" }
+  "scripts": { "build": "node app/build.mjs", "start": "node tools/serve.mjs", "test": "node tools/test-app.mjs" },
+  "dependencies": { "6502.ts": "1.1.4", "@fontsource/cinzel": "^5.0.0", "mp4-muxer": "5.2.2" },
+  "devDependencies": { "esbuild": "0.24.2" }
 }

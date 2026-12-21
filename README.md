@@ -4,11 +4,38 @@
 
 **[Watch the first trailer](https://trailerwright.retroverse.studio/)** (54 seconds, for Last Spur)
 
-Movie trailers for Atari 2600 games. Give it a cartridge, a short script of button presses and a list of shots, and it makes a video: real gameplay with the console's own sound, big title cards, paintings, a narrator and music that builds to a hit.
+Load an Atari 2600 ROM and get a movie trailer for it: real gameplay, big title cards, and music that builds to a hit. It all happens in your browser, and the ROM is not uploaded.
 
-**Status: proof of concept.** The command line tools below made one 54-second trailer, for [Last Spur](https://last-spur.retroverse.studio/). A web page where anyone can load a ROM and make a trailer comes next. [`BRIEF.md`](BRIEF.md) has the plan.
+There are two ways to make one:
 
-## How it works
+- **The page** ([`app/`](app/), built into [`site/`](site/)) plays the cartridge by itself, picks the best moments, performs its own score and saves an MP4. You can change the words, add pictures and music, or play the game yourself.
+- **The command line** follows a play script and a shot list you write, for full control. The [Last Spur](https://last-spur.retroverse.studio/) trailer was made this way.
+
+## Run the page on your computer, with your own AI models
+
+The page needs no AI. If you have models of your own, this lets it use them:
+
+```bash
+npm install
+npm start        # http://localhost:2600
+```
+
+The server looks for helpers on your computer and tells the page only their names. Addresses and keys stay in the server, and it answers only to your computer.
+
+| Helper | Where it looks |
+| --- | --- |
+| Words | Ollama if it is running, or `WORDS_URL`, `WORDS_KEY` and `WORDS_MODEL` for any OpenAI-style address |
+| Pictures | the [`limn`](https://github.com/michael-borck/limn) command and its own settings (`PICTURE_MODEL` to choose a model) |
+| Narrator | `VOICEBOX_URL` and `VOICE_TOKEN`; `NARRATOR` is the voice |
+| Music | the [`canturia`](https://github.com/michael-borck/canturia) command and its own settings (`MUSIC_ENGINE` to choose an engine) |
+
+Set these in the environment or in a `.env` file, which git ignores.
+
+On the public page, Settings takes the address of any OpenAI-style service for words, pictures and voice. It is kept in your browser, and requests go straight from your browser to that address.
+
+`npm run build` rebuilds the page. `npm test` and `node tools/test-settings.mjs` try it in a real Chrome.
+
+## How the command line works
 
 1. **Play.** `tools/record.mjs` plays the cartridge in an emulator with no window, following [a play script](trailers/last-spur/play.txt): `press down`, `hold up 170`, `wait until sh_state==2`. It saves named clips. The same script gives the same clips every time, so a changed game can be filmed again.
 2. **Speak.** `tools/voice.py` voices the lines in [the shot list](trailers/last-spur/trailer.json) on a Voicebox server, then lowers them and puts them in a big room.
@@ -16,7 +43,7 @@ Movie trailers for Atari 2600 games. Give it a cartridge, a short script of butt
 
 Paintings go in `build/art/` and music in `build/music/`. The first trailer's came from [Limn](https://github.com/michael-borck/limn) and [Canturía](https://github.com/michael-borck/canturia). Your own files work too.
 
-## Try it
+## Try the command line
 
 Needs Node, Python 3 with Pillow and NumPy, and ffmpeg. The title font comes from macOS for now, so other systems need the `FONT` line in `tools/trailer.py` changed.
 
@@ -33,7 +60,7 @@ Use it with games you made, or have permission to show.
 
 ## Who made this, and how
 
-Michael Borck had the idea and directs the work. Generative AI models wrote the code and the documents, and made the first trailer's paintings, music and voice. [`AI-USE.md`](AI-USE.md) says who did what and how it is checked.
+Michael Borck had the idea and directs the work. Generative AI models wrote the code and the documents, and composed the page's built-in score, and made the first trailer's paintings, music and voice. [`AI-USE.md`](AI-USE.md) says who did what and how it is checked.
 
 ## Licence
 

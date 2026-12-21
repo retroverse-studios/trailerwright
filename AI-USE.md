@@ -2,19 +2,22 @@
 
 ## What generative AI models did
 
-- **Code:** wrote the recorder, the voice step and the trailer maker in `tools/`.
-- **Trailers:** wrote the first trailer's play script, narration and shot list in `trailers/last-spur/`.
+- **Code:** wrote the page in `app/`, the recorder, the voice step, the trailer maker and the local server in `tools/`.
+- **Built-in score:** composed the music the page performs. It is code that plays notes and noise, not a recording.
+- **Trailers:** wrote the first trailer's play script, narration and shot list, from the game's own manual and gazetteer, in `trailers/last-spur/`.
 - **Pictures:** painted the pictures shown between the gameplay clips, through Limn.
 - **Music:** made the music, through Canturía.
 - **Voice:** the narrator is a text-to-speech model on Michael's own Voicebox server.
 - **Site:** designed and wrote the page in `site/`.
 - **Documents:** wrote the brief, the journal, the README and this file, from conversations with Michael Borck.
 
-The gameplay in a trailer is not generated. It is recorded from the real cartridge, and the button presses are listed in the play script. A trailer's last card says which parts are which.
+The page works without any AI model. It can use models that belong to the person using it, and the trailer's last card then says which parts they made.
+
+The gameplay in a trailer is not generated. It is recorded from the real cartridge, and the button presses are listed in the play script. On the page, the program or the visitor plays. A trailer's last card says which parts are which.
 
 ## What Michael did
 
-Had the idea: trailers that mix screenshots, live play, narration, paintings and music and feel epic. Chose the name. Decided it should be free for anyone to use with their own game, with a web page and a command line. Set the shape of the first trailer: open on the title screen, show the choices changing, start the game, play a little, then build.
+Had the idea: trailers that mix screenshots, live play, narration, paintings and music and feel epic. Chose the name. Decided it should be free for anyone to use with their own game, that the front page should be the tool itself with Last Spur as the example, and that people should connect their own AI models through a settings window. Set the shape of the first trailer: open on the title screen, show the choices changing, start the game, play a little, then build.
 
 ## What AI did not make
 
@@ -24,7 +27,7 @@ The emulator is 6502.ts, by Christian Speckner and contributors. ffmpeg joins th
 
 Michael checks a trailer by watching it, and has watched and approved the first one. He does not review the code line by line; the checks below do that job.
 
-The recorder stops with a message if a game stops drawing, and says so if a moment it waits for never comes. The trailer maker says so if a shot is longer than its clip. There are no automated tests yet.
+The recorder stops with a message if a game stops drawing, and says so if a moment it waits for never comes. The trailer maker says so if a shot is longer than its clip. Automated tests load cartridges into the page in a real Chrome, save the video and check the file. They also try playing by hand, the settings window, and that the local server refuses other websites.
 
 Mistakes may remain. If you find one, please open an issue or send a pull request: https://github.com/retroverse-studios/trailerwright/issues
 
