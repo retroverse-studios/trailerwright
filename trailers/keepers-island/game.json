@@ -1,0 +1,44 @@
+{
+ "title": "Island",
+ "maker": "RetroVerse Studios",
+ "address": "keepers.retroverse.studio/island",
+ "rom": "build/roms/05-island.bin",
+ "story": [
+  {
+   "say": "Spring, seventeen twenty. Sixteen settlers on a small island.",
+   "show": "Spring 1720. Sixteen settlers on a small island"
+  },
+  {
+   "say": "The company has made you governor."
+  },
+  {
+   "say": "For six years, the rain is kind."
+  }
+ ],
+ "cards": [
+  "Feed them",
+  "House them",
+  "Face the storm"
+ ],
+ "art": [
+  {
+   "paint": "Settlers landing from a small boat on a green empty island, 1720, tall ship at anchor behind. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A small island settlement with farms, huts and fishing boats in golden light, 1720s, a governor in a white shirt looking over it. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A huge black storm coming over the sea towards a tiny island settlement, 1726. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral seafaring trailer",
+  "about": "epic movie trailer score about a tiny island settlement and the coming storm. Opens very quiet: waves on sand and one solo fiddle"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "sub": "A Keepers game for the Atari 2600",
+ "play": {
+  "steps": "_120 F6 _90",
+  "wander": "LRUD"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "title": "Still Life",
+ "maker": "RetroVerse Studios",
+ "address": "still-life.retroverse.studio",
+ "rom": "../still-life/downloads/still-life-v1.1-rc1.bin",
+ "story": [
+  {
+   "say": "Here, there are no lines to clear."
+  },
+  {
+   "say": "The moment a piece lands, it comes alive."
+  },
+  {
+   "say": "Build shapes that hold still."
+  }
+ ],
+ "cards": [
+  "The blocks are alive",
+  "Keep them still",
+  "Or they bury you"
+ ],
+ "art": [
+  {
+   "paint": "Giant glowing coloured blocks falling from a dark sky into a deep stone well, one tiny person looking up. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "Glowing stone blocks in a dark well sprouting and growing like living things, green light. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A tower of blocks, half of them glowing and spreading like fire, about to topple. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral science fiction horror trailer",
+  "about": "epic movie trailer score about falling blocks that come alive. Opens very quiet: a slow heartbeat and glass scraping"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+}

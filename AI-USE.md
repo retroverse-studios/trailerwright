@@ -11,7 +11,7 @@
 - **Site:** designed and wrote the page in `site/`.
 - **Documents:** wrote the brief, the journal, the README and this file, from conversations with Michael Borck.
 
-The trailers for Wake Diver, County Seat and Piton were made the same way. Their words come from each game's own manual or page, and their paintings were already made for those games.
+The trailers for the other games were made the same way. Their words come from each game's own manual or page. Some of their paintings were already made for those games, and the rest were painted for the trailer. A program plays each game, following short directions written by the model. Five of the Keepers trailers use a build of the game that starts with a busy board, and the Phosphor Deep trailer follows a route found by that game's own test program.
 
 The page works without any AI model. It can use models that belong to the person using it, and the trailer's last card then says which parts they made.
 

@@ -1,0 +1,63 @@
+{
+ "title": "Arcade",
+ "maker": "RetroVerse Studios",
+ "address": "keepers.retroverse.studio/arcade",
+ "rom": "../keepers/site/arcade/arcade.bin",
+ "story": [
+  {
+   "say": "January, nineteen eighty-one. An empty room, and a loan.",
+   "show": "January 1981. An empty room, and a loan"
+  },
+  {
+   "say": "The crowds come, and the coin boxes fill."
+  },
+  {
+   "say": "Then, month by month, they thin."
+  }
+ ],
+ "cards": [
+  "Buy the machines",
+  "Empty the boxes",
+  "Survive the crash"
+ ],
+ "art": [
+  {
+   "file": "../keepers/art/series-key.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "paint": "A crowd of children round glowing arcade machines in 1982, warm orange and blue light, blank screens. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "An empty arcade at night, one attendant in a white shirt alone among dark machines, 1983. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral synthwave trailer",
+  "about": "epic movie trailer score about an arcade before the crash of 1983. Opens very quiet: a coin dropping and one distant synthesizer"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "sub": "A Keepers game for the Atari 2600",
+ "play": {
+  "steps": "_120 F6 _240 R22 _20 (D6 _60 R6 _50 F6 _90 (D6 _20)*4 F6 _60 R8 _30)*5",
+  "wander": "LRF",
+  "seconds": 80
+ },
+ "moments": [
+  7,
+  9.5,
+  22.5,
+  27,
+  35,
+  40,
+  45,
+  12.5,
+  20,
+  60,
+  70
+ ],
+ "hit": 62
+}

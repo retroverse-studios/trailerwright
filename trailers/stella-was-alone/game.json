@@ -1,0 +1,50 @@
+{
+ "title": "Stella\nWas Alone",
+ "maker": "RetroVerse Studios",
+ "address": "stellasevolution.retroverse.studio",
+ "rom": "../stellas-evolution/downloads/stella-was-alone-v1.0-rc3.bin",
+ "story": [
+  {
+   "say": "Stella wakes alone, in a black room."
+  },
+  {
+   "say": "She can walk, and she can jump."
+  },
+  {
+   "say": "She does not know why."
+  }
+ ],
+ "cards": [
+  "Find a friend",
+  "Find the light",
+  "The world turns over"
+ ],
+ "art": [
+  {
+   "file": "../stellas-evolution/games/01-stella-was-alone/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../stellas-evolution/games/01-stella-was-alone/art/boxart-b.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../stellas-evolution/art/series-key.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral emotional science fiction trailer",
+  "about": "epic movie trailer score about someone waking alone in the dark. Opens very quiet: one slow piano note at a time"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+}

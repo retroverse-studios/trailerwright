@@ -1,0 +1,60 @@
+{
+ "title": "Hands-on\nAlgorithms Lab",
+ "maker": "RetroVerse Studios",
+ "address": "hands-on-algorithms.retroverse.studio",
+ "rom": "../hands-on-algorithms-lab/downloads/hands-on-algorithms-lab.bin",
+ "story": [
+  {
+   "say": "Every problem has a trick."
+  },
+  {
+   "say": "The obvious answer is wrong."
+  },
+  {
+   "say": "Fifteen rooms to prove it."
+  }
+ ],
+ "cards": [
+  "Sort it",
+  "Shuffle it",
+  "Solve it"
+ ],
+ "art": [
+  {
+   "file": "../hands-on-algorithms-lab/assets/art/hero.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "paint": "A giant deck of blank cards frozen in the air mid shuffle above an orange desert plain under stars, 1981 paperback cover. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A tiny traveller at a crossroads of many glowing paths on a dark plain, one path shining, 1981 paperback cover. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral mystery trailer",
+  "about": "epic movie trailer score about solving impossible puzzles. Opens very quiet: slow plucked strings, like a clockwork"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "play": {
+  "steps": "_120 F6 _110  F6 _110 F6 _40 F6 _150 S6 _90 F6 _110 (D6 _25)*1 F6 _110 F6 _40 F6 _150 S6 _90 F6 _110 (D6 _25)*2 F6 _110 F6 _40 F6 _150 S6 _90 F6 _110 (D6 _25)*3 F6 _110 F6 _40 F6 _150 S6 _90 F6 _110 (D6 _25)*4 F6 _110 F6 _40 F6 _150 S6 _90 F6 _110 (D6 _25)*5 F6 _110 F6 _40 F6 _150 S6 _90 F6 _110 (D6 _25)*6 F6 _110 F6 _40 F6 _150 S6 _90",
+  "seconds": 72
+ },
+ "moments": [
+  17,
+  36.5,
+  47,
+  27,
+  60,
+  69.8,
+  7.2,
+  18,
+  37.5,
+  60.4,
+  70.5
+ ],
+ "hit": 37.4
+}

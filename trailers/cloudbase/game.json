@@ -1,0 +1,51 @@
+{
+ "title": "Cloudbase",
+ "maker": "RetroVerse Studios",
+ "address": "deep-six.retroverse.studio/cloudbase",
+ "rom": "../deep-six/hub/cloudbase/cloudbase.bin",
+ "story": [
+  {
+   "say": "The mine opens in daylight."
+  },
+  {
+   "say": "You hang under a wing with no engine."
+  },
+  {
+   "say": "Climb, before the sun goes down."
+  }
+ ],
+ "cards": [
+  "Find the rising air",
+  "Mind the eagles",
+  "Reach the cloud"
+ ],
+ "art": [
+  {
+   "file": "../deep-six/games/06-cloudbase/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "file": "../deep-six/games/06-cloudbase/art/boxart-s23.png",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "file": "../deep-six/games/06-cloudbase/art/boxart-s47.png",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral soaring adventure trailer",
+  "about": "epic movie trailer score for a glider climbing out of a gorge towards the clouds. Opens very quiet: wind and one lone flute"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "hit": 72.3
+}

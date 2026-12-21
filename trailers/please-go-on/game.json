@@ -1,0 +1,39 @@
+{
+ "title": "Please Go On",
+ "maker": "RetroVerse Studios",
+ "address": "please-go-on.retroverse.studio",
+ "rom": "../please-go-on/downloads/please-go-on.bin",
+ "story": [
+  {
+   "say": "Gannet Rock, eighteen seventy-one. The lamp went dark for an hour.",
+   "show": "Gannet Rock, 1871. The lamp went dark for an hour"
+  },
+  {
+   "say": "By morning, a boat was on the reef."
+  },
+  {
+   "say": "The keeper swears the light never went out."
+  }
+ ],
+ "cards": [
+  "Four witnesses",
+  "Every word is a clue",
+  "Who put the light out?"
+ ],
+ "art": [
+  {
+   "paint": "A Victorian lighthouse on a bare rock in a stormy night sea, 1871, its great lamp completely dark, one tiny lit window near the base. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A wooden supply boat wrecked on a reef at grey dawn below a lighthouse on a rock, 1871. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "Inside a Victorian lighthouse, an old keeper in a dark coat beside the great unlit lamp, holding a candle. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral gothic mystery trailer",
+  "about": "epic movie trailer score for a Victorian lighthouse mystery. Opens very quiet: a foghorn, sea on rocks and one violin"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+}

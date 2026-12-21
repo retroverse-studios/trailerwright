@@ -1,0 +1,57 @@
+{
+ "title": "Paddock",
+ "maker": "RetroVerse Studios",
+ "address": "keepers.retroverse.studio/paddock",
+ "rom": "build/roms/03-paddock.bin",
+ "story": [
+  {
+   "say": "An expedition came home from a lost valley."
+  },
+  {
+   "say": "It did not come home alone."
+  },
+  {
+   "say": "Now you keep the fence."
+  }
+ ],
+ "cards": [
+  "Feed them",
+  "Fence them",
+  "Pray for a quiet 1931"
+ ],
+ "art": [
+  {
+   "paint": "A 1925 steam ship unloading a huge wooden crate at a foggy dock, a dinosaur's eye visible through the slats. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "An iguanodon in a tall wooden pen at dawn, 1920s, a small keeper in a white shirt with a bucket. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A broken wooden fence at night in a storm, huge three toed footprints in the mud leading away, 1930s park. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral monster adventure trailer",
+  "about": "epic movie trailer score about a park of living dinosaurs in the 1920s. Opens very quiet: slow heavy footsteps and nervous strings"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "sub": "A Keepers game for the Atari 2600",
+ "play": {
+  "steps": "_120 F6 _90",
+  "wander": "LRF"
+ },
+ "moments": [
+  4,
+  10,
+  22.5,
+  27.5,
+  31,
+  40,
+  44,
+  12.5,
+  60.5,
+  47,
+  50
+ ],
+ "hit": 45
+}

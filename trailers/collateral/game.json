@@ -1,0 +1,55 @@
+{
+ "title": "Collateral",
+ "maker": "RetroVerse Studios",
+ "address": "collateral.retroverse.studio",
+ "rom": "../collateral/downloads/collateral.bin",
+ "story": [
+  {
+   "say": "You owe the bank for the ship."
+  },
+  {
+   "say": "The ship is the security."
+  },
+  {
+   "say": "Out here, all news is old."
+  }
+ ],
+ "cards": [
+  "Take the job",
+  "Make the payment",
+  "Keep the ship"
+ ],
+ "art": [
+  {
+   "paint": "A small battered freight spaceship alone at the edge of settled space, one distant port lit in the dark. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "Inside a cramped spaceship bridge, a worried captain with a crew of four behind, looking at an unseen light. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A small battered spaceship on a landing pad in a rocky desert on another planet, two moons in the sky, a tall dark windowless bank tower looming behind it. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral space western trailer",
+  "about": "epic movie trailer score about a small ship in debt at the edge of settled space. Opens very quiet: one slow guitar in empty space"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "play": {
+  "steps": "_150 F6 _90 (D6 _10)*8 F6 _60 (R6 _12 F6 _70 D6 _12 F6 _70 S6 _40 R6 _12 F6 _70 U6 _12 F6 _70 S6 _40)*5 (L6 _12 F6 _70 D6 _12 F6 _70 S6 _40)*6"
+ },
+ "moments": [
+  5,
+  12.5,
+  30,
+  25,
+  15.5,
+  70,
+  45,
+  8,
+  27.5,
+  20,
+  57
+ ],
+ "hit": 71.5
+}

@@ -1,0 +1,38 @@
+{
+ "title": "Two Voices",
+ "maker": "RetroVerse Studios",
+ "address": "two-voices.retroverse.studio",
+ "rom": "../two-voices/site/two-voices-christmas.bin",
+ "story": [
+  {
+   "say": "Two sound channels. That is all it has."
+  },
+  {
+   "say": "One for the tune. One for the bass."
+  },
+  {
+   "say": "The rest is you."
+  }
+ ],
+ "cards": [
+  "Sing",
+  "Play",
+  "Every verse"
+ ],
+ "art": [
+  {
+   "paint": "A family singing together round a glowing old wooden television at Christmas, snow at the window, tree with coloured lights. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "Two beams of coloured light, one gold and one blue, twisting together over a snowy village at night. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A crowd of sailors singing on the deck of a tall ship at sunset. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral uplifting choral trailer",
+  "about": "epic movie trailer score about people singing together at Christmas. Opens very quiet: one child's voice humming, then a second"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+}

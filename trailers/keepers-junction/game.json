@@ -1,0 +1,57 @@
+{
+ "title": "Junction",
+ "maker": "RetroVerse Studios",
+ "address": "keepers.retroverse.studio/junction",
+ "rom": "build/roms/02-junction.bin",
+ "story": [
+  {
+   "say": "Spring, eighteen ninety. One track, one engine, and a loan.",
+   "show": "Spring 1890. One track, one engine, and a loan"
+  },
+  {
+   "say": "Keep the trains running."
+  },
+  {
+   "say": "Then the prices fall, and the bills do not."
+  }
+ ],
+ "cards": [
+  "Turn them round",
+  "Open the line",
+  "Outlast the slump"
+ ],
+ "art": [
+  {
+   "paint": "A lonely country railway junction in spring 1890, one small steam engine at the platform, a stationmaster in a white shirt. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "Three steam trains arriving at a busy country junction, smoke against a golden sky, 1890s. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A silent railway platform under a grey winter sky, one engine cold on the track, a stationmaster waiting. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral americana railway trailer",
+  "about": "epic movie trailer score about a country railway junction facing hard times. Opens very quiet: a far off train whistle and one banjo"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "sub": "A Keepers game for the Atari 2600",
+ "play": {
+  "steps": "_120 F6 _90 (F6 _40 R130 _30 F6 L90 _40)*20"
+ },
+ "moments": [
+  4,
+  6.5,
+  9,
+  11.5,
+  13,
+  8,
+  10.5,
+  3.2,
+  5.8,
+  12.4,
+  14.2
+ ],
+ "hit": 14
+}

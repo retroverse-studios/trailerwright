@@ -1,0 +1,53 @@
+{
+ "title": "Agar",
+ "maker": "RetroVerse Studios",
+ "address": "agar.retroverse.studio",
+ "rom": "../agar/downloads/agar-v0.5.bin",
+ "story": [
+  {
+   "say": "A culture, sown in a jar of jelly."
+  },
+  {
+   "say": "You cannot tell it what to do."
+  },
+  {
+   "say": "You can only change its world."
+  }
+ ],
+ "cards": [
+  "Give it water",
+  "Cut it back",
+  "Watch it live"
+ ],
+ "art": [
+  {
+   "paint": "A glass jar on a dark laboratory bench at night, glowing green moss growing inside it on clear jelly, one lamp. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A shelf of old laboratory bottles, each glowing a different colour, in a dark room. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "Close view of a vast glowing green culture spreading across a jar like a forest seen from the air. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral science fiction trailer",
+  "about": "epic movie trailer score about something alive growing in a jar in a dark laboratory. Opens very quiet: slow glass tones and one soft synthesizer pulse"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "play": {},
+ "moments": [
+  4.5,
+  14.5,
+  45,
+  46.5,
+  50,
+  52,
+  55,
+  60,
+  62.5,
+  65,
+  67.5
+ ],
+ "hit": 70.5
+}

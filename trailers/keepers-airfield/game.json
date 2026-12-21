@@ -1,0 +1,58 @@
+{
+ "title": "Airfield",
+ "maker": "RetroVerse Studios",
+ "address": "keepers.retroverse.studio/airfield",
+ "rom": "build/roms/06-airfield.bin",
+ "story": [
+  {
+   "say": "Spring, nineteen forty-six. A grass runway, and a debt.",
+   "show": "Spring 1946. A grass runway, and a debt"
+  },
+  {
+   "say": "Every plane that lands needs you."
+  },
+  {
+   "say": "And the grass keeps growing."
+  }
+ ],
+ "cards": [
+  "Fuel them",
+  "Mend them",
+  "Hold the field"
+ ],
+ "art": [
+  {
+   "paint": "A quiet country grass airstrip at sunrise, 1946, a wooden shed and one small propeller plane. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A mechanic in a white shirt mending a propeller plane in a lit hangar at night, 1940s. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "Small propeller planes circling a grass airfield under a towering evening sky, 1950. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral aviation trailer",
+  "about": "epic movie trailer score for a country airfield after the war. Opens very quiet: a far off propeller and one solo trumpet"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "sub": "A Keepers game for the Atari 2600",
+ "play": {
+  "steps": "_120 F6 _90",
+  "wander": "LRUD"
+ },
+ "moments": [
+  3,
+  6,
+  9,
+  12.5,
+  15,
+  17.5,
+  10.5,
+  4.5,
+  13.8,
+  16.4,
+  19.5
+ ],
+ "hit": 13.5
+}

@@ -1,0 +1,51 @@
+{
+ "title": "B3/S23",
+ "maker": "RetroVerse Studios",
+ "address": "b3s23.retroverse.studio",
+ "rom": "../b3s23/downloads/b3s23-v1.1-rc6.bin",
+ "story": [
+  {
+   "say": "On a plain without end, the cells are waiting."
+  },
+  {
+   "say": "Each lives or dies by its neighbours."
+  },
+  {
+   "say": "You are not a player. You are a creator."
+  }
+ ],
+ "cards": [
+  "Cities rise",
+  "Fleets take flight",
+  "Empires crumble"
+ ],
+ "art": [
+  {
+   "file": "../b3s23/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "file": "../b3s23/art/boxart-b.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../b3s23/art/boxart-c.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral science fiction trailer",
+  "about": "epic movie trailer score about creating a universe from a handful of cells. Opens very quiet: one high choir note over a vast empty plain"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "B three, S twenty-three"
+}

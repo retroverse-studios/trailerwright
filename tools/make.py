@@ -2,6 +2,7 @@
 
     python3 tools/make.py wake-diver [county-seat ...] [--draft] [--voice bm_lewis]
     python3 tools/make.py wake-diver --moments      a sheet of the robot's play, with times to pick from
+    python3 tools/make.py wake-diver --parts        paint, compose and play what is missing, but do not cut the trailer
     python3 tools/make.py wake-diver --new music    throw one part away and make it again (play, voice or music)
 
 The file is trailers/GAME/game.json. Change it and run this again: only the parts that
@@ -9,9 +10,14 @@ changed are remade. In it:
 
     title, maker, address      words for the cards; "end" is the last card
     rom, cart, seed            the cartridge, its bank switching if it is not recognised, another robot run
+    play                       direct the robot: {"steps": "_60 F6 (R40 F6)*3", "wander": "LRF", "seconds": 75}. Hold
+                               U D L R (stick), F (fire), S (Select), X (Reset) or _ (nothing) for so many frames.
+                               "skip": 60 keeps the title, then jumps ahead to that many seconds
     story                      three lines: "say" is spoken (and shown, unless there is a "show")
     cards                      three short cards, spoken and shown
-    art                        three pictures, as a path, or {"file", "focus": [x, y], "width": 0 to 1} for a part of one
+    art                        three pictures, as a path, or {"file", "focus": [x, y], "width": 0 to 1} for a part of one,
+                               or {"paint": "what is in it"} to have Limn paint it (add "seed": 2 for another try)
+    sub                        the line under the title, if not "For the Atari 2600"
     voice                      a voice on the Voicebox server
     music                      {"file": "take1.mp3"} from build/music/GAME, or {"genre", "about"} to compose one
     credit                     what generative AI models made, for the last card
@@ -40,10 +46,11 @@ def stale(mark, *what):
 
 
 def play(name, g):
-    out, rom = B / "clips" / name, (ROOT / g["rom"]).resolve()
-    done = stale(out / ".made", hashlib.sha256(rom.read_bytes()).hexdigest(), g.get("cart"), g.get("seed", 1), (ROOT / "app/play.js").read_text(), (ROOT / "tools/robot.mjs").read_text())
+    out, rom, how = B / "clips" / name, (ROOT / g["rom"]).resolve(), g.get("play", {})
+    done = stale(out / ".made", hashlib.sha256(rom.read_bytes()).hexdigest(), g.get("cart"), g.get("seed", 1), how, (ROOT / "app/play.js").read_text(), (ROOT / "tools/robot.mjs").read_text())
     if done:
-        run("node", B / "robot.mjs", rom, out, "--seed", g.get("seed", 1), *(["--cart", g["cart"]] if g.get("cart") else []))
+        run("node", B / "robot.mjs", rom, out, "--seed", g.get("seed", 1), *(["--cart", g["cart"]] if g.get("cart") else []),
+            *[x for k, v in how.items() for x in (f"--{k}", v)])
         done()
     return json.loads((out / "play.json").read_text())
 
@@ -67,7 +74,7 @@ def moments(name, meta):
 
 def lines(g):
     said = {f"story{i}": s["say"] for i, s in enumerate(g["story"])}
-    said |= {f"card{i}": c.rstrip(".") + "." for i, c in enumerate(g["cards"])}
+    said |= {f"card{i}": c if c[-1] in ".?!" else c + "." for i, c in enumerate(g["cards"])}
     return said | {"title": g.get("say_title", g["title"]) + "."}
 
 
@@ -83,13 +90,26 @@ def voice(name, g):
             marks[k]()
 
 
+def paint(out, i, a):
+    f = out / f"painted-{i}.png"
+    done = stale(out / f".painted-{i}", a["paint"], a.get("seed"))
+    if done or not f.exists():
+        with open(out / f"painted-{i}.log", "w") as log:
+            run("limn", "generate", "-s", os.environ.get("PICTURE_SIZE", "1344x768"), "-o", f, *(["--seed", a["seed"]] if "seed" in a else []), "--", a["paint"], stdout=log, stderr=log)
+        if done:
+            done()
+    return f
+
+
 def art(name, g):
     """Cut each picture to the shape of the screen."""
     out = B / "art" / name
     out.mkdir(parents=True, exist_ok=True)
     for i, a in enumerate(g["art"]):
         a = a if isinstance(a, dict) else {"file": a}
-        im = Image.open(ROOT / a["file"]).convert("RGB")
+        im = Image.open(paint(out, i, a) if "paint" in a else ROOT / a["file"]).convert("RGB")
+        if "paint" in a:                             # paintings have rough edges
+            im = im.crop((14, 14, im.width - 14, im.height - 14))
         w = im.width * a.get("width", 1)
         h = w * 9 / 16
         if h > im.height:
@@ -118,7 +138,16 @@ def music(name, g):
     first, last = int(36 * 50), min(len(e) - 25, int(52 * 50))
     rise = [e[i:i + 25].sum() - 0.8 * e[i - 25:i].sum() for i in range(first, last)]
     hit = m.get("hit", (first + int(np.argmax(rise))) / 50)
-    return {"file": f"{name}/{f.name}", "volume": m.get("volume", 1.25), "at": max(0, HIT - hit), "from": max(0, hit - HIT)}
+    at, start = max(0, HIT - hit), max(0, hit - HIT)
+    # If it starts late or dies away before the last card, its own quiet opening fills the gap.
+    late = e[int((start + 47 - at) * 50):int((start + 51 - at) * 50)]
+    fill = [[0, round(at + 1.5, 2)]] if at > 1 else []
+    if len(late) < 150 or np.sqrt((late ** 2).mean()) < 0.03:
+        fill.append([44.5, 8.0])
+    open_from = next((i for i, v in enumerate(e) if v > 0.006), 0) / 50
+    quiet = np.sqrt((e[int(open_from * 50):int(open_from * 50) + 400] ** 2).mean())
+    return {"file": f"{name}/{f.name}", "volume": m.get("volume", 1.25), "at": at, "from": start,
+            "fill": fill, "fill_from": open_from, "fill_volume": round(float(np.clip(0.07 / max(quiet, 1e-4), 0.5, 6)), 2)}
 
 
 def cut(name, g, meta, score):
@@ -157,8 +186,8 @@ def cut(name, g, meta, score):
         clip(35 + i * 0.625, c[7 + i], zoom=[1.05, 1.12], **{"in": "flash"})
     clip(37.5, hit - LEAD, zoom=[1.0, 1.25], sound=0.6, **{"in": "fade", "in_time": 0.3})
     clip(HIT, hit, zoom=[1.25, 1.05], sound=1.2, **{"in": "flash"})
-    S.append({"at": 42.5, "art": f"{name}/0", "dim": 0.42, "zoom": [1.14, 1.0], "over": g["title"].upper(), "small": "FOR THE ATARI 2600",
-              "size": 230, "small_size": 50, "in": "flash", "out": "fade"})
+    S.append({"at": 42.5, "art": f"{name}/0", "dim": 0.42, "zoom": [1.14, 1.0], "over": g["title"].upper(), "small": g.get("sub", "For the Atari 2600").upper(),
+              "size": 150 if "\n" in g["title"] else 230, "small_size": 50, "in": "flash", "out": "fade"})
     S.append({"at": 47.5, "card": g.get("end", "Play it now in your browser").upper(), "small": g["address"], "size": 60, "small_size": 46,
               "in": "fade", "in_time": 0.4, "out": "fade", "out_time": 0.9,
               "foot": "Game footage recorded from the cartridge\n" + g["credit"]})
@@ -194,9 +223,12 @@ def one(name, flags):
         return moments(name, meta)
     work = B / "make" / name
     work.mkdir(parents=True, exist_ok=True)
-    voice(name, g)
     art(name, g)
-    spec, at = cut(name, g, meta, music(name, g))
+    score = music(name, g)
+    if "--parts" in flags:
+        return
+    voice(name, g)
+    spec, at = cut(name, g, meta, score)
     (work / "trailer.json").write_text(json.dumps(spec, indent=1))
     run("python3", "tools/trailer.py", work / "trailer.json", *(["--draft"] if "--draft" in flags else []))
     captions(name, g, at)

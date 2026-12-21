@@ -1,0 +1,67 @@
+{
+ "title": "Downclimb",
+ "maker": "RetroVerse Studios",
+ "address": "deep-six.retroverse.studio/downclimb",
+ "rom": "../deep-six/hub/downclimb/downclimb.bin",
+ "story": [
+  {
+   "say": "The hatch on the sea floor opened inward, onto air."
+  },
+  {
+   "say": "Under it hung a rope that was not old."
+  },
+  {
+   "say": "The rope you hang is your only way back."
+  }
+ ],
+ "cards": [
+  "Climb down",
+  "Find the shovel",
+  "Climb out"
+ ],
+ "art": [
+  {
+   "file": "../deep-six/games/02-downclimb/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "file": "../deep-six/games/02-downclimb/art/boxart-b.png",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "file": "../deep-six/games/02-downclimb/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.95
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral adventure trailer",
+  "about": "epic movie trailer score for a climber going down a dry shaft under the sea. Opens very quiet: a creaking rope and one low cello"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "play": {
+  "steps": "_150 F6 _60 R260 (L3 D10)*50 (R4 D10)*50 (L4 D10)*60 (R4 D10)*60 (L4 D10)*60"
+ },
+ "moments": [
+  8.5,
+  27,
+  49,
+  52,
+  62,
+  67,
+  69,
+  9.8,
+  47,
+  72,
+  64
+ ],
+ "hit": 70
+}

@@ -1,0 +1,64 @@
+{
+ "title": "Many Worlds",
+ "maker": "RetroVerse Studios",
+ "address": "many-worlds.retroverse.studio",
+ "rom": "../many-worlds/downloads/many-worlds.bin",
+ "story": [
+  {
+   "say": "Every answer splits the universe."
+  },
+  {
+   "say": "One stick. Two answers."
+  },
+  {
+   "say": "No taking it back."
+  }
+ ],
+ "cards": [
+  "Six worlds",
+  "Forty-eight ways to lose",
+  "One dragon on the payroll"
+ ],
+ "art": [
+  {
+   "file": "../many-worlds/art/key.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../many-worlds/art/neon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../many-worlds/art/crown.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral fantasy adventure trailer",
+  "about": "epic movie trailer score about choices that split the universe. Opens very quiet: a music box and a held breath"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "moments": [
+  7.3,
+  27.3,
+  53,
+  59,
+  64,
+  17.3,
+  31.7,
+  71.6,
+  20.4,
+  22,
+  54
+ ],
+ "hit": 71.4
+}

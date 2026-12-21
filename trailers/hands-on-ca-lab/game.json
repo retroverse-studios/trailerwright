@@ -1,0 +1,65 @@
+{
+ "title": "Hands-on\nCA Lab",
+ "maker": "RetroVerse Studios",
+ "address": "hands-on-ca.retroverse.studio",
+ "rom": "../hands-on-ca-lab/downloads/hands-on-ca-lab.bin",
+ "story": [
+  {
+   "say": "Each rule would fit on the back of your hand."
+  },
+  {
+   "say": "Small rules."
+  },
+  {
+   "say": "Things nobody told them to do."
+  }
+ ],
+ "cards": [
+  "Follow the ant",
+  "Drop the grain",
+  "Set the forest alight"
+ ],
+ "art": [
+  {
+   "file": "../hands-on-ca-lab/art/hero-11.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../hands-on-ca-lab/art/hero-23.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../hands-on-ca-lab/art/hero-47.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral science fiction trailer",
+  "about": "epic movie trailer score about tiny rules that grow into something vast. Opens very quiet: single notes on a glass harmonica"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Hands-on C. A. Lab",
+ "moments": [
+  70,
+  16.9,
+  24.8,
+  28.6,
+  33.2,
+  35,
+  64,
+  8.5,
+  29.5,
+  71.5,
+  62.5
+ ],
+ "hit": 26.7
+}

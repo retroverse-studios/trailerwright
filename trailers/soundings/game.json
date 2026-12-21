@@ -1,0 +1,50 @@
+{
+ "title": "Soundings",
+ "maker": "RetroVerse Studios",
+ "address": "deep-six.retroverse.studio/soundings",
+ "rom": "../deep-six/hub/soundings/soundings.bin",
+ "story": [
+  {
+   "say": "The ping went down, and the sea floor sent it back."
+  },
+  {
+   "say": "Then something underneath sent it back again."
+  },
+  {
+   "say": "Six thousand fathoms down, there is a hatch."
+  }
+ ],
+ "cards": [
+  "One pilot",
+  "One tank of air",
+  "One way down"
+ ],
+ "art": [
+  {
+   "file": "../deep-six/games/01-soundings/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "file": "../deep-six/art/series-key.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../deep-six/games/01-soundings/art/boxart-b.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral deep sea trailer",
+  "about": "epic movie trailer score for a one-man submarine going down a trench. Opens very quiet: slow sonar pings and black water"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+}

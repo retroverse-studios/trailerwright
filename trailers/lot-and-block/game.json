@@ -1,0 +1,68 @@
+{
+ "title": "Lot & Block",
+ "maker": "RetroVerse Studios",
+ "address": "lot-and-block.retroverse.studio",
+ "rom": "../lot-and-block/site/lot-and-block.bin",
+ "story": [
+  {
+   "say": "It begins with empty land."
+  },
+  {
+   "say": "One road. One house. One lot at a time."
+  },
+  {
+   "say": "You have until year twenty-five."
+  }
+ ],
+ "cards": [
+  "Lay the road",
+  "Raise the town",
+  "Make it a city"
+ ],
+ "art": [
+  {
+   "file": "../lot-and-block/art/hero-11.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../lot-and-block/art/box.png",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "file": "../lot-and-block/art/hero.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral americana trailer",
+  "about": "epic movie trailer score about a town rising from empty land. Opens very quiet: one lonely piano and wind over grass"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Lot and Block",
+ "play": {
+  "steps": "_120 F6 _90 (F5 _8 R5 _8)*9 D5 _10 S6 _20 (F5 _8 L5 _8)*9 U5 _8 U5 _10 (F5 _8 R5 _8)*9 S6 _20 D5 _8 D5 _8 D5 _10 (F5 _8 L5 _8)*5 S6 _15 (F5 _8 L5 _8)*3 S6 _15 F5 _30 (S6 _20)*3 (R5 _30 R5 _30 U5 _30 L5 _30 L5 _30 D5 _30)*30"
+ },
+ "moments": [
+  8,
+  13,
+  16,
+  21,
+  28,
+  33,
+  38,
+  42,
+  47,
+  55,
+  62
+ ],
+ "hit": 45
+}

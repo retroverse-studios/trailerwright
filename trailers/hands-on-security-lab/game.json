@@ -1,0 +1,55 @@
+{
+ "title": "Hands-on\nSecurity Lab",
+ "maker": "RetroVerse Studios",
+ "address": "hands-on-security.retroverse.studio",
+ "rom": "../hands-on-security-lab/downloads/hands-on-security-lab.bin",
+ "story": [
+  {
+   "say": "Three walls. Sixteen controls."
+  },
+  {
+   "say": "One attacker."
+  },
+  {
+   "say": "Four pixels wide."
+  }
+ ],
+ "cards": [
+  "Raise the walls",
+  "Crack the password",
+  "Risk never reaches zero"
+ ],
+ "art": [
+  {
+   "paint": "A colossal fortress with three rings of walls under siege at night, searchlights sweeping, storm clouds. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "One small glowing red cube alone on a dark plain, facing an enormous fortress gate. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "Extreme low view of a single glowing red cube slipping through a crack in a giant stone wall. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral thriller trailer",
+  "about": "epic movie trailer score for a fortress under attack. Opens very quiet: one distant alarm and low strings"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "play": {
+  "steps": "_150 F6 _100 F6 (_90 R6 _50 F6)*9 S6 _110 D6 _30 F6 _110 F6 _260 F6 _160 S6 _110 (D6 _30)*2 F6 _110 F6 _320 S6 _110 (D6 _30)*3 F6 _110 F6 _400 S6 _110"
+ },
+ "moments": [
+  5,
+  8,
+  12,
+  33,
+  47,
+  59.5,
+  16,
+  20,
+  22.5,
+  61,
+  36
+ ],
+ "hit": 18
+}

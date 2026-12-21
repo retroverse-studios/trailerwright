@@ -176,6 +176,9 @@ def sound(spec, shots, total, out):
 
     m = spec["music"]
     add(["-ss", str(m.get("from", 0)), "-i", B / "music" / m["file"]], f"volume={m.get('volume', 0.9)},adelay={int(m.get('at', 0) * 1000)}:all=1", beds)
+    for at, d in m.get("fill", []):                  # the quiet opening again, under a gap
+        add(["-ss", str(m["fill_from"]), "-t", str(d), "-i", B / "music" / m["file"]],
+            f"volume={m['fill_volume']},afade=t=in:d=1.5,afade=t=out:st={max(0, d - 2)}:d=2,adelay={int(at * 1000)}:all=1", beds)
     for s in shots:
         if "clip" in s and s.get("sound", 0.5) > 0:
             d = s["frames"] / FPS

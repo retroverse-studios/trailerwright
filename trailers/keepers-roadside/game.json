@@ -1,0 +1,44 @@
+{
+ "title": "Roadside",
+ "maker": "RetroVerse Studios",
+ "address": "keepers.retroverse.studio/roadside",
+ "rom": "build/roms/04-roadside.bin",
+ "story": [
+  {
+   "say": "Spring, nineteen fifty. A gas station on a two-lane highway.",
+   "show": "Spring 1950. A gas station on a two-lane highway"
+  },
+  {
+   "say": "Every year, more cars."
+  },
+  {
+   "say": "Then the bypass opens."
+  }
+ ],
+ "cards": [
+  "Serve them",
+  "Build",
+  "Outlast the bypass"
+ ],
+ "art": [
+  {
+   "paint": "A small gas station alone on a two lane desert highway at dawn, 1950, one car arriving. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A busy 1950s roadside at dusk, diner, motel and gas station glowing with blank neon, many cars. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "An empty old highway with a closed diner, a new raised motorway full of lights far behind it, 1957. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral americana trailer",
+  "about": "epic movie trailer score about a roadside gas station in the 1950s. Opens very quiet: a lonely slide guitar and passing cars"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "sub": "A Keepers game for the Atari 2600",
+ "play": {
+  "steps": "_120 F6 _90",
+  "wander": "LRF"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "title": "Phosphor Deep",
+ "maker": "RetroVerse Studios",
+ "address": "phosphor-deep.retroverse.studio",
+ "rom": "../phosphor-deep/downloads/phosphor-deep-prototype-9.bin",
+ "story": [
+  {
+   "say": "Long ago, something fell into the Ember Waste."
+  },
+  {
+   "say": "It is still burning down there."
+  },
+  {
+   "say": "Its splinters lie in six dungeons."
+  }
+ ],
+ "cards": [
+  "Go deeper",
+  "Wake the dragon",
+  "Get out alive"
+ ],
+ "art": [
+  {
+   "paint": "A burning green star falling onto a dark desert waste at night, long trail of green light. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A lone adventurer with a torch at the top of worn stone stairs, green light glowing far below. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A huge dragon asleep on stone in a red lit cavern, a tiny adventurer creeping past. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral dark fantasy trailer",
+  "about": "epic movie trailer score for a descent into a burning dungeon. Opens very quiet: dripping water and a low monk choir"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "play": {
+  "steps": "_60 D10 _10 F10 _50 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 R10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 R10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 R10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 R10 _10 U10 _10 U10 _10 U10 _10 U10 _10 R10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 R10 _10 U10 _10 R10 _10 U10 _10 R10 _30 F10 _100 L10 _40 F10 _70 D10 _10 D10 _10 R10 _10 RD10 _10 D10 _10 D10 _10 RD10 _10 RD10 _10 F10 _70 RD10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 D10 _10 RD10 _10 F10 _70 L10 _10 L10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 R10 _10 R10 _10 R10 _10 RD10 _10 R10 _10 R10 _10 R10 _10 R10 _10 RU10 _10 R10 _10 R10 _10 L10 _10 L10 _10 LD10 _10 L10 _10 L10 _10 L10 _10 L10 _10 LU10 _10 L10 _10 L10 _10 L10 _10 F10 _70 L10 _10 L10 _10 L10 _10 LU10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 D10 _10 D10 _10 LD10 _10 D10 _10 D10 _10 D10 _10 F10 _70 LU10 _10 L10 _10 L10 _10 L10 _10 D10 _10 L10 _10 L10 _10 LU10 _10 U10 _10 U10 _10 LU10 _10 L10 _10 U10 _10 U10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 U10 _10 U10 _10 F10 _70 L10 _10 L10 _10 LD10 _10 L10 _10 L10 _10 LU10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 RU10 _10 RU10 _10 L10 _10 L10 _10 L10 _10 LD10 _10 LD10 _10 F10 _70 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 RU10 _10 RD10 _10 U10 _10 U10 _10 U10 _10 L10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 LU10 _10 L10 _10 L10 _10 LU10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 LD10 _10 L10 _10 L10 _10 L10 _10 L10 _10 LU10 _10 L10 _13 F10 _90 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 U10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 U10 _10 U10 _10 L10 _10 L10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 U10 _10 F10 _70 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 RD10 _10 D10 _10 D10 _10 D10 _10 D10 _10 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 RD10 _10 LU10 _10 L10 _10 L10 _10 L10 _10 L10 _10 D10 _10 L10 _10 L10 _10 LU10 _10 LU10 _10 LD10 _10 LD10 _10 R10 _10 R10 _10 R10 _10 R10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10 _10 RU10 _10 R10 _10 RD10 _10 R10 _10 R10 _10 U10 _10 R10 _10 R10 _10 U10 _10 U10 _10 U10 _10 U10 _10 LU10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 F10 _70 D10 _10 D10 _10 R10 _10 R10 _10 D10 _10 D10 _10 D10 _10 D10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 L10 _10 D10 _10 F10 _70 R10 _10 R10 _10 R10 _10 R10 _10 R10 _10 F10 _10 F10 _10 F10 _10 F10 _10 F10",
+  "skip": 23.5,
+  "seconds": 105
+ },
+ "moments": [
+  8,
+  14.6,
+  25,
+  31,
+  41.5,
+  50.5,
+  58,
+  62,
+  64.5,
+  95.5,
+  97.5
+ ],
+ "hit": 98.4,
+ "opening": 5.5
+}

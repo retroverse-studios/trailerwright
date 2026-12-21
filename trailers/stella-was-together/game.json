@@ -1,0 +1,51 @@
+{
+ "title": "Stella\nWas Together",
+ "maker": "RetroVerse Studios",
+ "address": "stellasevolution.retroverse.studio",
+ "rom": "../stellas-evolution/downloads/stella-was-together-v1.0-rc3.bin",
+ "story": [
+  {
+   "say": "This time, she is not alone."
+  },
+  {
+   "say": "Three heroes. Eleven floors."
+  },
+  {
+   "say": "Nobody reaches the top alone."
+  }
+ ],
+ "cards": [
+  "Climb together",
+  "Two truths at once",
+  "The tower turns over"
+ ],
+ "art": [
+  {
+   "file": "../stellas-evolution/games/02-stella-was-together/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "file": "../stellas-evolution/games/02-stella-was-together/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.95
+   ]
+  },
+  {
+   "file": "../stellas-evolution/art/series-key.png",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "width": 0.75
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral heroic trailer",
+  "about": "epic movie trailer score for three friends climbing an impossible tower. Opens very quiet: three soft notes answering each other"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+}

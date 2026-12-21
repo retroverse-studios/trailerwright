@@ -1,0 +1,53 @@
+{
+ "title": "Long Haul",
+ "maker": "RetroVerse Studios",
+ "address": "long-haul.retroverse.studio",
+ "rom": "../long-haul/site/long-haul.bin",
+ "story": [
+  {
+   "say": "News travels at the speed of ships."
+  },
+  {
+   "say": "Two hundred and fifty-six quadrants. One small freighter.",
+   "show": "256 quadrants. One small freighter"
+  },
+  {
+   "say": "And one sector that no chart can fill."
+  }
+ ],
+ "cards": [
+  "Plot a course",
+  "Trade on rumours",
+  "Follow the ghost"
+ ],
+ "art": [
+  {
+   "paint": "Deep black outer space full of stars, a small lonely boxy freighter spaceship with glowing engines, far above a huge ringed planet, no ground. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "An old star chart spread under a lamp on a spaceship table, one part of the chart left completely blank. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A small freighter drifting towards a huge patch of starless black in space. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral space trailer",
+  "about": "epic movie trailer score for one small freighter crossing an unknown galaxy. Opens very quiet: a faint radio beacon and one low organ note"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "moments": [
+  5.2,
+  8,
+  71,
+  25.3,
+  11.3,
+  72.3,
+  39,
+  6.7,
+  52.3,
+  10,
+  70.9
+ ],
+ "hit": 70.9
+}

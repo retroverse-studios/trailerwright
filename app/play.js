@@ -7,7 +7,24 @@ export function change(a, b) { let n = 0; for (let i = 0; i < a.length; i += 3) 
 
 // A player: ask it each frame what to press. It watches the title, tries the choices,
 // starts the game, then wanders and fires. If nothing moves for a while it pokes the switches.
-export function robot(seed) {
+// It can be directed. steps: what to hold and for how many frames, "_60 F6 _30 (R40 F6)*3", with
+// U D L R for the stick, F fire, S Select, X Reset, _ nothing. wander: what it may press after that, "LRF".
+const KEYS = { U: 'up', D: 'down', L: 'left', R: 'right', F: 'fire', S: 'select', X: 'reset' };
+function directed(seed, steps, wander) {
+  const roll = dice(seed), list = [];
+  for (let was; was !== steps;) { was = steps; steps = steps.replace(/\(([^()]*)\)\*(\d+)/g, (_, a, n) => `${a} `.repeat(+n)); }
+  for (const t of steps.trim().split(/\s+/)) { const [, k, n] = t.match(/^([UDLRFSX]+|_)(\d+)$/) ?? (() => { throw new Error('Cannot read the step ' + t); })(); list.push([Object.fromEntries([...k].filter((c) => c !== '_').map((c) => [KEYS[c], true])), +n]); }
+  const sticks = [...(wander || 'LRUD')].filter((c) => c !== 'F'), shoots = /F/.test(wander || '');
+  let i = 0, left = list[0]?.[1] ?? 0, dir = {}, until = 0, shoot = false;
+  return (f) => {
+    while (i < list.length && left <= 0) left = list[++i]?.[1] ?? 0;
+    if (i < list.length) { left--; return list[i][0]; }
+    if (f >= until) { until = f + 14 + Math.floor(roll() * 45); dir = roll() < 0.86 ? { [KEYS[sticks[Math.floor(roll() * sticks.length)]]]: true } : {}; shoot = shoots && roll() < 0.6; }
+    return shoot && f % 22 < 5 ? { ...dir, fire: true } : dir;
+  };
+}
+export function robot(seed, { steps, wander } = {}) {
+  if (steps) return directed(seed, steps, wander);
   const roll = dice(seed);
   const opening = [[100, 'down'], [130, 'up'], [160, 'select'], [205, 'reset'], [245, 'fire']];
   let dir = {}, until = 0, still = 0, poke = 0;

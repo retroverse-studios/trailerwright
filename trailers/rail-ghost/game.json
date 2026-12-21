@@ -1,0 +1,50 @@
+{
+ "title": "Rail Ghost",
+ "maker": "RetroVerse Studios",
+ "address": "deep-six.retroverse.studio/rail-ghost",
+ "rom": "../deep-six/hub/rail-ghost/railghost.bin",
+ "story": [
+  {
+   "say": "Someone dug down from the other side."
+  },
+  {
+   "say": "Their rail still runs. Their carts still roll."
+  },
+  {
+   "say": "Behind you comes a cart with no one in it."
+  }
+ ],
+ "cards": [
+  "Jump",
+  "Duck",
+  "Do not look back"
+ ],
+ "art": [
+  {
+   "file": "../deep-six/games/05-rail-ghost/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "file": "../deep-six/games/05-rail-ghost/art/boxart-s23.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../deep-six/games/05-rail-ghost/art/boxart-s47.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral horror chase trailer",
+  "about": "epic movie trailer score for a runaway mine cart chased by a ghost. Opens very quiet: a distant squeaking wheel and whispering choir"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+}

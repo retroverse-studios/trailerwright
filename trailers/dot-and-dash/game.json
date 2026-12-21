@@ -1,0 +1,52 @@
+{
+ "title": "Dot & Dash",
+ "maker": "RetroVerse Studios",
+ "address": "dot-and-dash.retroverse.studio",
+ "rom": "../dot-and-dash/site/dot-and-dash.bin",
+ "story": [
+  {
+   "say": "Somewhere in this town, an address is blinking."
+  },
+  {
+   "say": "The clock is already running."
+  },
+  {
+   "say": "Lose three, and your shift is over."
+  }
+ ],
+ "cards": [
+  "Collect",
+  "Deliver",
+  "Do it again, faster"
+ ],
+ "art": [
+  {
+   "file": "../dot-and-dash/art/hero.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../dot-and-dash/art/box.png",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "file": "../dot-and-dash/art/box.png",
+   "focus": [
+    0.5,
+    0.85
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral action chase trailer",
+  "about": "epic movie trailer score for a courier van racing the clock. Opens very quiet: a ticking clock and muted brass"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Dot and Dash",
+ "hit": 47
+}

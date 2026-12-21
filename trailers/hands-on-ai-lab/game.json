@@ -1,0 +1,71 @@
+{
+ "title": "Hands-on\nAI Lab",
+ "maker": "RetroVerse Studios",
+ "address": "hands-on-ai.retroverse.studio",
+ "rom": "../hands-on-ai-lab/downloads/hands-on-ai-lab.bin",
+ "story": [
+  {
+   "say": "A machine from nineteen seventy-seven.",
+   "show": "A machine from 1977"
+  },
+  {
+   "say": "One hundred and twenty-eight bytes of memory.",
+   "show": "128 bytes of memory"
+  },
+  {
+   "say": "And now, it learns."
+  }
+ ],
+ "cards": [
+  "Train a network",
+  "Loose a flock",
+  "Question the answer"
+ ],
+ "art": [
+  {
+   "file": "../hands-on-ai-lab/assets/art/hero-c.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../hands-on-ai-lab/art/net-23.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../hands-on-ai-lab/art/lat-23.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral science fiction trailer",
+  "about": "epic movie trailer score about a very old machine that begins to learn. Opens very quiet: one slow electronic pulse, like a heartbeat"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Hands-on A. I. Lab",
+ "play": {
+  "steps": "_120 F6 _110 (D6 _25)*1 F6 _110 F6 _60 F60 _70 S6 _90 F6 _110 (D6 _25)*3 F6 _110 F6 _60 F60 _70 S6 _90 F6 _110 (D6 _25)*4 F6 _110 F6 _60 F60 _70 S6 _90 F6 _110 (D6 _25)*5 F6 _110 F6 _60 F60 _70 S6 _90 F6 _110 (D6 _25)*6 F6 _110 F6 _60 F60 _70 S6 _90 F6 _110 (D6 _25)*2 F6 _110 F6 _60 F60 _70 S6 _90 F6 _110  F6 _110 F6 _60 F60 _70 S6 _90",
+  "seconds": 72
+ },
+ "moments": [
+  61.7,
+  7.2,
+  17,
+  29.3,
+  39.5,
+  52,
+  69.5,
+  29.8,
+  40.4,
+  62.5,
+  17.8
+ ],
+ "hit": 30.2
+}
