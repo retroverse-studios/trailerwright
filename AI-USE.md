@@ -7,6 +7,7 @@
 - **Pictures:** painted the pictures shown between the gameplay clips, through Limn.
 - **Music:** made the music, through Canturía.
 - **Voice:** the narrator is a text-to-speech model on Michael's own Voicebox server.
+- **Site:** designed and wrote the page in `site/`.
 - **Documents:** wrote the brief, the journal, the README and this file, from conversations with Michael Borck.
 
 The gameplay in a trailer is not generated. It is recorded from the real cartridge, and the button presses are listed in the play script. A trailer's last card says which parts are which.
@@ -21,7 +22,7 @@ The emulator is 6502.ts, by Christian Speckner and contributors. ffmpeg joins th
 
 ## How the work is checked
 
-Michael checks a trailer by watching it. He does not review the code line by line; the checks below do that job.
+Michael checks a trailer by watching it, and has watched and approved the first one. He does not review the code line by line; the checks below do that job.
 
 The recorder stops with a message if a game stops drawing, and says so if a moment it waits for never comes. The trailer maker says so if a shot is longer than its clip. There are no automated tests yet.
 

@@ -1,5 +1,9 @@
 # Trailerwright
 
+[![The Last Spur trailer: the title over a painting of a rider in a red desert](site/poster.jpg)](https://trailerwright.retroverse.studio/)
+
+**[Watch the first trailer](https://trailerwright.retroverse.studio/)** (54 seconds, for Last Spur)
+
 Movie trailers for Atari 2600 games. Give it a cartridge, a short script of button presses and a list of shots, and it makes a video: real gameplay with the console's own sound, big title cards, paintings, a narrator and music that builds to a hit.
 
 **Status: proof of concept.** The command line tools below made one 54-second trailer, for [Last Spur](https://last-spur.retroverse.studio/). A web page where anyone can load a ROM and make a trailer comes next. [`BRIEF.md`](BRIEF.md) has the plan.

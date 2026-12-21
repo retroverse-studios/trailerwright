@@ -1,0 +1,17 @@
+{
+  "repo": "https://github.com/retroverse-studios/trailerwright",
+  "pages": [
+    {
+      "from": "AI-USE.md",
+      "to": "ai-use.html"
+    },
+    {
+      "from": "BRIEF.md",
+      "to": "brief.html"
+    },
+    {
+      "from": "JOURNAL.md",
+      "to": "journal.html"
+    }
+  ]
+}

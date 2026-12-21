@@ -1,0 +1,59 @@
+:root { --bg: #0b0a0c; --raised: #17141a; --ink: #ece2d0; --muted: #a89d8e; --gold: #f4c462; --red: #b3392b; --line: rgba(244, 196, 98, 0.22); --display: "Cinzel", "Copperplate", Georgia, serif; --body: "IBM Plex Sans", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace; }
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--body); }
+a { color: var(--gold); text-underline-offset: 3px; }
+.wrap { width: min(1120px, calc(100% - 2.5rem)); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.15; text-wrap: balance; }
+h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); font-weight: 800; color: var(--gold); margin: 0 0 1rem; }
+h3 { font-size: 1.35rem; margin: 0 0 0.5rem; }
+p { max-width: 68ch; margin: 0 0 1rem; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.bar .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.3rem 1.5rem; padding: 1rem 0; }
+.brand { font: 800 1.35rem var(--display); color: var(--gold); text-decoration: none; }
+.bar nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; font-size: 0.95rem; }
+.bar nav a { color: var(--ink); text-decoration: none; padding: 0.35rem 0; }
+.bar nav a:hover { color: var(--gold); }
+
+/* The film lights the room around it */
+.screen { padding: 1.5rem 0 3rem; text-align: center; background: radial-gradient(60% 55% at 50% 48%, rgba(179, 57, 43, 0.38), transparent 75%); }
+.screen h1 { font-size: clamp(1.8rem, 4.8vw, 3.3rem); font-weight: 800; margin: 0 0 1.6rem; }
+.screen video { display: block; width: 100%; max-width: calc(74vh * 16 / 9); margin: 0 auto; aspect-ratio: 16 / 9; background: #000; }
+.caption { margin: 1.1rem auto 0; color: var(--muted); }
+
+main > section { padding: 3.25rem 0; }
+.strip { list-style: none; margin: 1.6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.9rem 0.6rem; }
+.strip button { display: block; width: 100%; padding: 0; border: 0; background: none; color: var(--ink); font: 0.84rem/1.35 var(--body); text-align: left; cursor: pointer; }
+.strip img { display: block; width: 100%; height: auto; border-top: 4px solid var(--gold); margin-bottom: 0.4rem; background: #000; }
+.strip .painting img { border-color: var(--red); }
+.strip .card img { border-color: #6d6572; }
+.strip span { display: block; color: var(--muted); font-size: 0.78rem; }
+.strip b { font-weight: 600; }
+.strip button:hover img, .strip button[aria-current] img { box-shadow: 0 0 0 3px var(--gold); }
+
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.steps > div { display: flex; flex-direction: column; }
+.steps p { flex: 1; }
+pre { margin: 0; padding: 1rem 1.1rem; min-height: 15.5rem; background: var(--raised); color: var(--gold); font: 0.86rem/1.55 var(--mono); overflow-x: auto; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.btn { display: inline-block; padding: 0.75rem 1.3rem; background: var(--gold); color: #1a1208; font-weight: 600; text-decoration: none; }
+.btn:hover { background: #ffd987; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding: 1.5rem 0 2.5rem; }
+
+.doc-head .wrap { padding: 2.5rem 0 1.5rem; }
+.doc-head h1 { font-size: clamp(1.8rem, 4.6vw, 3rem); margin: 0; color: var(--gold); }
+.doc-wrap { padding-bottom: 3rem; }
+.doc { max-width: 70ch; }
+.doc h2 { margin-top: 2.2rem; font-size: 1.5rem; }
+.doc li { margin-bottom: 0.4rem; }
+.doc code { font-family: var(--mono); font-size: 0.9em; color: var(--gold); overflow-wrap: anywhere; }
+
+@media (max-width: 820px) {
+  .strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .steps, .two { grid-template-columns: minmax(0, 1fr); }
+  pre { min-height: 0; }
+}
+@media (max-width: 480px) { .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

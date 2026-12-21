@@ -15,3 +15,7 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **The first trailer.** Last Spur, because a Western suits the form. Three music takes were measured for how they build. The third starts almost silent, brings in drums at 25 seconds, stops, and lands one hit at 44. The shots were cut to its beats, and the game's own gunshot goes off on that hit.
 
 **Mistakes on the way.** The first recording was silent, because the emulator needs a setting to make sampled sound. The first painting of a telegraph sounder was a rotary telephone under an electric bulb, in a story set in 1879, so it was painted again as a telegraph key by a lantern. The first zooms cropped the game's captions.
+
+**"I think we have the formula."** Michael watched it and called it pretty epic. The voice stays for now; he is working on his voice server for better ones.
+
+**Where the trailer goes.** He asked whether the Last Spur page should get a "Watch the trailer" button or have its hero picture replaced. The hero turned out to be a moving horizon with an empty right side and six buttons already under it. So the trailer went in the empty space as a poster with a play button, the horizon stayed, and there is no seventh button. The same trailer is the demo on Trailerwright's own page, with its eighteen shots laid out under it.

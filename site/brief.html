@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trailerwright: brief · Trailerwright</title>
+<meta name="description" content="Make a movie trailer for an Atari 2600 game, and make it feel epic.">
+<meta name="theme-color" content="#0b0a0c">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-brief">
+<header class="bar"><div class="wrap">
+  <a class="brand" href="./">Trailerwright</a>
+  <nav><a href="./#shots">The shots</a><a href="./#how">How it works</a><a href="./#who">Who made this</a><a href="https://github.com/retroverse-studios/trailerwright">GitHub</a></nav>
+</div></header>
+
+<header class="doc-head"><div class="wrap"><h1>Trailerwright: brief</h1></div></header>
+<main class="wrap doc-wrap">
+
+<article class="doc">
+<p>Make a movie trailer for an Atari 2600 game, and make it feel epic.</p>
+<h2 id="who-it-is-for">Who it is for</h2>
+<p>First, RetroVerse Studios: a trailer for every cartridge, made from the command line. Then anyone with a ROM of their own, on a web page.</p>
+<h2 id="parts">Parts</h2>
+<ol type="1">
+<li><strong>Command line</strong> (started). One folder per game in <code>trailers/</code>: a play script and a shot list.</li>
+<li><strong>Web page</strong> (next). Load a ROM, play it while the page notes the button presses, pick the best moments, type the cards, add your own music and pictures, save a video. Everything stays in the browser and the ROM is never uploaded. A visitor has no art, music or voice server, so the page works without them.</li>
+<li><strong>Desktop app</strong> (maybe). The page plus the visitor's own Limn, Canturía and Voicebox servers.</li>
+</ol>
+<h2 id="decided">Decided</h2>
+<ul>
+<li>The name is Trailerwright, beside Cartwright and Panelwright. MIT licence.</li>
+<li>The music is made for the trailer and is not the game's own. The game's own sounds can be heard under it.</li>
+<li>Gameplay is always the real cartridge. Paintings and cards sit around it.</li>
+<li>The current voices are good enough for the proof of concept. A new voice later is a rerun.</li>
+<li>The last card says what was made with AI and carries any credit the music needs.</li>
+</ul>
+<h2 id="to-do">To do</h2>
+<ul>
+<li>Record a person's play in the browser and turn it into a play script.</li>
+<li>A free title font in the repo, so it runs the same on any computer.</li>
+<li>Find the hits in the music and suggest where to cut.</li>
+<li>Shorter and upright versions for phones.</li>
+<li>Automated tests.</li>
+</ul>
+
+</article>
+</main>
+<footer><div class="wrap">
+  <span><a href="https://retroverse.studio/">RetroVerse Studios</a> · <a href="https://2600.retroverse.studio/">More for the 2600</a></span>
+  <span>MIT licence · <a href="ai-use.html">How AI is used</a></span>
+</div></footer>
+
+</body>
+</html>
