@@ -58,6 +58,7 @@ for f in ("player.css", "player.js"):
         <a href="trailers.html" aria-current="page">Trailers</a>
         <a href="./#tools">Workbench</a>
         <a href="./#community">Community</a>
+        <a href="https://www.youtube.com/@RetroVerse2600">YouTube</a>
         <a href="https://github.com/retroverse-studios/2600">GitHub</a>
         <a class="nav-home" href="https://retroverse.studio/">RetroVerse Studios &rarr;</a>
       </div>
@@ -69,7 +70,7 @@ for f in ("player.css", "player.js"):
       <div class="container">
         <p class="kicker">Now showing</p>
         <h1 class="films-title">The trailers</h1>
-        <p class="lead">{n} trailers, each under a minute. The play in them is recorded from the cartridges. Every game plays in your browser.</p>
+        <p class="lead">{n} trailers, each under a minute. The play in them is recorded from the cartridges. Every game plays in your browser. One goes up each week on <a href="https://www.youtube.com/@RetroVerse2600">our YouTube channel</a>.</p>
 {chr(10).join(groups)}
         <p class="films-made">The paintings, music and voice were made with generative AI models. The trailers were cut with <a href="https://trailerwright.retroverse.studio/">Trailerwright</a>, which makes one from your own ROM. Music: Powered by Stability AI. <a href="https://github.com/retroverse-studios/trailerwright/blob/main/AI-USE.md">How AI was used</a>.</p>
       </div>
@@ -81,6 +82,7 @@ for f in ("player.css", "player.js"):
         Made by <a href="https://retroverse.studio/">RetroVerse Studios</a> in Perth,
         Western Australia. This page's source is
         <a href="https://github.com/retroverse-studios/2600">on GitHub</a>, MIT licence.
+        The trailers are also <a href="https://www.youtube.com/@RetroVerse2600">on YouTube</a>, a new one each week.
       </p>
       <p class="fine">
         Atari and Atari 2600 are trademarks of their owner. This is a hobby project with no
