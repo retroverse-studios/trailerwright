@@ -8,7 +8,7 @@
 - **Pictures:** painted the pictures shown between the gameplay clips, through Limn.
 - **Music:** made the music, through Canturía.
 - **Voice:** the narrator is a text-to-speech model on Michael's own Voicebox server.
-- **YouTube:** wrote the titles, descriptions and tags, and the program that puts the thumbnails together from the paintings and the recorded game.
+- **YouTube:** wrote the titles, descriptions and tags, and the programs that put the thumbnails and the channel's banner together from paintings and the recorded games. The banner's background was painted for it.
 - **Site:** designed and wrote the page in `site/`.
 - **Documents:** wrote the brief, the journal, the README and this file, from conversations with Michael Borck.
 

@@ -159,6 +159,8 @@ make youtube              # build/youtube/, one folder for each week, and a page
 - **Early builds.** Some descriptions say a game is an early build. The page has a reminder on those weeks, because it may no longer be true by then.
 - **AI.** Every description says the paintings, music and voice were made with generative AI models, credits the music, and links to that game's `AI-USE.md`. YouTube also asks, and the answer is yes.
 
+`make youtube-channel` makes the pictures for the channel itself, in `build/youtube-channel/`: the banner, the profile picture and the watermark. YouTube shows the whole banner only on a television. A phone shows the middle 1544 by 422, so the name has to fit in that, and the tool stops if it does not.
+
 The tool stops if a title is too long, a trailer has no entry, or a description has something YouTube refuses.
 
 ## Notes on the games

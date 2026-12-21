@@ -38,7 +38,10 @@ watch:
 # A folder a week for YouTube: film, captions, thumbnail, title and description.
 youtube:
 	python3 tools/youtube.py && open build/youtube/index.html
-.PHONY: youtube roms plans watch trailer draft record voice pages test-pages
+# The banner, profile picture and watermark for the channel itself.
+youtube-channel:
+	python3 tools/channel.py
+.PHONY: youtube youtube-channel roms plans watch trailer draft record voice pages test-pages
 # The trailers on the games' own pages, and the page of all of them on the 2600 site. Commits nothing.
 pages:
 	python3 tools/web.py
