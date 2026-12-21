@@ -1,0 +1,382 @@
+{
+ "title": "Cartwright",
+ "address": "cartwright.retroverse.studio",
+ "length": 55,
+ "say": {
+  "story0": [
+   7.65,
+   "1977. A new machine, with 128 bytes of memory."
+  ],
+  "story1": [
+   15.5,
+   "Making a game for it was famously hard."
+  ],
+  "story2": [
+   19.2,
+   "What if you could just draw one?"
+  ],
+  "card0": [
+   22.6,
+   "Draw it."
+  ],
+  "card1": [
+   28.35,
+   "Set the rules."
+  ],
+  "card2": [
+   32.35,
+   "Write the tune."
+  ],
+  "card3": [
+   36.35,
+   "Press play."
+  ],
+  "title": [
+   46.8,
+   "Cartwright."
+  ],
+  "end": [
+   50.9,
+   "Now make yours."
+  ]
+ },
+ "art": [
+  {
+   "paint": "Two children sitting close together on a dark living room carpet at night in 1977, faces lit bright by the glow of one old wooden television seen from behind. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 11
+  },
+  {
+   "paint": "A lone engineer from behind at a wooden desk at night in 1977, dwarfed by towering walls of circuit boards, tangled wires and stacks of folded paper, one desk lamp. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A person seen from behind in a dark room reaching up to touch a huge glowing grid of square tiles of light hanging in the air, some squares lit yellow, sparks of light at their fingertip. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "poster": 2,
+ "also": {
+  "starter": {
+   "rom": "build/roms/cartwright-starter.bin",
+   "play": {
+    "steps": "_4 L14 U44 D44 L26 U34 UR34 UR14 UR26 D56",
+    "wander": "_",
+    "seconds": 6
+   }
+  },
+  "tune": {
+   "rom": "build/roms/cartwright-tune.bin",
+   "play": {
+    "seconds": 8
+   }
+  },
+  "castle": {
+   "rom": "build/roms/cartwright-castle.bin",
+   "seed": 3,
+   "play": {
+    "steps": "_60 (R20 F4 U14 F4 L16 F4 D18 F4 R30 F4)*9",
+    "seconds": 20
+   }
+  },
+  "sea": {
+   "rom": "build/roms/cartwright-sea.bin",
+   "seed": 3,
+   "play": {
+    "steps": "_60 (R20 F4 U14 F4 L16 F4 D18 F4 R30 F4)*9",
+    "seconds": 20
+   }
+  },
+  "space": {
+   "rom": "build/roms/cartwright-space.bin",
+   "seed": 3,
+   "play": {
+    "steps": "_60 (R20 F4 U14 F4 L16 F4 D18 F4 R30 F4)*9",
+    "seconds": 20
+   }
+  }
+ },
+ "music": {
+  "genre": "cinematic orchestral hybrid electronic inspiring trailer",
+  "about": "epic movie trailer score about someone making their first video game. Opens very quiet: single soft electronic notes, far apart, like a machine waking up"
+ },
+ "noises": [
+  {
+   "kind": "wind",
+   "at": 0,
+   "for": 23,
+   "volume": 0.35
+  },
+  {
+   "kind": "blip",
+   "at": 4.833,
+   "hz": 262
+  },
+  {
+   "kind": "blip",
+   "at": 5.367,
+   "hz": 330
+  },
+  {
+   "kind": "blip",
+   "at": 5.833,
+   "hz": 392
+  },
+  {
+   "kind": "blip",
+   "at": 6.2,
+   "hz": 330
+  },
+  {
+   "kind": "blip",
+   "at": 6.567,
+   "hz": 523
+  },
+  {
+   "kind": "blip",
+   "at": 6.9,
+   "hz": 392
+  },
+  {
+   "kind": "boom",
+   "at": 22.5,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 28.25,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 32.25,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 36.25,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 41.25,
+   "volume": 0.9
+  },
+  {
+   "kind": "boom",
+   "at": 46.5,
+   "volume": 0.9
+  },
+  {
+   "kind": "wind",
+   "at": 48,
+   "for": 7,
+   "volume": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "card": "RETROVERSE STUDIOS",
+   "small": "PRESENTS",
+   "size": 76,
+   "small_size": 32,
+   "in": "fade",
+   "in_time": 1.0,
+   "out": "fade"
+  },
+  {
+   "at": 2.5,
+   "film": "cartwright/first",
+   "in": "fade",
+   "in_time": 0.8
+  },
+  {
+   "at": 7.5,
+   "art": "cartwright/0",
+   "over": "1977. A NEW MACHINE, WITH 128 BYTES OF MEMORY",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1,
+    1.14
+   ],
+   "in": "fade",
+   "in_time": 0.4
+  },
+  {
+   "at": 12.5,
+   "film": "cartwright/player",
+   "in": "fade",
+   "in_time": 0.2
+  },
+  {
+   "at": 15,
+   "art": "cartwright/1",
+   "over": "MAKING A GAME FOR IT WAS FAMOUSLY HARD",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.04,
+    1.18
+   ],
+   "in": "fade",
+   "in_time": 0.3
+  },
+  {
+   "at": 18.75,
+   "art": "cartwright/2",
+   "over": "WHAT IF YOU COULD JUST DRAW ONE?",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.02,
+    1.16
+   ],
+   "in": "fade",
+   "in_time": 0.3
+  },
+  {
+   "at": 22.5,
+   "card": "DRAW IT",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 23.75,
+   "film": "cartwright/ghost"
+  },
+  {
+   "at": 25.75,
+   "film": "cartwright/walls"
+  },
+  {
+   "at": 28.25,
+   "card": "SET THE RULES",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 29.5,
+   "film": "cartwright/rules"
+  },
+  {
+   "at": 32.25,
+   "card": "WRITE THE TUNE",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 33.5,
+   "film": "cartwright/music",
+   "hear": [
+    "cartwright-tune/play",
+    0
+   ],
+   "sound": 0.9
+  },
+  {
+   "at": 36.25,
+   "card": "PRESS PLAY",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 37.5,
+   "film": "cartwright/press",
+   "in": "fade",
+   "in_time": 0.3
+  },
+  {
+   "at": 41.25,
+   "clip": "cartwright-starter/play",
+   "from": 2.0,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 1.0,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "in": "flash",
+   "lines": 204
+  },
+  {
+   "at": 44.25,
+   "clip": "cartwright-space/play",
+   "from": 4.0,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "in": "flash",
+   "lines": 204
+  },
+  {
+   "at": 45,
+   "clip": "cartwright-sea/play",
+   "from": 4.0,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "in": "flash",
+   "lines": 204
+  },
+  {
+   "at": 45.75,
+   "clip": "cartwright-castle/play",
+   "from": 4.6,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "in": "flash",
+   "lines": 204
+  },
+  {
+   "at": 46.5,
+   "art": "cartwright/2",
+   "dim": 0.42,
+   "zoom": [
+    1.14,
+    1.0
+   ],
+   "over": "CARTWRIGHT",
+   "small": "MAKE ATARI 2600 GAMES, WITH OR WITHOUT CODE",
+   "size": 210,
+   "small_size": 42,
+   "in": "flash",
+   "out": "fade"
+  },
+  {
+   "at": 50.5,
+   "card": "FREE, IN YOUR BROWSER",
+   "small": "cartwright.retroverse.studio",
+   "size": 60,
+   "small_size": 46,
+   "in": "fade",
+   "in_time": 0.4,
+   "out": "fade",
+   "out_time": 0.9,
+   "foot": "Recorded in the app, with the drawing sped up\nPaintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+  }
+ ]
+}

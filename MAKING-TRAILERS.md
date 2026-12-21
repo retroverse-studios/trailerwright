@@ -1,6 +1,6 @@
 # Making the trailers
 
-How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. The other 33 follow the formula below and are made by one command.
+How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 33 follow the formula below and are made by one command. Cartwright and Cartridge Worlds are not games, so each has its own shot list; see [Trailers that are not for a game](#trailers-that-are-not-for-a-game).
 
 ## In short
 
@@ -115,6 +115,16 @@ Most trailers cut quickly near the end. A game whose moves take time to see can 
 
 Other settings: `skip` and `keep` leave out the middle of a long game, `"left": "A"` sets the left difficulty switch (Two Voices needs it for three lanes), `focus` chooses the part of the picture to keep, and `lines` shows a game that draws lower on the screen than most.
 
+## Trailers that are not for a game
+
+`shots` in a `game.json` replaces the formula with a shot list of its own, `say` holds the spoken lines and their times, and `also` plays more cartridges. The voice, the music, the captions and the big moment at 41.25 seconds work as before. Three extra kinds of thing can go in the list: `film` is a full-screen recording of a program, `hear` puts another clip's sound under a shot, and a `blip` is one short note.
+
+**Cartwright** (`make cartwright-film`) shows the app's own starter game made from an empty project. [`tools/plans/cartwright.mjs`](tools/plans/cartwright.mjs) opens the live app in a Chrome with no window and clicks the real grids, menus and buttons. It takes one picture of the page for every frame of film, so the pointer is smooth and the words stay sharp when the camera goes in close. The pointer is drawn on, because that Chrome has none. The cartridges come from the app's own Download ROM button. In the music shot a note is clicked every 14 frames, which is the speed of the tune, so what you hear is what is being drawn. Three more games made with the app's settings are in `tools/plans/cartwright.json`.
+
+The first run at the big moment had the ghost catch the player one second after Play. So 72 short runs were tried, and the one used keeps the ghost close behind for three seconds and is caught on the cut.
+
+**Cartridge Worlds** (`make worlds-pictures`) has no game footage, because that project shows no other maker's screens, boxes or labels. [`tools/plans/cartridge-worlds.py`](tools/plans/cartridge-worlds.py) puts its pictures together from the project's own paintings: a shelf of plain cartridges, the worlds three at a time, and the map at twice its size on the page. The narration names the worlds and none of the games.
+
 ## The mix
 
 The voice pushes the music down while it speaks. The game's own sound is kept, quietly, and comes up at the big moment. Low booms sit under the first card, the big moment and the title, with wind under the opening. The whole mix is brought to −15 LUFS with one steady gain, so the quiet parts stay quiet. The film is 1920 by 1080 at 60 frames a second.
@@ -153,9 +163,10 @@ make youtube              # build/youtube/, one folder for each week, and a page
 
 `trailers/youtube.json` holds the title, the description, the tags and the thumbnail's settings for each trailer. Its order is the order of release, so move an entry and run it again to change the plan. Each week's folder then has the full-size film, the captions, the thumbnail and the words. The page lists the weeks, copies the words with a click, and has the steps for the channel and for each upload.
 
-- **The order.** Two Voices is first because it is Christmas carols. The four strongest come next, then the series are spread out so the same kind of game does not come up twice in a row. Long Haul is last because it is still being built.
+- **The order.** Two Voices is first because it is Christmas carols. The four strongest come next. Cartwright follows them, once people have seen what a 2600 game can look like, and Cartridge Worlds follows Soundings, because it grew out of The Deep Six. The series are spread out so the same kind of game does not come up twice in a row. Long Haul is last because it is still being built.
 - **The first line.** YouTube shows only the start of a description, so it opens with one sentence about the game and then the link to play it.
 - **The thumbnail.** One of the trailer's paintings, the name in the trailer's own lettering, and a frame of the real game on a small television. The bottom right corner stays clear, because YouTube puts the length there. Look at them at 168 pixels wide, which is the size most people see.
+- **Not a game.** An entry can have its own `play`, `made` and `fine` lines, and `show` puts three paintings on the thumbnail in place of the television.
 - **Early builds.** Some descriptions say a game is an early build. The page has a reminder on those weeks, because it may no longer be true by then.
 - **AI.** Every description says the paintings, music and voice were made with generative AI models, credits the music, and links to that game's `AI-USE.md`. YouTube also asks, and the answer is yes.
 

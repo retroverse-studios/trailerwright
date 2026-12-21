@@ -1,0 +1,481 @@
+{
+ "title": "Cartridge Worlds",
+ "address": "worlds.retroverse.studio",
+ "length": 52.5,
+ "say": {
+  "story0": [
+   3.1,
+   "On a shelf somewhere are cartridges you know by heart."
+  ],
+  "story1": [
+   7.9,
+   "Now play them in a new order."
+  ],
+  "story2": [
+   11.8,
+   "They tell stories nobody wrote."
+  ],
+  "card0": [
+   15.35,
+   "Twelve worlds."
+  ],
+  "one0": [
+   17.1,
+   "One war."
+  ],
+  "one1": [
+   19.35,
+   "One driver."
+  ],
+  "one2": [
+   21.6,
+   "One very bad day."
+  ],
+  "card1": [
+   24.1,
+   "You bring the cartridges."
+  ],
+  "card2": [
+   33.05,
+   "You carry the story."
+  ],
+  "title": [
+   43.5,
+   "Cartridge Worlds."
+  ]
+ },
+ "art": [
+  {
+   "file": "build/art/cartridge-worlds/map.png"
+  },
+  {
+   "file": "build/art/cartridge-worlds/aerial-fog.png"
+  },
+  {
+   "file": "build/art/cartridge-worlds/chalice-2.png"
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral adventure trailer",
+  "about": "epic movie trailer score about many worlds waiting on a dusty shelf. Opens very quiet: a slow music box over one low string note"
+ },
+ "noises": [
+  {
+   "kind": "wind",
+   "at": 0,
+   "for": 16,
+   "volume": 0.4
+  },
+  {
+   "kind": "boom",
+   "at": 7.5,
+   "volume": 0.4
+  },
+  {
+   "kind": "boom",
+   "at": 8.75,
+   "volume": 0.4
+  },
+  {
+   "kind": "boom",
+   "at": 10,
+   "volume": 0.4
+  },
+  {
+   "kind": "boom",
+   "at": 15.25,
+   "volume": 0.7
+  },
+  {
+   "kind": "boom",
+   "at": 24,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 32.95,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 41.25,
+   "volume": 0.9
+  },
+  {
+   "kind": "boom",
+   "at": 43.25,
+   "volume": 0.9
+  },
+  {
+   "kind": "wind",
+   "at": 45.5,
+   "for": 7,
+   "volume": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "card": "RETROVERSE STUDIOS",
+   "small": "PRESENTS",
+   "size": 76,
+   "small_size": 32,
+   "in": "fade",
+   "in_time": 1.0,
+   "out": "fade"
+  },
+  {
+   "at": 2.5,
+   "art": "cartridge-worlds/shelf0",
+   "over": "ON A SHELF SOMEWHERE ARE CARTRIDGES YOU KNOW BY HEART",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "in": "fade",
+   "in_time": 0.8
+  },
+  {
+   "at": 7.5,
+   "art": "cartridge-worlds/shelf1",
+   "over": "NOW PLAY THEM IN A NEW ORDER",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.05,
+    1.06
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 8.75,
+   "art": "cartridge-worlds/shelf2",
+   "over": "NOW PLAY THEM IN A NEW ORDER",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.06,
+    1.07
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 10,
+   "art": "cartridge-worlds/shelf3",
+   "over": "NOW PLAY THEM IN A NEW ORDER",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.07,
+    1.08
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 11.25,
+   "art": "cartridge-worlds/aerial-fog",
+   "over": "THEY TELL STORIES NOBODY WROTE",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.16,
+    1.0
+   ],
+   "in": "fade",
+   "in_time": 0.5
+  },
+  {
+   "at": 15.25,
+   "card": "TWELVE WORLDS",
+   "size": 150,
+   "in": "flash"
+  },
+  {
+   "at": 16.75,
+   "art": "cartridge-worlds/war-2",
+   "over": "THE LONG WAR",
+   "size": 120,
+   "y": 0.72,
+   "zoom": [
+    1,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 19,
+   "art": "cartridge-worlds/drive-1",
+   "over": "ONE DRIVER",
+   "size": 120,
+   "y": 0.72,
+   "zoom": [
+    1.12,
+    1
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 21.25,
+   "art": "cartridge-worlds/badday-3",
+   "over": "ONE BAD DAY",
+   "size": 120,
+   "y": 0.72,
+   "zoom": [
+    1,
+    1.14
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 24,
+   "card": "YOU BRING THE CARTRIDGES",
+   "size": 110,
+   "in": "flash"
+  },
+  {
+   "at": 25.75,
+   "art": "cartridge-worlds/three0-1",
+   "zoom": [
+    1,
+    1
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 26.25,
+   "art": "cartridge-worlds/three0-2",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "at": 26.75,
+   "art": "cartridge-worlds/three0-3",
+   "zoom": [
+    1,
+    1.02
+   ]
+  },
+  {
+   "at": 28.15,
+   "art": "cartridge-worlds/three1-1",
+   "zoom": [
+    1,
+    1
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 28.65,
+   "art": "cartridge-worlds/three1-2",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "at": 29.15,
+   "art": "cartridge-worlds/three1-3",
+   "zoom": [
+    1,
+    1.02
+   ]
+  },
+  {
+   "at": 30.55,
+   "art": "cartridge-worlds/three2-1",
+   "zoom": [
+    1,
+    1
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 31.05,
+   "art": "cartridge-worlds/three2-2",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "at": 31.55,
+   "art": "cartridge-worlds/three2-3",
+   "zoom": [
+    1,
+    1.02
+   ]
+  },
+  {
+   "at": 32.95,
+   "card": "YOU CARRY THE STORY",
+   "size": 120,
+   "in": "flash"
+  },
+  {
+   "at": 34.45,
+   "art": "cartridge-worlds/range-3",
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 34.85,
+   "art": "cartridge-worlds/chalice-2",
+   "zoom": [
+    1.04,
+    1.1
+   ]
+  },
+  {
+   "at": 35.25,
+   "art": "cartridge-worlds/space-1",
+   "zoom": [
+    1.04,
+    1.1
+   ]
+  },
+  {
+   "at": 35.63,
+   "art": "cartridge-worlds/ark-3",
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 35.99,
+   "art": "cartridge-worlds/expeditions-2",
+   "zoom": [
+    1.04,
+    1.1
+   ]
+  },
+  {
+   "at": 36.33,
+   "art": "cartridge-worlds/games-3",
+   "zoom": [
+    1.04,
+    1.1
+   ]
+  },
+  {
+   "at": 36.65,
+   "art": "cartridge-worlds/lights-3",
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 36.95,
+   "art": "cartridge-worlds/year-3",
+   "zoom": [
+    1.04,
+    1.1
+   ]
+  },
+  {
+   "at": 37.23,
+   "art": "cartridge-worlds/war-4",
+   "zoom": [
+    1.04,
+    1.1
+   ]
+  },
+  {
+   "at": 37.49,
+   "art": "cartridge-worlds/ark-5",
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 37.73,
+   "art": "cartridge-worlds/badday-5",
+   "zoom": [
+    1.04,
+    1.1
+   ]
+  },
+  {
+   "at": 37.95,
+   "art": "cartridge-worlds/space-3",
+   "zoom": [
+    1.04,
+    1.1
+   ]
+  },
+  {
+   "at": 38.15,
+   "art": "cartridge-worlds/map",
+   "zoom": [
+    5.2,
+    1.35
+   ],
+   "focus": [
+    0.62,
+    0.2
+   ],
+   "glide": true,
+   "in": "fade",
+   "in_time": 0.2
+  },
+  {
+   "at": 41.25,
+   "art": "cartridge-worlds/map",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "in": "flash",
+   "bars": false
+  },
+  {
+   "at": 43.25,
+   "art": "cartridge-worlds/map",
+   "dim": 0.34,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "over": "CARTRIDGE\nWORLDS",
+   "small": "TWELVE STORIES TOLD WITH OLD CARTRIDGES",
+   "size": 150,
+   "small_size": 42,
+   "in": "flash",
+   "out": "fade",
+   "bars": false
+  },
+  {
+   "at": 48,
+   "card": "PICK A WORLD",
+   "small": "worlds.retroverse.studio",
+   "size": 70,
+   "small_size": 46,
+   "in": "fade",
+   "in_time": 0.4,
+   "out": "fade",
+   "out_time": 0.9,
+   "foot": "An unofficial fan project. There are no games to download\nPaintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+  }
+ ]
+}

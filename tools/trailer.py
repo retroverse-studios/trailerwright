@@ -11,11 +11,13 @@ Each shot runs from its "at" time to the next shot's. Kinds:
   {"at": 3, "clip": "ride", "from": 1.5}              gameplay, from 1.5 s into the clip
   {"at": 3, "clip": "duel", "sync": ["shot", 4.2]}    gameplay, its "shot" mark at 4.2 s
   {"at": 6, "art": "rider"}                           a painting
-Extras: "zoom": [1, 1.1], "focus": [0.5, 0.5], "in"/"out": "fade" or "flash",
-"over": words on top of a clip or painting, "sound": loudness of a clip's own sound.
+  {"at": 9, "film": "cartwright/walls"}               a full-screen recording of a program, shown as it is
+Extras: "zoom": [1, 1.1] ("glide": true starts and stops it gently), "focus": [0.5, 0.5], "in"/"out": "fade" or "flash",
+"over": words on top of a clip or painting, "bars": false to fill the screen with a painting, "sound": loudness of a clip's own sound,
+"hear": ["cartwright-tune/play", 0]: another clip's sound under this shot, from that second.
 """
 import concurrent.futures as cf
-import hashlib, json, pathlib, re, subprocess, sys
+import hashlib, json, os, pathlib, re, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -84,9 +86,9 @@ def words_layer(shot):
     return Image.alpha_composite(shade, layer)   # dark halo, so words read over a picture
 
 
-def window(p, zoom, focus, w, h):
+def window(p, zoom, focus, w, h, glide=False):
     """The part of a w by h picture seen at time p (0 to 1) of a slow push."""
-    z = zoom[0] + (zoom[1] - zoom[0]) * p
+    z = zoom[0] * (zoom[1] / zoom[0]) ** (p * p * (3 - 2 * p)) if glide else zoom[0] + (zoom[1] - zoom[0]) * p
     bw, bh = w / z, h / z
     x, y = (w - bw) * focus[0], (h - bh) * focus[1]
     return (x, y, x + bw, y + bh)
@@ -105,7 +107,7 @@ def clip_frames(shot, n):
 
 def render(job):
     i, shot, done = job
-    out = done.with_suffix(".part.mp4")
+    out = done.with_suffix(f".{os.getpid()}.part.mp4")   # another trailer may be making the same shot
     n = shot["frames"]
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                            "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
@@ -113,11 +115,14 @@ def render(job):
     words = words_layer(shot) if any(k in shot for k in ("card", "over", "foot")) else None
     if "clip" in shot:
         film = clip_frames(shot, n)
+    elif "film" in shot:
+        reel = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{shot.get('from', 0):.4f}", "-i", B / "clips" / f"{shot['film']}.mkv", "-frames:v", str(n),
+                                 "-vf", f"scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     elif "art" in shot:
         art = Image.open(B / "art" / f"{shot['art']}.png").convert("RGB")
         trim = 14                                    # paintings have rough edges
         art = art.crop((trim, trim, art.width - trim, art.height - trim))
-        bar = int(H * 0.115)
+        bar = 0 if shot.get("bars") is False else int(H * 0.115)
         dim = shot.get("dim", 1.0)
     for f in range(n):
         p = f / max(1, n - 1)
@@ -129,14 +134,19 @@ def render(job):
             game = tall.resize((pw, H), Image.BILINEAR, box=window(p, zoom, focus, 1440, small.height * 6))
             back.paste(game, ((W - pw) // 2, 0))
             frame = back
+        elif "film" in shot:
+            if len(raw := reel.stdout.read(W * H * 3)) == W * H * 3:      # the last picture is held if the film is short
+                still = Image.frombytes("RGB", (W, H), raw)
+            frame = still.copy()
         elif "art" in shot:
-            frame = art.resize((W, H), Image.BICUBIC, box=window(p, zoom, focus, art.width, art.height))
+            frame = art.resize((W, H), Image.BICUBIC, box=window(p, zoom, focus, art.width, art.height, shot.get("glide")))
             if dim < 1:
                 frame = frame.point(lambda v: v * dim)
             if shot.get("caption"):                  # darker towards the bottom, so the words read
                 frame.paste((0, 0, 0), (0, 0), SHADE)
-            frame.paste((0, 0, 0), (0, 0, W, bar))
-            frame.paste((0, 0, 0), (0, H - bar, W, H))
+            if bar:
+                frame.paste((0, 0, 0), (0, 0, W, bar))
+                frame.paste((0, 0, 0), (0, H - bar, W, H))
         else:
             frame = Image.new("RGB", (W, H), (0, 0, 0))
         if words:
@@ -185,6 +195,11 @@ def sound(spec, shots, total, out):
             add(["-ss", f"{s['from']:.4f}", "-t", f"{d:.4f}", "-i", B / "clips" / f"{s['clip']}.wav"],
                 f"lowpass=f=9000,volume={s.get('sound', 0.5)},afade=t=in:d=0.02,afade=t=out:st={max(0, d - 0.12):.3f}:d=0.12,"
                 f"adelay={int(s['at'] * 1000)}:all=1", beds)
+    for s in shots:
+        if "hear" in s:
+            d, (name, start) = s["frames"] / FPS, s["hear"]
+            add(["-ss", f"{start:.4f}", "-t", f"{d:.4f}", "-i", B / "clips" / f"{name}.wav"],
+                f"lowpass=f=9000,volume={s.get('sound', 0.5)},afade=t=out:st={max(0, d - 0.12):.3f}:d=0.12,adelay={int(s['at'] * 1000)}:all=1", beds)
     for at, name in spec["voice_at"]:
         add(["-i", B / "voice" / f"{name}.wav"], f"volume=1.25,adelay={int(at * 1000)}:all=1", voices)
     for e in spec.get("noises", []):
@@ -196,6 +211,9 @@ def sound(spec, shots, total, out):
         elif e["kind"] == "boom":
             add(["-f", "lavfi", "-t", "3", "-i", "aevalsrc='sin(2*PI*(38*t+9*(1-exp(-7*t))))*exp(-1.6*t)':s=48000"],
                 f"volume={e.get('volume', 0.9)},adelay={at}:all=1", beds)
+        elif e["kind"] == "blip":                   # a square wave, as the console makes
+            add(["-f", "lavfi", "-t", "0.16", "-i", f"aevalsrc='(2*gt(sin(2*PI*{e['hz']}*t),0)-1)*exp(-18*t)':s=48000"],
+                f"lowpass=f=6000,aecho=0.8:0.5:90|180:0.3|0.15,volume={e.get('volume', 0.12)},adelay={at}:all=1", beds)
         elif e["kind"] == "clicks":                 # a telegraph sounder: clack down, click up
             hits = "+".join(f"between(t,{c:.3f},{c + 0.03:.3f})*exp(-160*(t-{c:.3f}))*(sin(2*PI*2300*t)+sin(2*PI*3710*t)+0.6*sin(2*PI*950*t))"
                             for a, long in e["taps"] for c in (a, a + (0.24 if long else 0.09)))
@@ -238,8 +256,8 @@ def main():
     code = pathlib.Path(__file__).read_text().split("\ndef sound(")[0].encode()
     jobs, files = [], []
     for i, s in enumerate(shots):
-        look = {k: v for k, v in s.items() if k not in ("at", "sound", "sync")}
-        source = B / "clips" / f"{s['clip']}.mkv" if "clip" in s else B / "art" / f"{s['art']}.png" if "art" in s else None
+        look = {k: v for k, v in s.items() if k not in ("at", "sound", "sync", "hear")}
+        source = B / "clips" / f"{s.get('clip') or s['film']}.mkv" if "clip" in s or "film" in s else B / "art" / f"{s['art']}.png" if "art" in s else None
         seen = hashlib.sha256(code + json.dumps([look, W, H]).encode() + (source.read_bytes() if source else b"")).hexdigest()[:16]
         files.append(work / f"{seen}.mp4")
         if not files[-1].exists():

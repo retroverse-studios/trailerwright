@@ -59,3 +59,11 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **Ready for YouTube.** Michael asked for the titles, descriptions and thumbnails. `make youtube` now makes a folder for each of the 34 weeks with everything an upload needs. Two Voices goes first, because it is carols and Christmas is four days away. The first thumbnails split Downclimb and Cloudbase into two words, which is not their name, and put letters across two faces, so those were laid out again. Checking the words against the games' pages found three that had moved on: Please Go On has four books now, Stake & Claim is won by taking the other side's home square, and Collateral's news is still to come.
 
 **The channel.** The YouTube channel is RetroVerse 2600, opened on 2026-12-21. Its banner is a painted desert at dusk with real games on a row of old televisions. The first version cut the moon in half at the top edge, so the painting was enlarged to leave it out. The profile picture and watermark are the joystick from the 2600 site's icon.
+
+## 2026-12-22
+
+**Two that are not games.** Michael asked if the book, Cartwright and Cartridge Worlds should have trailers. The advice was yes for the last two, and to leave the book until its facts have been checked. He pointed out that Cartwright opens with a demo game, and asked for its sprite, playfield and music screens to be shown. So the trailer makes that game from an empty grid, one real click at a time.
+
+**A cartridge that would not be painted.** Cartridge Worlds needed a shelf of old cartridges. Several tries gave cassette tapes, video recorders and boxes with nonsense on them. In the end the shelf was drawn by a program, each plain black cartridge carrying a strip of one world's painting. Drawn that way they could also change places on the words "Now play them in a new order".
+
+**The order.** He asked for them to go at the end of the YouTube list unless they belonged somewhere else. The end of the list is eight months away, so Cartwright went to week 6 and Cartridge Worlds to week 11.

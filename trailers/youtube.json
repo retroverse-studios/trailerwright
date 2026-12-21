@@ -115,6 +115,35 @@
   "note": "In this trailer a program is playing. It found a long run of swings for the camera."
  },
  {
+  "game": "cartwright",
+  "title": "Cartwright: make your own Atari 2600 game, no code needed | Trailer",
+  "hook": "Draw a sprite, paint a screen, set some rules and press Play. That is a real Atari 2600 game.",
+  "play": "Make one free in your browser, or get the desktop app",
+  "about": "Cartwright is a workshop for making Atari 2600 games, with or without code. Draw two sprites, build the screen from chunky blocks, say what happens with When and Then cards, and write a tune from notes the console can really play. Press Play and your game runs on an emulated 2600 beside the editor. Download it, and you have a cartridge file that emulators such as Stella can load.\n\nWhen you want more, the Code tab takes batari Basic and assembly language. An AI helper is there if you want one, and out of the way if you do not.\n\nThe game built in this trailer is the one Cartwright opens with, so you can start by changing it. The three quick ones near the end were made in it too.",
+  "fine": "Cartwright is free and open source, and the games you make are yours.",
+  "made": "The app and the games were recorded as they ran, with the drawing sped up. A program moved the pointer.",
+  "url": "https://cartwright.retroverse.studio/",
+  "repo": "cartwright",
+  "playlist": "Make and explore",
+  "tags": [
+   "cartwright",
+   "game maker",
+   "make atari games",
+   "batari basic",
+   "no code game maker",
+   "game development",
+   "pixel art",
+   "6502 assembly"
+  ],
+  "thumb": {
+   "words": "Make\nyour own",
+   "art": 2,
+   "at": 41.9,
+   "zoom": 1.15,
+   "tag": "Cartwright"
+  }
+ },
+ {
   "game": "dot-and-dash",
   "title": "Dot & Dash: a courier van against the clock | Atari 2600 trailer",
   "hook": "Somewhere in this town an address is blinking, and the clock is already running.",
@@ -203,6 +232,39 @@
    "art": 1,
    "at": 28,
    "zoom": 1.1
+  }
+ },
+ {
+  "game": "cartridge-worlds",
+  "title": "Cartridge Worlds: old Atari 2600 games, twelve new stories | Trailer",
+  "hook": "Play old Atari 2600 cartridges in a new order, and they tell a story nobody wrote.",
+  "play": "Pick a world",
+  "about": "Each world takes three to six cartridges you may already own and makes each one a chapter. You carry the story between them. A score or a loss in one sets a switch or a game number in the next, and every world has a passport to write it down in.\n\nThere are twelve so far. The Long War runs from a border skirmish to the last night. One Driver is a whole racing career. One Bad Day happens in one small town, and the evening paper tells it.\n\nThe games are not changed, and there is nothing to download. You bring the cartridges. If you have a story of your own, you can suggest a world.",
+  "fine": "This is an unofficial fan project. It is not connected to Atari, Activision or any other company. The idea comes from Atari Force, the comics that came in the box with a few Atari games in 1982.",
+  "made": "There is no game footage in it.",
+  "url": "https://worlds.retroverse.studio/",
+  "repo": "cartridge-worlds",
+  "playlist": "Make and explore",
+  "tags": [
+   "atari 2600 games",
+   "cartridge collection",
+   "retro game collecting",
+   "atari force",
+   "fan project",
+   "airbrush art",
+   "storytelling"
+  ],
+  "thumb": {
+   "words": "Cartridge\nWorlds",
+   "art": 0,
+   "at": 0,
+   "wide": 1150,
+   "tag": "12 stories",
+   "show": [
+    "cartridge-worlds/range-3",
+    "cartridge-worlds/chalice-2",
+    "cartridge-worlds/space-1"
+   ]
   }
  },
  {

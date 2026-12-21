@@ -1,0 +1,893 @@
+{
+ "starter": {
+  "look": {
+   "name": "My first game",
+   "sky": 0,
+   "wall": 132,
+   "walls": [
+    "################################",
+    "#..............................#",
+    "#..............................#",
+    "#.......####........####.......#",
+    "#..............................#",
+    "#..............................#",
+    "#..............................#",
+    "#.......####........####.......#",
+    "#..............................#",
+    "#..............................#",
+    "################################"
+   ],
+   "player": [
+    "...##...",
+    "..####..",
+    "...##...",
+    ".######.",
+    "#.####.#",
+    "..####..",
+    "..#..#..",
+    ".##..##."
+   ],
+   "playerColor": 30,
+   "enemyName": "Ghost",
+   "enemy": [
+    "..####..",
+    ".######.",
+    "##.##.##",
+    "##.##.##",
+    "########",
+    "########",
+    "########",
+    "#.##.##."
+   ],
+   "enemyColor": 70,
+   "rules": [
+    {
+     "id": "starter-caught",
+     "when": {
+      "type": "touch",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "lose-life",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "sound",
+       "points": 10,
+       "sound": "boom"
+      },
+      {
+       "type": "player-home",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "enemy-home",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    },
+    {
+     "id": "starter-survive",
+     "when": {
+      "type": "timer",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "score",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    },
+    {
+     "id": "starter-over",
+     "when": {
+      "type": "no-lives",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "game-over",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    }
+   ],
+   "song": {
+    "tempo": 7,
+    "bars": 2,
+    "loop": true,
+    "channels": [
+     {
+      "voice": "clear",
+      "volume": 8,
+      "fade": true,
+      "notes": [
+       {
+        "audc": 4,
+        "audf": 29
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 23
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 19
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 23
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 14
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 19
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 23
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 19
+       },
+       null,
+       {
+        "audc": 12,
+        "audf": 11
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 29
+       },
+       null,
+       {
+        "audc": 12,
+        "audf": 14
+       },
+       null,
+       {
+        "audc": 12,
+        "audf": 11
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 19
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 23
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 26
+       },
+       null,
+       {
+        "audc": 4,
+        "audf": 29
+       },
+       null
+      ]
+     },
+     {
+      "voice": "buzzy",
+      "volume": 5,
+      "fade": true,
+      "notes": [
+       {
+        "audc": 1,
+        "audf": 15
+       },
+       null,
+       null,
+       null,
+       {
+        "audc": 1,
+        "audf": 15
+       },
+       null,
+       null,
+       null,
+       {
+        "audc": 1,
+        "audf": 15
+       },
+       null,
+       null,
+       null,
+       {
+        "audc": 1,
+        "audf": 15
+       },
+       null,
+       {
+        "audc": 1,
+        "audf": 15
+       },
+       null,
+       {
+        "audc": 1,
+        "audf": 11
+       },
+       null,
+       null,
+       null,
+       {
+        "audc": 1,
+        "audf": 11
+       },
+       null,
+       null,
+       null,
+       {
+        "audc": 1,
+        "audf": 15
+       },
+       null,
+       null,
+       null,
+       {
+        "audc": 1,
+        "audf": 15
+       },
+       null,
+       null,
+       null
+      ]
+     }
+    ]
+   }
+  },
+  "rest": {
+   "schema": 2,
+   "detail": "standard",
+   "moreScreens": [],
+   "solidWalls": true,
+   "rowGaps": false,
+   "player": {
+    "startX": 33,
+    "startY": 48,
+    "speed": 1
+   },
+   "enemy": {
+    "enabled": true,
+    "name": "Ghost",
+    "startX": 121,
+    "startY": 48,
+    "behavior": "chase",
+    "pace": "medium"
+   },
+   "lives": 3,
+   "scoreColor": 14,
+   "title": {
+    "enabled": false,
+    "picture": [
+     [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ]
+    ],
+    "color": 30,
+    "backgroundColor": 0,
+    "difficulty": true,
+    "soundSwitch": true,
+    "musicSwitch": true
+   },
+   "share": {
+    "author": "",
+    "tagline": "",
+    "description": "",
+    "credits": "",
+    "hero": {
+     "kind": "still",
+     "moment": 0,
+     "kenBurns": false,
+     "upload": ""
+    },
+    "sources": [],
+    "licence": {
+     "code": "none",
+     "art": "none"
+    }
+   },
+   "goal": {
+    "x": 121,
+    "y": 40
+   }
+  }
+ },
+ "others": {
+  "castle": {
+   "name": "Dragon keep",
+   "sky": 208,
+   "wall": 8,
+   "playerColor": 14,
+   "enemyName": "Dragon",
+   "enemyColor": 26,
+   "rules": [
+    {
+     "id": "a",
+     "when": {
+      "type": "fire",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "shoot",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "sound",
+       "points": 10,
+       "sound": "zap"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "when": {
+      "type": "shot",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "score",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "sound",
+       "points": 10,
+       "sound": "boom"
+      },
+      {
+       "type": "enemy-random",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "when": {
+      "type": "touch",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "lose-life",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "player-home",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "enemy-home",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "when": {
+      "type": "no-lives",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "game-over",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    }
+   ],
+   "walls": [
+    "##.##.##.##.########.##.##.##.##",
+    "################################",
+    "##............................##",
+    "##............................##",
+    "##.....####..........####.....##",
+    "##............................##",
+    "##............................##",
+    "##.....####..........####.....##",
+    "##............................##",
+    "##............................##",
+    "#############......#############"
+   ],
+   "player": [
+    "..###...",
+    "..#.#...",
+    "..###...",
+    ".#####.#",
+    "#.###.##",
+    "#.###..#",
+    "..###...",
+    "..#.#...",
+    ".##.##.."
+   ],
+   "enemy": [
+    ".##.....",
+    "####....",
+    "##.#...#",
+    ".###..##",
+    "..######",
+    "..#####.",
+    ".######.",
+    ".#..#...",
+    ".##.##.."
+   ]
+  },
+  "sea": {
+   "name": "Deep water",
+   "sky": 144,
+   "wall": 214,
+   "playerColor": 28,
+   "enemyName": "Shark",
+   "enemyColor": 10,
+   "rules": [
+    {
+     "id": "a",
+     "when": {
+      "type": "fire",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "shoot",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "sound",
+       "points": 10,
+       "sound": "zap"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "when": {
+      "type": "shot",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "score",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "sound",
+       "points": 10,
+       "sound": "boom"
+      },
+      {
+       "type": "enemy-random",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "when": {
+      "type": "touch",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "lose-life",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "player-home",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "enemy-home",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "when": {
+      "type": "no-lives",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "game-over",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    }
+   ],
+   "walls": [
+    "................................",
+    "................................",
+    "................................",
+    "......##................##......",
+    "................................",
+    "................................",
+    "............####................",
+    "................................",
+    "..#..........................#..",
+    ".###...#..........#.........###.",
+    "################################"
+   ],
+   "player": [
+    "....##..",
+    "....#...",
+    "...###..",
+    ".######.",
+    "##.##.##",
+    "########",
+    ".######."
+   ],
+   "enemy": [
+    "...#....",
+    "..##....",
+    ".######.",
+    "########",
+    "#.######",
+    ".#####.#",
+    "..#....#"
+   ]
+  },
+  "space": {
+   "name": "Star patrol",
+   "sky": 0,
+   "wall": 10,
+   "playerColor": 156,
+   "enemyName": "Alien",
+   "enemyColor": 200,
+   "rules": [
+    {
+     "id": "a",
+     "when": {
+      "type": "fire",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "shoot",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "sound",
+       "points": 10,
+       "sound": "zap"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "when": {
+      "type": "shot",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "score",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "sound",
+       "points": 10,
+       "sound": "boom"
+      },
+      {
+       "type": "enemy-random",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "when": {
+      "type": "touch",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "lose-life",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "player-home",
+       "points": 10,
+       "sound": "beep"
+      },
+      {
+       "type": "enemy-home",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "when": {
+      "type": "no-lives",
+      "seconds": 1,
+      "score": 100,
+      "edge": "top"
+     },
+     "then": [
+      {
+       "type": "game-over",
+       "points": 10,
+       "sound": "beep"
+      }
+     ]
+    }
+   ],
+   "walls": [
+    "................................",
+    ".....#..............#...........",
+    "............................#...",
+    "..#.............................",
+    ".............#..................",
+    "........................#.......",
+    "................................",
+    "......#.........................",
+    "...................#............",
+    "..........#..................#..",
+    "................................"
+   ],
+   "player": [
+    "#.......",
+    "##......",
+    ".###....",
+    ".######.",
+    "########",
+    ".######.",
+    ".###....",
+    "##......",
+    "#......."
+   ],
+   "enemy": [
+    "#......#",
+    ".#....#.",
+    "..####..",
+    ".######.",
+    "##.##.##",
+    "########",
+    "#.####.#",
+    "#.#..#.#",
+    "..#..#.."
+   ]
+  }
+ }
+}

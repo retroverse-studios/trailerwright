@@ -30,6 +30,13 @@ changed are remade. In it:
                                bottom, [0.5, 0.0] the top
     lines                      how many TV lines tall the game's picture is, if it draws below line 192
     moments, hit, opening      times in seconds in the robot's play, to choose the gameplay yourself
+
+A trailer that is not for one game can leave the formula, and lay out its own film:
+
+    shots                      every shot, as tools/trailer.py takes them. "rom", "cards" and "story" can then be left out
+    say                        every spoken line: {"name": [second, "words"]}
+    length, noises             how long it is, and the booms and wind under it
+    also                       more cartridges to play: {"NAME": {"rom", "play", "seed"}} becomes the clip GAME-NAME/play
 """
 import hashlib, json, os, pathlib, shutil, subprocess, sys
 import numpy as np
@@ -83,6 +90,8 @@ def moments(name, meta):
 
 
 def lines(g):
+    if "say" in g:
+        return {k: words for k, (_, words) in g["say"].items()}
     said = {f"story{i}": s["say"] for i, s in enumerate(g["story"])}
     said |= {f"card{i}": c if c[-1] in ".?!" else c + "." for i, c in enumerate(g["cards"])}
     return said | {"title": g.get("say_title", g["title"]) + "."}
@@ -238,7 +247,9 @@ def one(name, flags):
         for m in old.glob(".*"):
             if not m.name.startswith("._"):
                 m.unlink()
-    meta = play(name, g)
+    meta = play(name, g) if "rom" in g else {}
+    for k, more in g.get("also", {}).items():
+        play(f"{name}-{k}", more)
     if "--moments" in flags:
         return moments(name, meta)
     work = B / "make" / name
@@ -248,7 +259,11 @@ def one(name, flags):
     if "--parts" in flags:
         return
     voice(name, g)
-    spec, at = cut(name, g, meta, score)
+    if "shots" in g:
+        at = {k: t for k, (t, _) in g["say"].items()}
+        spec = {"title": g["title"], "length": g["length"], "music": score, "voice_at": [[t, f"{name}/{k}"] for k, t in at.items()], "noises": g["noises"], "shots": g["shots"]}
+    else:
+        spec, at = cut(name, g, meta, score)
     (work / "trailer.json").write_text(json.dumps(spec, indent=1))
     run("python3", "tools/trailer.py", work / "trailer.json", *(["--draft"] if "--draft" in flags else []))
     captions(name, g, at)

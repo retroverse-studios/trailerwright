@@ -12,11 +12,15 @@ The order of youtube.json is the order of release: move an entry and run this ag
   zoom    1.2 makes the painting larger and moves its middle away from the words
   light   1.3 makes a dark painting lighter  wide   how much room the words have, of 1920
   tag     a word to put before ATARI 2600
+  show    pictures from build/art to put where the television goes, for a trailer with no game in it
+
+An entry that is not a game can have its own "play" (the line with the link), "made" (how the film was
+made, instead of the words about recording the cartridge) and "fine" (small print), and leave out "cart".
 """
 import concurrent.futures as cf
 import html, json, pathlib, re, shutil, subprocess, sys
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 B = ROOT / "build"
@@ -97,6 +101,13 @@ def thumbnail(e):
     # The real game, on a small television. YouTube puts the length over the bottom right corner.
     foot = H - 126 if right else H - 62
     ph = min(400, foot - (top + step * len(rows)) - 34)
+    if t.get("show"):
+        pw, d = ph * 3 // 4, ImageDraw.Draw(im)
+        for i, name in enumerate(t["show"]):
+            x = left + i * (pw + 26)
+            d.rounded_rectangle((x - 7, foot - ph - 7, x + pw + 6, foot + 6), 10, fill=(232, 222, 204))
+            im.paste(ImageOps.fit(Image.open(B / "art" / f"{name}.png").convert("RGB"), (pw, ph), Image.LANCZOS), (x, foot - ph))
+        return im
     pw = ph * 4 // 3
     game = close(screen(e["game"], t["at"])).resize((pw, ph), Image.LANCZOS)
     box = (left, foot - ph, left + pw, foot)
@@ -114,13 +125,14 @@ def description(e):
     page = f"https://github.com/retroverse-studios/{e['repo']}/blob/main/AI-USE.md"
     return "\n\n".join(filter(None, [
         e["hook"],
-        f"Play it free in your browser, or download the cartridge: {e['url']}",
+        f"{e.get('play', 'Play it free in your browser, or download the cartridge')}: {e['url']}",
         e["about"],
-        f"For the Atari 2600. {e['cart']}.",
+        e.get("fine"),
+        f"For the Atari 2600. {e['cart']}." if e.get("cart") else None,
         f"All the RetroVerse games for the Atari 2600: {HOME}\nAll the trailers: {HOME}trailers.html",
-        "ABOUT THIS TRAILER\nThe gameplay is recorded from the game itself, running in an emulator. The paintings, the music and the narrator's voice were made with "
+        f"ABOUT THIS TRAILER\n{e.get('made', 'The gameplay is recorded from the game itself, running in an emulator.')} The paintings, the music and the narrator's voice were made with "
         f"generative AI models. Music: Powered by Stability AI.{' ' + e['note'] if e.get('note') else ''}",
-        f"Michael Borck makes these games with the help of generative AI models. What they did, and what Michael did: {page}",
+        f"Michael Borck makes {e['title'].split(':')[0] if e.get('play') else 'these games'} with the help of generative AI models. What they did, and what Michael did: {page}",
         "#Atari2600 #homebrew #retrogaming"])) + "\n"
 
 
@@ -189,13 +201,13 @@ input{width:20px;height:20px;vertical-align:-3px}.done .row{display:none}@media(
 <details open><summary><b>Once, before the first upload</b></summary><ol>
 <li>Verify the channel's phone number at youtube.com/verify. Without it YouTube will not take your own thumbnails.</li>
 <li>Turn on advanced features in Studio, under Settings, Channel, Feature eligibility. Without them the links in descriptions cannot be clicked.</li>
-<li>Make six playlists: Adventures; The Deep Six; Building and strategy; Keepers; Arcade, puzzles and songs; Labs and life.</li></ol></details>
+<li>Make these playlists: PLAYLISTS.</li></ol></details>
 <details open><summary><b>Each week</b></summary><ol>
 <li>Drop the film from the week's folder into YouTube Studio. Paste the title, the description and the tags, and add the thumbnail and the playlist.</li>
 <li>Audience: not made for kids. Category: Gaming.</li>
 <li>AI use: Yes. YouTube asks for this when a video has music made with AI, and says it does not limit who sees the video.</li>
 <li>Subtitles: upload captions.vtt, with timing, in English.</li></ol></details>
-""" + "\n".join(out) + """
+""".replace("PLAYLISTS", q("; ".join(dict.fromkeys(e["playlist"] for e in entries)))) + "\n".join(out) + """
 <script>document.addEventListener('click',async e=>{if(e.target.tagName!=='BUTTON')return;const t=e.target.parentNode.nextElementSibling.textContent;
 await navigator.clipboard.writeText(t);e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy',1500)});
 for(const c of document.querySelectorAll('input')){const s=c.closest('section'),k='yt-'+c.dataset.k;c.checked=!!localStorage[k];s.classList.toggle('done',c.checked);

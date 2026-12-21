@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Making the trailers · Trailerwright</title>
-<meta name="description" content="How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. The other 33 follow…">
+<meta name="description" content="How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 33 follow the…">
 <meta name="theme-color" content="#0b0a0c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -19,7 +19,7 @@
 <main class="wrap doc-wrap">
 
 <article class="doc">
-<p>How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. The other 33 follow the formula below and are made by one command.</p>
+<p>How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 33 follow the formula below and are made by one command. Cartwright and Cartridge Worlds are not games, so each has its own shot list; see <a href="#trailers-that-are-not-for-a-game">Trailers that are not for a game</a>.</p>
 <h2 id="in-short">In short</h2>
 <div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/make.py county-seat            <span class="co"># makes build/county-seat.mp4 and county-seat.vtt</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> watch                                   <span class="co"># every finished trailer on one page</span></span></code></pre></div>
@@ -290,6 +290,11 @@
 </table>
 <p>Most trailers cut quickly near the end. A game whose moves take time to see can have <code>"unbroken": true</code>, which shows the last eleven seconds before the title in one shot, with no zoom. Piton uses it, because a swing cannot be read in a one-second shot.</p>
 <p>Other settings: <code>skip</code> and <code>keep</code> leave out the middle of a long game, <code>"left": "A"</code> sets the left difficulty switch (Two Voices needs it for three lanes), <code>focus</code> chooses the part of the picture to keep, and <code>lines</code> shows a game that draws lower on the screen than most.</p>
+<h2 id="trailers-that-are-not-for-a-game">Trailers that are not for a game</h2>
+<p><code>shots</code> in a <code>game.json</code> replaces the formula with a shot list of its own, <code>say</code> holds the spoken lines and their times, and <code>also</code> plays more cartridges. The voice, the music, the captions and the big moment at 41.25 seconds work as before. Three extra kinds of thing can go in the list: <code>film</code> is a full-screen recording of a program, <code>hear</code> puts another clip's sound under a shot, and a <code>blip</code> is one short note.</p>
+<p><strong>Cartwright</strong> (<code>make cartwright-film</code>) shows the app's own starter game made from an empty project. <a href="https://github.com/retroverse-studios/trailerwright/blob/main/tools/plans/cartwright.mjs"><code>tools/plans/cartwright.mjs</code></a> opens the live app in a Chrome with no window and clicks the real grids, menus and buttons. It takes one picture of the page for every frame of film, so the pointer is smooth and the words stay sharp when the camera goes in close. The pointer is drawn on, because that Chrome has none. The cartridges come from the app's own Download ROM button. In the music shot a note is clicked every 14 frames, which is the speed of the tune, so what you hear is what is being drawn. Three more games made with the app's settings are in <code>tools/plans/cartwright.json</code>.</p>
+<p>The first run at the big moment had the ghost catch the player one second after Play. So 72 short runs were tried, and the one used keeps the ghost close behind for three seconds and is caught on the cut.</p>
+<p><strong>Cartridge Worlds</strong> (<code>make worlds-pictures</code>) has no game footage, because that project shows no other maker's screens, boxes or labels. <a href="https://github.com/retroverse-studios/trailerwright/blob/main/tools/plans/cartridge-worlds.py"><code>tools/plans/cartridge-worlds.py</code></a> puts its pictures together from the project's own paintings: a shelf of plain cartridges, the worlds three at a time, and the map at twice its size on the page. The narration names the worlds and none of the games.</p>
 <h2 id="the-mix">The mix</h2>
 <p>The voice pushes the music down while it speaks. The game's own sound is kept, quietly, and comes up at the big moment. Low booms sit under the first card, the big moment and the title, with wind under the opening. The whole mix is brought to −15 LUFS with one steady gain, so the quiet parts stay quiet. The film is 1920 by 1080 at 60 frames a second.</p>
 <h2 id="checking-one">Checking one</h2>
@@ -331,9 +336,10 @@
 <div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> youtube              <span class="co"># build/youtube/, one folder for each week, and a page to copy the words from</span></span></code></pre></div>
 <p><code>trailers/youtube.json</code> holds the title, the description, the tags and the thumbnail's settings for each trailer. Its order is the order of release, so move an entry and run it again to change the plan. Each week's folder then has the full-size film, the captions, the thumbnail and the words. The page lists the weeks, copies the words with a click, and has the steps for the channel and for each upload.</p>
 <ul>
-<li><strong>The order.</strong> Two Voices is first because it is Christmas carols. The four strongest come next, then the series are spread out so the same kind of game does not come up twice in a row. Long Haul is last because it is still being built.</li>
+<li><strong>The order.</strong> Two Voices is first because it is Christmas carols. The four strongest come next. Cartwright follows them, once people have seen what a 2600 game can look like, and Cartridge Worlds follows Soundings, because it grew out of The Deep Six. The series are spread out so the same kind of game does not come up twice in a row. Long Haul is last because it is still being built.</li>
 <li><strong>The first line.</strong> YouTube shows only the start of a description, so it opens with one sentence about the game and then the link to play it.</li>
 <li><strong>The thumbnail.</strong> One of the trailer's paintings, the name in the trailer's own lettering, and a frame of the real game on a small television. The bottom right corner stays clear, because YouTube puts the length there. Look at them at 168 pixels wide, which is the size most people see.</li>
+<li><strong>Not a game.</strong> An entry can have its own <code>play</code>, <code>made</code> and <code>fine</code> lines, and <code>show</code> puts three paintings on the thumbnail in place of the television.</li>
 <li><strong>Early builds.</strong> Some descriptions say a game is an early build. The page has a reminder on those weeks, because it may no longer be true by then.</li>
 <li><strong>AI.</strong> Every description says the paintings, music and voice were made with generative AI models, credits the music, and links to that game's <code>AI-USE.md</code>. YouTube also asks, and the answer is yes.</li>
 </ul>

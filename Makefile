@@ -32,6 +32,13 @@ plans: node_modules
 	node build/plans/dot-and-dash-open-world.mjs build/roms/open-world-wire.bin > build/plans/open-world.txt && mv build/plans/open-world.txt trailers/dot-and-dash-open-world/steps.txt
 	python3 -B tools/plans/piton.py 26 > build/plans/piton.txt && mv build/plans/piton.txt trailers/piton/steps.txt
 	python3 -B tools/plans/county-seat.py bank normal > build/plans/county-seat.txt && mv build/plans/county-seat.txt trailers/county-seat/steps.txt
+# Cartwright filmed as its starter game is made in it, and the cartridges it saves. About two minutes.
+cartwright-film:
+	node tools/plans/cartwright.mjs roms
+	node tools/plans/cartwright.mjs first player ghost walls rules music press
+# The Cartridge Worlds pictures, from the paintings in ../cartridge-world.
+worlds-pictures:
+	python3 tools/plans/cartridge-worlds.py
 # One page with every trailer that has been made, to watch in a browser.
 watch:
 	python3 tools/watch.py && open build/watch.html
@@ -41,7 +48,7 @@ youtube:
 # The banner, profile picture and watermark for the channel itself.
 youtube-channel:
 	python3 tools/channel.py
-.PHONY: youtube youtube-channel roms plans watch trailer draft record voice pages test-pages
+.PHONY: cartwright-film worlds-pictures youtube youtube-channel roms plans watch trailer draft record voice pages test-pages
 # The trailers on the games' own pages, and the page of all of them on the 2600 site. Commits nothing.
 pages:
 	python3 tools/web.py
