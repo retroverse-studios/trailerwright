@@ -30,6 +30,9 @@ GOLD, PALE = (244, 196, 98), (236, 226, 208)
 LINES = 192                                   # TV lines shown of each game picture
 
 
+SHADE = Image.fromarray((np.clip((np.linspace(0, 1, H)[:, None] - 0.5) / 0.35, 0, 1) * np.full((1, W), 190)).astype(np.uint8))
+
+
 def text(words, size, colour, spacing=0.12):
     """One or more lines of spaced capitals, centred, on a clear background."""
     font = ImageFont.truetype(FONT, int(size * K), index=2)
@@ -57,9 +60,14 @@ def words_layer(shot):
     big = shot.get("card") or shot.get("over")
     if big:
         size = shot.get("size", 118)
-        t = text(big, size, GOLD)
+        colour = PALE if shot.get("caption") else GOLD
+        if shot.get("caption") and len(big) > 34:    # two lines, broken near the middle
+            gaps = [i for i, c in enumerate(big) if c == " "]
+            i = min(gaps, key=lambda i: abs(i - len(big) / 2))
+            big = big[:i] + "\n" + big[i + 1:]
+        t = text(big, size, colour, 0.06 if shot.get("caption") else 0.12)
         if t.width > W * 0.88:
-            t = text(big, size * W * 0.88 / t.width, GOLD)
+            t = text(big, size * W * 0.88 / t.width, colour)
         y = int(H * shot.get("y", 0.5)) - t.height // 2 - (int(34 * K) if shot.get("small") else 0)
         layer.alpha_composite(t, ((W - t.width) // 2, y))
         if shot.get("small"):
@@ -88,8 +96,11 @@ def clip_frames(shot, n):
     meta = json.loads((B / "clips" / f"{shot['clip']}.json").read_text())
     w, h = meta["width"], meta["height"]
     raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{shot['from']:.4f}", "-i", B / "clips" / f"{shot['clip']}.mkv",
-                          "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
-    return np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)[:, :LINES]
+                          "-frames:v", str(n + 1), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+    film = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)[:, :LINES]
+    if meta.get("halves") and len(film) > 1:         # half the picture on each frame: join them, as a television's glow does
+        film = np.concatenate([np.maximum(film[:-1], film[1:]), np.maximum(film[-2:-1], film[-1:])])
+    return film
 
 
 def render(job):
@@ -122,6 +133,8 @@ def render(job):
             frame = art.resize((W, H), Image.BICUBIC, box=window(p, zoom, focus, art.width, art.height))
             if dim < 1:
                 frame = frame.point(lambda v: v * dim)
+            if shot.get("caption"):                  # darker towards the bottom, so the words read
+                frame.paste((0, 0, 0), (0, 0), SHADE)
             frame.paste((0, 0, 0), (0, 0, W, bar))
             frame.paste((0, 0, 0), (0, H - bar, W, H))
         else:
@@ -162,7 +175,7 @@ def sound(spec, shots, total, out):
         group.append(f"[{name}]")
 
     m = spec["music"]
-    add(["-i", B / "music" / m["file"]], f"volume={m.get('volume', 0.9)},adelay={int(m.get('at', 0) * 1000)}:all=1", beds)
+    add(["-ss", str(m.get("from", 0)), "-i", B / "music" / m["file"]], f"volume={m.get('volume', 0.9)},adelay={int(m.get('at', 0) * 1000)}:all=1", beds)
     for s in shots:
         if "clip" in s and s.get("sound", 0.5) > 0:
             d = s["frames"] / FPS
@@ -206,6 +219,7 @@ def main():
     shots, total = spec["shots"], spec["length"]
     work = B / "shots"
     work.mkdir(exist_ok=True)
+    out = path.parent.name                         # several trailers can be made at once
     for a, b in zip(shots, shots[1:] + [{"at": total}]):
         a["frames"] = round(b["at"] * FPS) - round(a["at"] * FPS)
         if "clip" in a:
@@ -231,12 +245,12 @@ def main():
     with cf.ProcessPoolExecutor(6) as pool:
         for _ in pool.map(render, sorted(jobs, key=lambda j: -j[1]["frames"])):
             pass
-    sound(spec, shots, total, work / "mix.wav")
-    (work / "list.txt").write_text("".join(f"file '{f.name}'\n" for f in files))
-    out = B / f"{path.parent.name}{'-draft' if DRAFT else ''}.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-i", work / "list.txt", "-i", work / "mix.wav", "-c:v", "copy",
-                    "-af", f"volume={lift(work / 'mix.wav'):.2f}dB,alimiter=limit=0.84:level=false", "-ar", "48000", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", out], check=True)
-    print(out)
+    sound(spec, shots, total, work / f"{out}-mix.wav")
+    (work / f"{out}-list.txt").write_text("".join(f"file '{f.name}'\n" for f in files))
+    film = B / f"{path.parent.name}{'-draft' if DRAFT else ''}.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-i", work / f"{out}-list.txt", "-i", work / f"{out}-mix.wav", "-c:v", "copy",
+                    "-af", f"volume={lift(work / (out + '-mix.wav')):.2f}dB,alimiter=limit=0.84:level=false", "-ar", "48000", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", film], check=True)
+    print(film)
 
 
 if __name__ == "__main__":

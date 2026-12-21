@@ -1,5 +1,5 @@
 import { makeConsole, cartTypes, palette } from './console.js';
-import { robot, moments, change } from './play.js';
+import { robot, moments, change, flickers } from './play.js';
 import { shotList, drawAt, drawGame, LENGTH, FPS } from './cut.js';
 import { mix, MOODS } from './score.js';
 import { save } from './save.js';
@@ -47,7 +47,7 @@ async function robotPlays() {
     if (f > 2) moved = change(film.frames[f].px, film.frames[f - 2].px);
     if (performance.now() - shown > 30) { drawGame(x, view.width, view.height, film, f); busy(`Playing the game… ${Math.round(100 * f / N)}%`); await rest(); shown = performance.now(); if (mine !== job) return false; }
   }
-  film.start = 300; finish(film); state.film = film; return true;
+  film.start = 300; finish(film); film.halves = flickers(film.frames); state.film = film; return true;
 }
 
 const KEYS = { ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down', Space: 'fire', KeyS: 'select', KeyR: 'reset' };
@@ -73,7 +73,7 @@ async function iPlay() {
   removeEventListener('keydown', down); removeEventListener('keyup', down); $('deck').hidden = $('tools').hidden = !state.film;
   if (mine !== job) return false;
   if (film.frames.length < 15 * FPS) { busy(); tell('That was a little short. Play for at least 15 seconds, so there is enough to choose from.', true); show(at); return false; }
-  film.start = Math.min(first + 60, film.frames.length - 700); finish(film); state.film = film; return true;
+  film.start = Math.min(first + 60, film.frames.length - 700); finish(film); film.halves = flickers(film.frames); state.film = film; return true;
 }
 
 function pickMoments() { state.moments = moments(state.film, palette, seed); state.shots = shotList(state.moments); stale = true; }

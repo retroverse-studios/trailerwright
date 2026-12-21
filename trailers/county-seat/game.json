@@ -1,0 +1,33 @@
+{
+ "title": "County Seat",
+ "maker": "RetroVerse Studios",
+ "address": "county-seat.retroverse.studio",
+ "rom": "../county-seat/site/county-seat.bin",
+ "story": [
+  {
+   "say": "In the American West, rival towns fought to be the seat of their county."
+  },
+  {
+   "say": "Two towns. One hall each."
+  },
+  {
+   "say": "You have five minutes."
+  }
+ ],
+ "cards": [
+  "Mark your lots",
+  "Build your town",
+  "Take their last hall"
+ ],
+ "art": [
+  "../county-seat/art/hero-11.png",
+  "../county-seat/art/hero-23.png",
+  {
+   "file": "../county-seat/art/hero-42.png"
+  }
+ ],
+ "music": {
+  "file": "take1.mp3"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+}

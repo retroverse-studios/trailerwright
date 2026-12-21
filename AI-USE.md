@@ -11,6 +11,8 @@
 - **Site:** designed and wrote the page in `site/`.
 - **Documents:** wrote the brief, the journal, the README and this file, from conversations with Michael Borck.
 
+The trailers for Wake Diver, County Seat and Piton were made the same way. Their words come from each game's own manual or page, and their paintings were already made for those games.
+
 The page works without any AI model. It can use models that belong to the person using it, and the trailer's last card then says which parts they made.
 
 The gameplay in a trailer is not generated. It is recorded from the real cartridge, and the button presses are listed in the play script. On the page, the program or the visitor plays. A trailer's last card says which parts are which.

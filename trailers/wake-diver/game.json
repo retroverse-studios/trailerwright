@@ -1,0 +1,45 @@
+{
+ "title": "Wake Diver",
+ "maker": "RetroVerse Studios",
+ "address": "wake-diver.retroverse.studio",
+ "rom": "../wake-diver/site/wake-diver.bin",
+ "story": [
+  {
+   "say": "For thirty years, Ruth Calder went down alone."
+  },
+  {
+   "say": "Last spring, they found her boat. Empty."
+  },
+  {
+   "say": "She left the chart to you."
+  }
+ ],
+ "cards": [
+  "Six wrecks",
+  "One lamp",
+  "One tank of air"
+ ],
+ "art": [
+  {
+   "file": "../wake-diver/art/poster.png"
+  },
+  {
+   "file": "../wake-diver/art/wreck-wick.png",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "file": "../wake-diver/art/wreck-noname.png",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  }
+ ],
+ "music": {
+  "file": "take1.mp3"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+}

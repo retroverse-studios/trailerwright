@@ -29,3 +29,9 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **No AI needed.** A visitor may have no models at all, so the page performs a score of its own, written to the same clock as the shots. The default words are about the console: "In a world 160 pixels wide, one machine had 128 bytes of memory. It was enough."
 
 **The robot player.** The page knows nothing about a game, so it presses what a curious person would: down, up, Select, Reset, Fire, then it wanders and shoots. On Last Spur it found the town and the saloon by itself. The first cuts included menus, blank screens and half-drawn stills, because County Seat draws alternate lines on alternate frames. Trying four different cartridges showed all of that, and playing by hand in a test found a crash on the very first frame.
+
+**The site is on.** Michael tried the app and was happy with it, so https://trailerwright.retroverse.studio/ went live on 2026-12-21.
+
+**Trailers for all the games.** He wants one for each of his 30 or so games, and to be able to change the voice, the words, the pictures or the gameplay and run it again. That became `tools/make.py` and one small file per game. Three very different games went first: Wake Diver, County Seat and Piton. The words came from each game's own manual or page, and the pictures from the paintings each game already had.
+
+**What those three showed.** Wake Diver draws half its columns on each frame, so a plain recording strobes; the page and the command now notice that and join the two halves, as a television's glow does. Its 256K cartridge was not recognised either, and now is. The robot is a poor climber: in Piton it mostly falls in the pit, so those moments were picked by looking for the rope.

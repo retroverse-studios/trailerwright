@@ -22,7 +22,9 @@ function colour(v) {
 colour(0);
 
 export async function makeConsole(rom, type, seed = 1) {
-  const cart = await new Factory().createCartridge(rom, type || undefined);
+  // Big homebrew cartridges (3E can be 512K) are not always recognised, so try that before giving up.
+  const cart = await new Factory().createCartridge(rom, type || undefined)
+    .catch((e) => { if (type || rom.length < 8192 || rom.length % 2048) throw e; return new Factory().createCartridge(rom, 'bankswitch_3E'); });
   const board = new Board(Config.create({ tvMode: 0, pcmAudio: true, randomSeed: seed }), cart);
   const video = board.getVideoOutput(), pcm = board.getPCMChannel();
   const width = video.getWidth(), height = video.getHeight(), rate = pcm.getSampleRate();

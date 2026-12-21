@@ -94,3 +94,10 @@ export function moments(film, palette, seed = 1) {
   while (clips.length < 11) clips.push(clips[clips.length % Math.max(1, clips.length)] ?? start);
   return { opening: 0, clips, stills, hit };
 }
+
+// Some games draw half the picture on each frame and leave a television's glow to join the halves.
+export function flickers(frames) {
+  let n = 0, yes = 0;
+  for (let f = 300; f + 2 < frames.length; f += 45) { const one = change(frames[f].px, frames[f + 1].px), two = change(frames[f].px, frames[f + 2].px); n++; if (one > 0.02 && two < one * 0.4) yes++; }
+  return n > 0 && yes / n > 0.4;
+}

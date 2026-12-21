@@ -1,0 +1,64 @@
+{
+ "title": "Piton",
+ "say_title": "Peeton",
+ "maker": "RetroVerse Studios",
+ "address": "deep-six.retroverse.studio/piton",
+ "rom": "../deep-six/hub/piton/piton.bin",
+ "story": [
+  {
+   "say": "The floor fell away under your boots."
+  },
+  {
+   "say": "Under you, the pit glows like a furnace door."
+  },
+  {
+   "say": "There is no ground to jump from."
+  }
+ ],
+ "cards": [
+  "Throw",
+  "Swing",
+  "Let go"
+ ],
+ "art": [
+  {
+   "file": "../deep-six/games/04-piton/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "file": "../deep-six/games/04-piton/art/boxart-b.png",
+   "focus": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "file": "../deep-six/games/04-piton/art/boxart-b.png",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  }
+ ],
+ "music": {
+  "file": "take1.mp3"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "moments": [
+  6.6,
+  55.0,
+  16.5,
+  22.8,
+  56.3,
+  21.0,
+  31.5,
+  7.6,
+  17.0,
+  23.0,
+  32.0
+ ],
+ "hit": 57.8
+}

@@ -35,6 +35,21 @@ On the public page, Settings takes the address of any OpenAI-style service for w
 
 `npm run build` rebuilds the page. `npm test` and `node tools/test-settings.mjs` try it in a real Chrome.
 
+## One command for a whole trailer
+
+Each game has one small file, `trailers/GAME/game.json`: its words, three pictures, the voice and the music.
+
+```bash
+python3 tools/make.py wake-diver              # makes build/wake-diver.mp4 and its captions
+python3 tools/make.py wake-diver --draft      # small and quick
+python3 tools/make.py wake-diver --moments    # a sheet of the robot's play, with times to pick from
+python3 tools/make.py wake-diver --voice bm_lewis
+python3 tools/make.py wake-diver --new music  # throw the music away and compose it again (or play, or voice)
+python3 tools/make.py wake-diver county-seat piton
+```
+
+Change the file and run it again. Only the parts that changed are remade. The top of [`tools/make.py`](tools/make.py) lists everything the file can hold. The Last Spur trailer has its own shot list instead, which is the way to make one by hand:
+
 ## How the command line works
 
 1. **Play.** `tools/record.mjs` plays the cartridge in an emulator with no window, following [a play script](trailers/last-spur/play.txt): `press down`, `hold up 170`, `wait until sh_state==2`. It saves named clips. The same script gives the same clips every time, so a changed game can be filmed again.

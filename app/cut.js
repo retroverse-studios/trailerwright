@@ -58,7 +58,7 @@ function busiest() {
   return h > keep ? at / (h - keep) : 0;
 }
 export function drawGame(x, W, H, film, f, zoom = 1) {
-  const g = develop(film, f);
+  const g = develop(film, f, film.halves);
   tinyX.imageSmoothingEnabled = true; tinyX.drawImage(g, 0, 0, 20, 12);
   x.imageSmoothingEnabled = true; x.globalAlpha = 0.38; x.drawImage(tiny, 0, 0, W, H); x.globalAlpha = 1;
   const pw = H * 4 / 3, sw = g.width / zoom, sh = g.height / zoom;
