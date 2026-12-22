@@ -3,6 +3,8 @@
     python3 tools/gallery.py
 
 The films stay on the games' own sites, so there is one copy of each. The pictures are small copies.
+A film can have a fifth item: "go", the words of its link when it is not a game to play, and "made", the line under the film.
+Each group is a pill at the top of the page, which shows only that group; without scripts every group shows.
 """
 import html, json, pathlib, shutil, subprocess
 
@@ -10,22 +12,35 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE, W = ROOT.parent / "2600", ROOT / "build" / "web"
 PICS = SITE / "img" / "trailers"
 PICS.mkdir(parents=True, exist_ok=True)
-groups, n = [], 0
-for g in json.loads((ROOT / "trailers" / "gallery.json").read_text()):
+
+
+def length(name):
+    if not (W / f"{name}.mp4").exists():
+        return "0:54" if name == "last-spur" else "0:52"
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", W / f"{name}.mp4"], capture_output=True, text=True, check=True)
+    return f"0:{round(float(out.stdout))}"
+
+
+groups, pills, n = [], [], 0
+for k, g in enumerate(json.loads((ROOT / "trailers" / "gallery.json").read_text())):
     cards = []
-    for name, title, line, page in g["films"]:
+    for name, title, line, page, *more in g["films"]:
+        more = more[0] if more else {}
         n += 1
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", W / f"{name}.jpg", "-vf", "scale=640:-2", "-q:v", "4", "-update", "1", PICS / f"{name}.jpg"], check=True)
         t, l = html.escape(title), html.escape(line)
-        long = "0:54" if name == "last-spur" else "0:52"
+        long = length(name)
+        go = html.escape(more.get("go", "Play it"))
+        extra = "".join(f' data-{a}="{html.escape(more[a])}"' for a in ("go", "made") if a in more)
         cards.append(f"""          <article class="film">
-            <a class="rv-card" data-trailer data-page="{page}" data-captions="{page}trailer/{name}.vtt" href="{page}trailer/{name}.mp4" aria-label="Watch the {t} trailer">
+            <a class="rv-card" data-trailer data-page="{page}"{extra} data-captions="{page}trailer/{name}.vtt" href="{page}trailer/{name}.mp4" aria-label="Watch the {t} trailer">
               <img src="img/trailers/{name}.jpg" width="640" height="360" alt="" loading="lazy">
               <span class="rv-play" aria-hidden="true"></span><span class="rv-label"><span>{t}</span><span>{long}</span></span>
             </a>
-            <p>{l}. <a href="{page}" aria-label="Play {t}">Play it</a></p>
+            <p>{l}. <a href="{page}" aria-label="{go}: {t}">{go}</a></p>
           </article>""")
-    groups.append(f'        <h2 class="film-h">{html.escape(g["group"])}</h2>\n        <div class="films">\n' + "\n".join(cards) + "\n        </div>")
+    groups.append(f'        <div class="film-group" data-group="{k}">\n        <h2 class="film-h">{html.escape(g["group"])}</h2>\n        <div class="films">\n' + "\n".join(cards) + "\n        </div>\n        </div>")
+    pills.append(f'<button class="chip" type="button" aria-pressed="false" data-group="{k}">{html.escape(g["group"])}</button>')
 for f in ("player.css", "player.js"):
     (SITE / "trailer").mkdir(exist_ok=True)
     shutil.copyfile(ROOT / "tools" / "player" / f, SITE / "trailer" / f)
@@ -70,12 +85,25 @@ for f in ("player.css", "player.js"):
       <div class="container">
         <p class="kicker">Now showing</p>
         <h1 class="films-title">The trailers</h1>
-        <p class="lead">{n} trailers, each under a minute. The play in them is recorded from the cartridges. Every game plays in your browser. One goes up each week on <a href="https://www.youtube.com/@RetroVerse2600">our YouTube channel</a>.</p>
+        <p class="lead">{n} trailers, each under a minute. The play in them is recorded from the cartridges, and every game plays in your browser. The last two are for Cartwright, which makes 2600 games, and Cartridge Worlds, which finds stories in old ones. One goes up each week on <a href="https://www.youtube.com/@RetroVerse2600">our YouTube channel</a>.</p>
+        <div class="chips film-pills" role="group" aria-label="Show one group" hidden><button class="chip" type="button" aria-pressed="true" data-group="all">All</button>{"".join(pills)}</div>
 {chr(10).join(groups)}
         <p class="films-made">The paintings, music and voice were made with generative AI models. The trailers were cut with <a href="https://trailerwright.retroverse.studio/">Trailerwright</a>, which makes one from your own ROM. Music: Powered by Stability AI. <a href="https://github.com/retroverse-studios/trailerwright/blob/main/AI-USE.md">How AI was used</a>.</p>
       </div>
     </section>
   </main>
+  <script>
+    // The pills show one group at a time; without this script every group shows.
+    (() => {{
+      const bar = document.querySelector('.film-pills'), all = document.querySelectorAll('.film-group');
+      bar.hidden = false;
+      bar.addEventListener('click', (e) => {{
+        const b = e.target.closest('.chip'); if (!b) return;
+        for (const c of bar.children) c.setAttribute('aria-pressed', String(c === b));
+        for (const g of all) g.hidden = b.dataset.group !== 'all' && g.dataset.group !== b.dataset.group;
+      }});
+    }})();
+  </script>
   <footer class="footer">
     <div class="container">
       <p>

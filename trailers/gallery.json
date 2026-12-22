@@ -38,5 +38,8 @@
   ["hands-on-ai-lab", "Hands-on AI Lab", "Early AI ideas, with knobs to turn", "https://hands-on-ai.retroverse.studio/"],
   ["hands-on-security-lab", "Hands-on Security Lab", "Watch the console crack your password", "https://hands-on-security.retroverse.studio/"],
   ["hands-on-algorithms-lab", "Hands-on Algorithms Lab", "Everyday problems, and the tricks that solve them", "https://hands-on-algorithms.retroverse.studio/"],
-  ["hands-on-ca-lab", "Hands-on CA Lab", "Small rules that every cell follows at once", "https://hands-on-ca.retroverse.studio/"]]}
+  ["hands-on-ca-lab", "Hands-on CA Lab", "Small rules that every cell follows at once", "https://hands-on-ca.retroverse.studio/"]]},
+ {"group": "Make and explore", "films": [
+  ["cartwright", "Cartwright", "Make your own 2600 game in the browser, with or without code", "https://cartwright.retroverse.studio/", {"go": "Make one", "made": "The app was recorded as it ran, with the drawing sped up. The paintings, music and voice were made with generative AI models."}],
+  ["cartridge-worlds", "Cartridge Worlds", "Old cartridges played in a new order, telling stories nobody wrote", "https://worlds.retroverse.studio/", {"go": "Pick a world", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}]]}
 ]

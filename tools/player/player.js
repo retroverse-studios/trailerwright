@@ -1,6 +1,6 @@
 // Plays a trailer in the hero's place. From retroverse-studios/trailerwright.
 // A link <a data-trailer data-captions="x.vtt" href="x.mp4"><img ...></a> is all a page needs, and
-// without scripts it opens the film by itself. data-made changes the line under the film, and an element
+// without scripts it opens the film by itself. data-made changes the line under the film, data-go the words of the link to data-page, and an element
 // marked data-trailer-stage is the one the film takes the place of.
 (() => {
   const make = (tag, props = {}, ...inside) => { const e = Object.assign(document.createElement(tag), props); e.append(...inside); return e; };
@@ -21,7 +21,7 @@
     const bar = make('div', { className: 'rv-bar' }, full, close);
     const more = 'https://2600.retroverse.studio/trailers.html';
     if (!location.href.startsWith(more)) bar.append(make('a', { href: more, textContent: 'All the trailers' }));
-    if (card.dataset.page) bar.append(make('a', { href: card.dataset.page, textContent: 'Play the game' }));
+    if (card.dataset.page) bar.append(make('a', { href: card.dataset.page, textContent: card.dataset.go || 'Play the game' }));
     const stage = make('section', { className: 'rv-stage' }, film, bar, note);
     stage.setAttribute('aria-label', card.getAttribute('aria-label') || 'Trailer');
     const before = hero.style.display;

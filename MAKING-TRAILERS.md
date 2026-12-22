@@ -149,7 +149,7 @@ make test-pages           # tries every one in a real browser, at desktop and ph
 | --- | --- |
 | `tools/web.py` | Makes the smaller films (6 to 11 MB, still 1080p), the posters and the captions, in `build/web/`. The full-size films in `build/` are the ones for YouTube |
 | `tools/place.py` | Copies them to a `trailer/` folder beside each game's page and puts the trailer in the page's hero. `trailers/pages.json` says where. Run it again after remaking a trailer; it changes only the part it added |
-| `tools/gallery.py` | Writes [the page of every trailer](https://2600.retroverse.studio/trailers.html) from `trailers/gallery.json`. The films play from the games' own sites, so there is one copy of each |
+| `tools/gallery.py` | Writes [the page of every trailer](https://2600.retroverse.studio/trailers.html) from `trailers/gallery.json`, with a pill for each group that shows only that group. The films play from the games' own sites, so there is one copy of each |
 
 The poster is one of the trailer's three paintings. `"poster": 1` in `game.json` picks the second one. A title card made a poor poster: it is dim, and the play button sits on the words.
 

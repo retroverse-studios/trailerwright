@@ -69,3 +69,5 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **The order.** He asked for them to go at the end of the YouTube list unless they belonged somewhere else. The end of the list is eight months away, so Cartwright went to week 6 and Cartridge Worlds to week 11.
 
 **On their pages.** He watched both and asked for them on their pages. They have no painted hero to put a play button on, so the button sits with the others and the film takes the place of the carousel or the map.
+
+**On the trailers page.** He counted them as 2600 enough for the page of trailers, and asked for filter pills. They are in a group of their own, Make and explore, the same name as their YouTube playlist, and each group has a pill.
