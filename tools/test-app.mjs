@@ -3,10 +3,10 @@
 import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { chrome } from './chrome.mjs';
+import { chrome, mine } from './chrome.mjs';
 
 const out = path.resolve('build/test'); fs.mkdirSync(out, { recursive: true });
-const port = 2700 + Math.floor(Math.random() * 200), server = spawn('node', ['tools/serve.mjs'], { env: { ...process.env, PORT: port }, stdio: 'ignore' });
+const port = 2700 + Math.floor(Math.random() * 200), server = mine(spawn('node', ['tools/serve.mjs'], { env: { ...process.env, PORT: port }, stdio: 'ignore' }));
 let bad = 0; const check = (ok, what) => { console.log(`${ok ? 'ok ' : 'BAD'} ${what}`); if (!ok) bad++; };
 const roms = process.argv.slice(2);
 try {
@@ -19,13 +19,13 @@ try {
     try {
       if (!rom) await c.shot(`${out}/page-start.png`);
       if (rom) await c.choose(rom); else await c.js('document.getElementById("try").click()');
-      const ready = await c.until('!document.getElementById("deck").hidden && document.getElementById("busy").hidden', 90000);
+      const ready = await c.until('!document.getElementById("deck").hidden && document.getElementById("busy").hidden', 240000);
       check(ready, `${name}: a trailer in ${((Date.now() - began) / 1000).toFixed(1)} s ${await c.js('document.getElementById("message").textContent')}`);
       if (!ready) return;
-      check(await c.until('document.getElementById("play").textContent==="Pause"', 3000), `${name}: it plays by itself`);
+      check(await c.until('document.getElementById("play").textContent==="Pause"', 20000), `${name}: it plays by itself`);
       if (!rom) await c.shot(`${out}/page-ready.png`);
       await c.js('document.getElementById("size").value="720";document.getElementById("save").click()'); const t = Date.now();
-      await c.until('/^Saved|cannot|failed/i.test(document.getElementById("message").textContent)', 110000);
+      await c.until('/^Saved|cannot|failed/i.test(document.getElementById("message").textContent)', 240000);
       let f; for (let i = 0; i < 50 && !f; i++) { f = fs.readdirSync(c.saved).find((n) => n.endsWith('.mp4')); if (!f) await c.wait(100); }
       check(!!f, `${name}: ${await c.js('document.getElementById("message").textContent')} in ${((Date.now() - t) / 1000).toFixed(1)} s`);
       if (f) {

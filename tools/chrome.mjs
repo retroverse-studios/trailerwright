@@ -5,9 +5,14 @@ import path from 'node:path';
 import { spawn } from 'node:child_process';
 
 const CHROME = process.env.CHROME || ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find((p) => fs.existsSync(p));
+// Whatever a test starts is stopped when the test stops, even partway: by an error, Ctrl-C or a time limit.
+const running = new Map();
+export function mine(child, home) { running.set(child, home); child.on('exit', () => running.delete(child)); return child; }
+process.on('exit', () => { for (const [child, home] of running) { child.kill('SIGKILL'); if (home) try { fs.rmSync(home, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); } catch {} } });
+for (const [signal, code] of [['SIGINT', 130], ['SIGTERM', 143], ['SIGHUP', 129]]) process.on(signal, () => process.exit(code));
 export async function chrome(url, { width = 1280, height = 1000, mobile = false } = {}) {
   const home = fs.mkdtempSync(path.join(os.tmpdir(), 'trailerwright-')), saved = path.join(home, 'saved'); fs.mkdirSync(saved);
-  const child = spawn(CHROME, ['--headless=new', '--remote-debugging-port=0', '--user-data-dir=' + home, '--no-first-run', '--disable-background-networking', '--disable-component-update', '--disable-default-apps', '--mute-audio', '--autoplay-policy=no-user-gesture-required', 'about:blank'], { stdio: 'ignore' });
+  const child = mine(spawn(CHROME, ['--headless=new', '--remote-debugging-port=0', '--user-data-dir=' + home, '--no-first-run', '--disable-background-networking', '--disable-component-update', '--disable-default-apps', '--mute-audio', '--autoplay-policy=no-user-gesture-required', 'about:blank'], { stdio: 'ignore' }), home);
   let port; for (let i = 0; i < 100 && !port; i++) { await new Promise((r) => setTimeout(r, 100)); try { port = fs.readFileSync(path.join(home, 'DevToolsActivePort'), 'utf8').split('\n')[0]; } catch {} }
   const tab = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find((t) => t.type === 'page');
   const ws = new WebSocket(tab.webSocketDebuggerUrl), waiting = new Map(), asked = [], errors = []; let n = 0; await new Promise((r) => { ws.onopen = r; });
