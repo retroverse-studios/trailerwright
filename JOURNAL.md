@@ -71,3 +71,5 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **On their pages.** He watched both and asked for them on their pages. They have no painted hero to put a play button on, so the button sits with the others and the film takes the place of the carousel or the map.
 
 **On the trailers page.** He counted them as 2600 enough for the page of trailers, and asked for filter pills. They are in a group of their own, Make and explore, the same name as their YouTube playlist, and each group has a pill.
+
+**Two Voices again.** The cartridge gained a title that picks one of three modes, SING, PLAY and LISTEN, each with its own start screen, and snow at the Christmas house. Its trailer was to be the channel's first upload, so it was filmed again. The cards are now Sing along, Sit back and listen, and Then play it, and the big moment lands on the 100% score. The lower line of words was being cut off, so the trailer now shows 206 lines of the picture, not 192.

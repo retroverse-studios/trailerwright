@@ -101,7 +101,7 @@ The footage is always the cartridge running in an emulator. Nothing in it is gen
 | --- | --- |
 | County Seat | The game's own computer player takes the first stick against the cartridge's rival, for the whole five minutes. Three players were tried at the same level. The one used stayed close to the rival all the way, and won by 41 people to 38 |
 | Piton | It searches the game's own physics model for the run that is best to watch: 26 swings in a row across ten chambers, each let go going forward, with the next piton thrown in mid-air |
-| Two Voices | It watches the screen. When a bar comes down to the line it points the stick at that lane and presses fire. It hits 97 notes out of 97 |
+| Two Voices | It steps the title through SING, PLAY and LISTEN, sings a little of Jingle Bells, then plays it with STICK set to HOLD: it watches the screen, and when a bar comes down to the line it points the stick at that lane and presses fire. It hits 97 notes out of 97. Then LISTEN, on the house in the snow. `SNAP=folder` saves a picture at each step |
 | Dot & Dash, the open world | It drives by the van's place in the console's memory: some streets, the chapel, the hidden door, and the passage as far as the shut door |
 
 Some cartridges are not quite the ones on the games' pages. `make roms` builds them from the same source:

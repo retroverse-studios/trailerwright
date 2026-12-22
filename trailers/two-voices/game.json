@@ -16,8 +16,8 @@
  ],
  "cards": [
   "Sing along",
-  "Then play it",
-  "Hit every note"
+  "Sit back and listen",
+  "Then play it"
  ],
  "art": [
   {
@@ -38,24 +38,26 @@
  "play": {
   "steps": "steps.txt",
   "left": "A",
-  "seconds": 79
+  "seconds": 119
  },
  "moments": [
-  9,
-  14,
-  32,
-  36,
-  45,
-  50,
-  55,
-  60,
-  18,
-  64,
-  68
+  12.5,
+  20.0,
+  100.5,
+  106.5,
+  39.5,
+  47.5,
+  53.0,
+  58.0,
+  63.0,
+  67.5,
+  72.5
  ],
- "hit": 73.4,
+ "hit": 81.6,
  "focus": [
   0.5,
   0.0
- ]
+ ],
+ "opening": 4.0,
+ "lines": 206
 }
