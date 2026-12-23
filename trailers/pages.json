@@ -33,6 +33,7 @@
  {"page": "cartwright/site/index.html", "trailers": ["cartwright"], "button": "<a class=\"button\" id=\"hero-all\"", "class": "button", "stage": "<div class=\"shot\" id=\"hero-showcase\"", "made": "The app was recorded as it ran, with the drawing sped up. The paintings, music and voice were made with generative AI models.", "url": "https://cartwright.retroverse.studio/"},
  {"page": "cartridge-world/site/index.html", "trailers": ["cartridge-worlds"], "own": true, "url": "https://worlds.retroverse.studio/"},
   {"page": "numeron-2600/site/index.html", "trailers": ["numeron"], "beside": "<img class=\"painting\"", "keep": "38%"},
+  {"page": "astron-2600/site/index.html", "trailers": ["astron"], "button": "<a class=\"btn\" href=\"astron.bin\"", "class": "btn", "stage": "<svg class=\"scene\"", "url": "https://astron-2600.retroverse.studio/"},
   {"page": "2600-goggles/site/index.html", "trailers": ["goggles"], "button": "<a class=\"go\" href=\"#tools\"", "class": "go quiet", "stage": "<figure class=\"set\"", "made": "The pages and the cartridges they make were recorded as they ran. The paintings, music and voice were made with generative AI models.", "url": "https://2600-goggles.retroverse.studio/"},
   {"page": "picture-cart/site/index.html", "trailers": ["picture-cart"], "own": true, "url": "https://picture-cart.retroverse.studio/"},
   {"page": "switchbox/site/index.html", "trailers": ["switchbox"], "own": true, "url": "https://switchbox.retroverse.studio/"}

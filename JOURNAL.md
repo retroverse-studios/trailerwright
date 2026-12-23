@@ -85,3 +85,5 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **Mistakes on the way.** Picture Cart lets no outside script in, which stopped the recorder's clock and turned the first takes black. The first cake painting was wallpaper. The first cartridge painting had a brand name on it, so it became a present with a ribbon. The sound mixer padded with endless silence and, with enough sounds, never stopped; it now pads to the length of the film.
 
 **On the pages.** NUMERON and 2600 Goggles play the trailer in the page. Picture Cart allows no outside scripts, because people open their own photos in it, so it has a plain link to the page of trailers. So does Switchbox.
+
+**ASTRON.** Michael thought it was ready for a card like NUMERON's, and perhaps a trailer. Its web page was being made in another session at the same time, so the trailer and the card were made here and put on the page once it was up. The emulator took the 64K cartridge for the wrong type and crashed it, until it was told. The first paintings had a second pair of legs in the telescope, and planets like marbles on a rail, so both were painted again.

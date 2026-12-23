@@ -32,7 +32,8 @@
   ["stella-was-together", "Stella Was Together", "The second game of Stella's Evolution", "https://stellasevolution.retroverse.studio/"],
   ["still-life", "Still Life", "Falling blocks that come alive", "https://still-life.retroverse.studio/"],
   ["two-voices", "Two Voices", "Singalong cartridges: sing it, or play it", "https://two-voices.retroverse.studio/"],
-  ["numeron", "NUMERON", "A tin fortune teller adds up your birthday", "https://numeron-2600.retroverse.studio/"]]},
+  ["numeron", "NUMERON", "A tin fortune teller adds up your birthday", "https://numeron-2600.retroverse.studio/"],
+  ["astron", "ASTRON", "Where the Sun, Moon and planets were on your birthday", "https://astron-2600.retroverse.studio/"]]},
  {"group": "Labs and life", "films": [
   ["b3s23", "B3/S23", "Conway's Game of Life, with Red v Blue", "https://b3s23.retroverse.studio/"],
   ["agar", "Agar", "Living patterns in jars", "https://agar.retroverse.studio/"],

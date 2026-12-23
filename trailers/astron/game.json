@@ -1,0 +1,67 @@
+{
+ "title": "ASTRON",
+ "maker": "RetroVerse Studios",
+ "address": "astron-2600.retroverse.studio",
+ "cart": "3E",
+ "rom": "../astron-2600/downloads/astron.bin",
+ "story": [
+  {
+   "say": "On the night you were born, the sky stood just so."
+  },
+  {
+   "say": "The Sun. The Moon. Eight wandering planets."
+  },
+  {
+   "say": "Tonight, you can wind it back."
+  }
+ ],
+ "cards": [
+  "Find your Sun",
+  "Fill the sky",
+  "Bring a friend"
+ ],
+ "art": [
+  {
+   "paint": "A single stargazer in a wide-brimmed hat and long coat stands on a dark hilltop, looking up at an enormous night sky full of stars and the glowing Milky Way, one brass telescope on a tripod beside them aimed high at the sky, violet and deep blue sky, thin orange dusk at the horizon. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 3
+  },
+  {
+   "paint": "Deep space scene: a blazing golden Sun at the left, a large silver crescent Moon, and beyond them a sweeping line of round planets of different sizes and colours, a banded orange giant, a planet with bright rings, a red planet, a blue planet, stretching away into a violet nebula. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 3
+  },
+  {
+   "paint": "A stargazer in a wide hat seen from behind with arms raised, commanding a colossal glowing golden wheel of stars that spins across the whole night sky, streaks of light in orange, green, blue and violet. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "width": 0.94,
+   "focus": [0.5, 0.3]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral cosmic wonder trailer",
+  "about": "epic movie trailer score about the night sky turning. Opens very quiet: a glass celesta and a single high violin over a deep slow drone"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Astron",
+ "sub": "An astrology toy for the Atari 2600",
+ "play": {
+  "steps": "_300 F6 _120 (U4 _6)*12 _16 R4 _16 (U4 _6)*6 _16 R4 _16 (U4 _6)*7 _40 F6 _520 F6 _800 (R4 _30)*5 _60 F6 _260 D4 _200 R4 _200 F6 _120 F70 _70 F6 _120 (U4 _6)*4 _16 R4 _16 (U4 _6)*3 _16 R4 _16 (U4 _6)*9 _40 F6 _500 F6 _300 (R4 _160)*6 _300",
+  "wander": "_",
+  "seconds": 110
+ },
+ "poster": 2,
+ "lines": 212,
+ "focus": [0.5, 0.0],
+ "moments": [
+  9.2,
+  18.65,
+  23.6,
+  26,
+  56,
+  72.6,
+  77.2,
+  41,
+  20.6,
+  47.4,
+  82.6
+ ],
+ "hit": 30.65
+}

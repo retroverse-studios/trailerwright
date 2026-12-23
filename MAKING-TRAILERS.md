@@ -1,6 +1,6 @@
 # Making the trailers
 
-How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 33 follow the formula below and are made by one command. Cartwright and Cartridge Worlds are not games, so each has its own shot list; see [Trailers that are not for a game](#trailers-that-are-not-for-a-game).
+How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 35 follow the formula below and are made by one command. Cartwright and Cartridge Worlds are not games, so each has its own shot list; see [Trailers that are not for a game](#trailers-that-are-not-for-a-game).
 
 ## In short
 
@@ -188,6 +188,7 @@ The tool stops if a title is too long, a trailer has no entry, or a description 
 | Dot & Dash | The arcade game and the open world have a trailer each. The old wire is only in the open world, so only that trailer hints at it |
 | Two Voices | One trailer for the series, filmed on the Christmas cartridge that is on its page |
 | NUMERON | Tells the fortune of 14 July 1987, which comes to 1, spells ADA, then matches with a friend. The big moment is the number arriving |
+| ASTRON | Looks up the sky of 13 July 1987, reads about Mars and Jupiter, then puts a friend on the same wheel. The big moment is the whole sky lighting up in every colour. The cartridge has to be given as `"cart": "3E"`, because at 64K it is taken for another type |
 | Switchbox, Picture Cart, 2600 Goggles | Filmed from the real pages with `make page-films`. `tools/film.mjs` gives the page a clock of its own and takes one picture at a time, so a slow scene still plays smoothly. The music stops for the song: `"hush": [[20, 29]]` in the music |
 
-Not made: ASTRON and Pick & Mix, which are at an early stage; Stella's Journey and Stella Was Aware, which are not finished; Twenty-Seven Fields and Mind the Walls, which are patches of other people's games so far; and Spell Caster.
+Not made: Pick & Mix, which is at an early stage; Stella's Journey and Stella Was Aware, which are not finished; Twenty-Seven Fields and Mind the Walls, which are patches of other people's games so far; and Spell Caster.

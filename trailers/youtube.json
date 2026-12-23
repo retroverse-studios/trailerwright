@@ -511,6 +511,29 @@
   }
  },
  {
+  "game": "astron",
+  "title": "ASTRON: your birthday sky on an Atari 2600 | Trailer",
+  "hook": "Enter a birthday, and an Atari 2600 puts the Sun, the Moon and eight planets where they were that day.",
+  "about": "The Sun races round the wheel of twelve signs, slows down and stops at your birthday. The Moon and eight planets come out after it. Choose one and read its page, in a warm voice or a dry one. Bring a friend, and see the two of you on one wheel.\n\nThe positions are real, for any day from 1900 to 2099. The meanings are the old tradition's, and nothing here predicts anything. This is an early build.",
+  "cart": "64K cartridge, 1 player, or 2 who share the joystick",
+  "url": "https://astron-2600.retroverse.studio/",
+  "repo": "astron-2600",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "astron",
+   "astrology",
+   "birth chart",
+   "zodiac",
+   "star signs"
+  ],
+  "thumb": {
+   "words": "ASTRON",
+   "art": 2,
+   "at": 41.8,
+   "zoom": 1.15
+  }
+ },
+ {
   "game": "stella-was-alone",
   "title": "Stella Was Alone: a platformer in 4K for the Atari 2600 | Trailer",
   "hook": "She is a red rectangle in a black room. She can walk, and she can jump. She does not know why.",
