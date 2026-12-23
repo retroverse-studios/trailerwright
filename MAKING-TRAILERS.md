@@ -187,5 +187,7 @@ The tool stops if a title is too long, a trailer has no entry, or a description 
 | Hands-on labs | A tour of the rooms: seven each in AI and Algorithms, four in Security |
 | Dot & Dash | The arcade game and the open world have a trailer each. The old wire is only in the open world, so only that trailer hints at it |
 | Two Voices | One trailer for the series, filmed on the Christmas cartridge that is on its page |
+| NUMERON | Tells the fortune of 14 July 1987, which comes to 1, spells ADA, then matches with a friend. The big moment is the number arriving |
+| Switchbox, Picture Cart, 2600 Goggles | Filmed from the real pages with `make page-films`. `tools/film.mjs` gives the page a clock of its own and takes one picture at a time, so a slow scene still plays smoothly. The music stops for the song: `"hush": [[20, 29]]` in the music |
 
-Not made: Stella's Journey and Stella Was Aware, which are not finished; Twenty-Seven Fields and Mind the Walls, which are patches of other people's games so far; and Spell Caster.
+Not made: ASTRON and Pick & Mix, which are at an early stage; Stella's Journey and Stella Was Aware, which are not finished; Twenty-Seven Fields and Mind the Walls, which are patches of other people's games so far; and Spell Caster.

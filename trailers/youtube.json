@@ -115,6 +115,34 @@
   "note": "In this trailer a program is playing. It found a long run of swings for the camera."
  },
  {
+  "game": "switchbox",
+  "title": "Switchbox: a 1970s living room that works | Radio, TV, Atari 2600",
+  "hook": "One room from about 1977, and a little switch that picks the radio, the television or the games.",
+  "play": "Come in, free in your browser",
+  "about": "Switchbox is a living room drawn in your web page. Turn on the radio and it plays Switchbox Radio, an internet station with songs about our games. Turn the dial on the television and old films play, drawn as an Atari 2600 would draw them, a different way on each channel. Take a cartridge off the shelf, plug it in, and play it on the television with the arrow keys and Space.\n\nThe song in the trailer is Pole Ten, by Third Voice, written for our Western, Last Spur. The first film is A Trip to the Moon, by Georges Méliès, from 1902.",
+  "made": "The room was recorded in the page, with its buttons hidden.",
+  "note": "The song was made with generative AI models too.",
+  "url": "https://switchbox.retroverse.studio/",
+  "repo": "switchbox",
+  "playlist": "Make and explore",
+  "tags": [
+   "switchbox",
+   "internet radio",
+   "1970s living room",
+   "retro tv",
+   "silent film",
+   "georges melies",
+   "play in browser"
+  ],
+  "thumb": {
+   "words": "Switch\nbox",
+   "art": 1,
+   "at": 42.3,
+   "zoom": 1.15,
+   "tag": "Radio, TV, games"
+  }
+ },
+ {
   "game": "cartwright",
   "title": "Cartwright: make your own Atari 2600 game, no code needed | Trailer",
   "hook": "Draw a sprite, paint a screen, set some rules and press Play. That is a real Atari 2600 game.",
@@ -186,6 +214,31 @@
    "art": 0,
    "at": 34,
    "zoom": 1.12
+  }
+ },
+ {
+  "game": "picture-cart",
+  "title": "Picture Cart: your photos on an Atari 2600 cartridge | Trailer",
+  "hook": "Somewhere, there is a box of photographs. Here is how it looks on an Atari 2600.",
+  "play": "Make one free in your browser",
+  "about": "Picture Cart turns your photos into a cartridge file for the Atari 2600. Put one picture on it, or fill an album of up to 16 pages with frames, captions and message cards. Dress it for a birthday, a wedding anniversary, a new baby, a retirement, a holiday or in memory of someone, and it adds a title and curtains between the pages.\n\nPlay it on the page, open it in an emulator such as Stella, or copy it to a flash cartridge. Your photos stay on your computer. There is no upload.",
+  "made": "The page and the cartridge it saved were recorded as they ran. The pictures in the album are paintings, not photographs.",
+  "url": "https://picture-cart.retroverse.studio/",
+  "repo": "picture-cart",
+  "playlist": "Make and explore",
+  "tags": [
+   "picture cart",
+   "photo album",
+   "birthday gift idea",
+   "retro gift",
+   "pixel art",
+   "photo to pixel art"
+  ],
+  "thumb": {
+   "words": "Picture\nCart",
+   "art": 0,
+   "at": 31.5,
+   "zoom": 1.15
   }
  },
  {
@@ -290,6 +343,29 @@
   }
  },
  {
+  "game": "numeron",
+  "title": "NUMERON: a fortune machine for the Atari 2600 | Trailer",
+  "hook": "At the end of the pier there is a machine. It asks one question: when were you born?",
+  "about": "Drop a coin. The tin fortune teller asks for your birthday, adds up the digits until one number is left, and tells you what it means. Spell your name and it adds that up as well. Bring a friend, and see how the two of you match.\n\nThe sums are real. The rest is a very old game.",
+  "cart": "32K cartridge, 1 player, or 2 who share the joystick",
+  "url": "https://numeron-2600.retroverse.studio/",
+  "repo": "numeron-2600",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "numeron",
+   "numerology",
+   "life path number",
+   "fortune teller",
+   "fortune telling machine"
+  ],
+  "thumb": {
+   "words": "NUMERON",
+   "art": 2,
+   "at": 42.1,
+   "zoom": 1.15
+  }
+ },
+ {
   "game": "phosphor-deep",
   "title": "Phosphor Deep: a text roguelike on an Atari 2600 | Trailer",
   "hook": "The Atari 2600 has no text mode. This is a roguelike drawn in 24 columns of letters.",
@@ -356,6 +432,34 @@
    "art": 2,
    "at": 28,
    "zoom": 1.2
+  }
+ },
+ {
+  "game": "goggles",
+  "title": "2600 Goggles: your photos, songs and films as an Atari would | Trailer",
+  "hook": "What if everything you see and hear reached you through an Atari 2600?",
+  "play": "Try your own things, free in your browser",
+  "about": "2600 Goggles is the front door to four free tools. Picture Cart puts your photos on a cartridge. Song to Atari plays a tune you hum, or a MIDI file, on the console's two sound channels. Film to Atari puts a short clip on an ordinary cartridge. Binary to Atari draws and plays the raw bytes of any file at all.\n\nWhatever you open stays on your computer.\n\nThe horse is Sallie Gardner, photographed by Eadweard Muybridge in 1878.",
+  "fine": "The photo of Earth is by NASA, which does not endorse this. Big Buck Bunny is by the Blender Foundation, CC BY 3.0, https://www.bigbuckbunny.org/",
+  "made": "The pages and the cartridges they make were recorded as they ran.",
+  "url": "https://2600-goggles.retroverse.studio/",
+  "repo": "2600-goggles",
+  "playlist": "Make and explore",
+  "tags": [
+   "2600 goggles",
+   "photo to pixel art",
+   "midi to chiptune",
+   "video to pixel art",
+   "big buck bunny",
+   "muybridge horse",
+   "data art"
+  ],
+  "thumb": {
+   "words": "2600\nGoggles",
+   "art": 0,
+   "at": 42.2,
+   "zoom": 1.0,
+   "tag": "Try yours on"
   }
  },
  {

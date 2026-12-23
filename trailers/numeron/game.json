@@ -1,0 +1,60 @@
+{
+ "title": "NUMERON",
+ "maker": "RetroVerse Studios",
+ "address": "numeron-2600.retroverse.studio",
+ "rom": "../numeron-2600/site/numeron.bin",
+ "story": [
+  {
+   "say": "At the end of the pier, there is a machine."
+  },
+  {
+   "say": "It asks one question. When were you born?"
+  },
+  {
+   "say": "Then it adds you up."
+  }
+ ],
+ "cards": [
+  "Drop a coin",
+  "Spell your name",
+  "Bring a friend"
+ ],
+ "art": [
+  {
+   "paint": "A deserted seaside pier at night with a single glowing fortune teller booth at the far end, striped canvas, coloured light bulbs reflected on wet boards, dark sea on both sides. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "file": "../numeron-2600/art/box.png"
+  },
+  {
+   "paint": "A golden tin robot fortune teller in a tall top hat, seen from below, both metal hands raised over a blazing crystal ball, coloured sparks and beams of light in red orange green blue and violet bursting out of it. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral dark carnival trailer",
+  "about": "epic movie trailer score about an old fortune teller machine waking up at midnight. Opens very quiet: a slow music box waltz, slightly out of tune, over low strings"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Numeron",
+ "poster": 2,
+ "sub": "A fortune machine for the Atari 2600",
+ "play": {
+  "steps": "_240 F6 _330 (U4 _6)*13 _20 R4 _16 (U4 _6)*6 _20 R4 _16 (U4 _6)*7 _50 F6 _720 F6 _90 F6 _240 D4 _120 F6 _60 D4 _14 D4 _30 F6 _120 F5 _14 (R4 _8)*3 F5 _14 (L4 _8)*3 F5 _14 (R4 _8)*9 D4 _8 D4 _8 F5 _520 F5 _60 F70 _70 D4 _12 F6 _260 F6 _70 D4 _14 D4 _30 F6 _120 (U4 _6)*11 _30 F6 _60 (F6 _40)*8 _480 F6 _300",
+  "wander": "_",
+  "seconds": 95
+ },
+ "moments": [
+  4.4,
+  11,
+  41,
+  45,
+  79.2,
+  86,
+  60,
+  17.4,
+  24.8,
+  47.2,
+  74.2
+ ],
+ "hit": 30.1
+}

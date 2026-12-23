@@ -36,6 +36,11 @@ plans: node_modules
 cartwright-film:
 	node tools/plans/cartwright.mjs roms
 	node tools/plans/cartwright.mjs first player ghost walls rules music press
+# The web pages filmed as they run, and the cartridge Picture Cart saves. Each scene can be run alone: node tools/plans/switchbox.mjs radio
+page-films: node_modules
+	node tools/plans/picture-cart.mjs rom add slide dress
+	node tools/plans/goggles.mjs
+	node tools/plans/switchbox.mjs
 # The Cartridge Worlds pictures, from the paintings in ../cartridge-world.
 worlds-pictures:
 	python3 tools/plans/cartridge-worlds.py
@@ -48,7 +53,7 @@ youtube:
 # The banner, profile picture and watermark for the channel itself.
 youtube-channel:
 	python3 tools/channel.py
-.PHONY: cartwright-film worlds-pictures youtube youtube-channel roms plans watch trailer draft record voice pages test-pages
+.PHONY: page-films cartwright-film worlds-pictures youtube youtube-channel roms plans watch trailer draft record voice pages test-pages
 # The trailers on the games' own pages, and the page of all of them on the 2600 site. Commits nothing.
 pages:
 	python3 tools/web.py

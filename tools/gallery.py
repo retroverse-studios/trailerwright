@@ -32,7 +32,7 @@ for k, g in enumerate(json.loads((ROOT / "trailers" / "gallery.json").read_text(
         long = length(name)
         go = html.escape(more.get("go", "Play it"))
         extra = "".join(f' data-{a}="{html.escape(more[a])}"' for a in ("go", "made") if a in more)
-        cards.append(f"""          <article class="film">
+        cards.append(f"""          <article class="film" id="{name}">
             <a class="rv-card" data-trailer data-page="{page}"{extra} data-captions="{page}trailer/{name}.vtt" href="{page}trailer/{name}.mp4" aria-label="Watch the {t} trailer">
               <img src="img/trailers/{name}.jpg" width="640" height="360" alt="" loading="lazy">
               <span class="rv-play" aria-hidden="true"></span><span class="rv-label"><span>{t}</span><span>{long}</span></span>
@@ -50,9 +50,9 @@ for f in ("player.css", "player.js"):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trailers: RetroVerse 2600</title>
-  <meta name="description" content="A trailer for every RetroVerse Studios game for the Atari 2600, each under a minute.">
+  <meta name="description" content="Trailers for the RetroVerse Studios games and tools for the Atari 2600, each under a minute.">
   <meta property="og:title" content="Trailers: RetroVerse 2600">
-  <meta property="og:description" content="A trailer for every RetroVerse Studios game for the Atari 2600, each under a minute.">
+  <meta property="og:description" content="Trailers for the RetroVerse Studios games and tools for the Atari 2600, each under a minute.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://2600.retroverse.studio/trailers.html">
   <meta property="og:image" content="https://2600.retroverse.studio/img/trailers/last-spur.jpg">
@@ -85,7 +85,7 @@ for f in ("player.css", "player.js"):
       <div class="container">
         <p class="kicker">Now showing</p>
         <h1 class="films-title">The trailers</h1>
-        <p class="lead">{n} trailers, each under a minute. The play in them is recorded from the cartridges, and every game plays in your browser. The last two are for Cartwright, which makes 2600 games, and Cartridge Worlds, which finds stories in old ones. One goes up each week on <a href="https://www.youtube.com/@RetroVerse2600">our YouTube channel</a>.</p>
+        <p class="lead">{n} trailers, each under a minute. The play in them is recorded from the cartridges, and every game plays in your browser. The last five are for things that are not games: Cartwright makes 2600 games, Cartridge Worlds finds stories in old ones, Switchbox is a room to play and listen in, and Picture Cart and 2600 Goggles take things of your own. One goes up each week on <a href="https://www.youtube.com/@RetroVerse2600">our YouTube channel</a>.</p>
         <div class="chips film-pills" role="group" aria-label="Show one group" hidden><button class="chip" type="button" aria-pressed="true" data-group="all">All</button>{"".join(pills)}</div>
 {chr(10).join(groups)}
         <p class="films-made">The paintings, music and voice were made with generative AI models. The trailers were cut with <a href="https://trailerwright.retroverse.studio/">Trailerwright</a>, which makes one from your own ROM. Music: Powered by Stability AI. <a href="https://github.com/retroverse-studios/trailerwright/blob/main/AI-USE.md">How AI was used</a>.</p>

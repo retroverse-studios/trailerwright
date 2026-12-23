@@ -1,0 +1,364 @@
+{
+ "title": "2600 Goggles",
+ "address": "2600-goggles.retroverse.studio",
+ "length": 52.5,
+ "say": {
+  "story0": [
+   3.0,
+   "This is a horse, in 1878."
+  ],
+  "story1": [
+   5.5,
+   "This is that horse on an Atari 2600."
+  ],
+  "story2": [
+   8.9,
+   "What if everything looked like that?"
+  ],
+  "card0": [
+   12.1,
+   "Bring a photo."
+  ],
+  "card1": [
+   16.35,
+   "Hum a tune."
+  ],
+  "card2": [
+   22.35,
+   "Open any file."
+  ],
+  "file": [
+   24.2,
+   "This one is a picture of a cake."
+  ],
+  "card3": [
+   27.85,
+   "Take a film."
+  ],
+  "own": [
+   37.9,
+   "What have you got?"
+  ],
+  "title": [
+   43.8,
+   "Twenty-six hundred Goggles."
+  ]
+ },
+ "noises": [
+  {
+   "kind": "wind",
+   "at": 0,
+   "for": 12,
+   "volume": 0.35
+  },
+  {
+   "kind": "boom",
+   "at": 5.2,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 12,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 16.25,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 22.25,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 27.75,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 41.25,
+   "volume": 0.9
+  },
+  {
+   "kind": "boom",
+   "at": 43.5,
+   "volume": 0.9
+  },
+  {
+   "kind": "wind",
+   "at": 46,
+   "for": 6.5,
+   "volume": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "card": "RETROVERSE STUDIOS",
+   "small": "PRESENTS",
+   "size": 76,
+   "small_size": 32,
+   "in": "fade",
+   "in_time": 1.0,
+   "out": "fade"
+  },
+  {
+   "at": 2.5,
+   "film": "goggles/horse",
+   "in": "fade",
+   "in_time": 0.6
+  },
+  {
+   "at": 8.25,
+   "art": "goggles/0",
+   "over": "WHAT IF EVERYTHING LOOKED LIKE THAT?",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1,
+    1.14
+   ],
+   "in": "fade",
+   "in_time": 0.3
+  },
+  {
+   "at": 12,
+   "card": "BRING A PHOTO",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 13.25,
+   "film": "goggles/photo",
+   "from": 0.4
+  },
+  {
+   "at": 16.25,
+   "card": "HUM A TUNE",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 17.5,
+   "film": "goggles/song",
+   "hear": [
+    "goggles-song/play",
+    0
+   ],
+   "sound": 0.9
+  },
+  {
+   "at": 22.25,
+   "card": "OPEN ANY FILE",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 23.5,
+   "film": "goggles/file",
+   "from": 0.6
+  },
+  {
+   "at": 25.75,
+   "clip": "goggles-bytes/play",
+   "from": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ]
+  },
+  {
+   "at": 27.75,
+   "card": "TAKE A FILM",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 29,
+   "clip": "goggles-train/play",
+   "from": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ]
+  },
+  {
+   "at": 31.1,
+   "clip": "goggles-dance/play",
+   "from": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 33.2,
+   "clip": "goggles-bunny/play",
+   "from": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 35.3,
+   "clip": "goggles-moon/play",
+   "from": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 37.5,
+   "film": "goggles/cards",
+   "from": 0.2,
+   "in": "flash"
+  },
+  {
+   "at": 41.25,
+   "clip": "goggles-horse/play",
+   "from": 4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.8,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 43.5,
+   "art": "goggles/1",
+   "dim": 0.42,
+   "zoom": [
+    1.14,
+    1.0
+   ],
+   "over": "2600 GOGGLES",
+   "small": "SEE AND HEAR YOUR OWN THINGS AS A 2600 WOULD",
+   "size": 190,
+   "small_size": 42,
+   "in": "flash",
+   "out": "fade"
+  },
+  {
+   "at": 48,
+   "card": "FREE, AND YOUR FILES STAY WITH YOU",
+   "small": "2600-goggles.retroverse.studio",
+   "size": 60,
+   "small_size": 46,
+   "in": "fade",
+   "in_time": 0.4,
+   "out": "fade",
+   "out_time": 0.9,
+   "foot": "Recorded in the pages and from the cartridges they make\nEarth photo: NASA, which does not endorse this. Big Buck Bunny: Blender Foundation, CC BY 3.0\nPaintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+  }
+ ],
+ "art": [
+  {
+   "paint": "A person seen from the side in a dark room pulling a pair of big chunky brass and leather goggles down over their eyes, the lenses blazing with bands of red orange yellow green and blue light that spill over their face. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A galloping horse and rider breaking apart into large square blocks of coloured light, against a sunset of flat stripes in red orange yellow and green. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A small figure seen from behind on a hilltop at night, looking up at an enormous full moon built out of square blue blocks, the whole sky made of flat bands of colour. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral hybrid electronic wonder trailer",
+  "about": "epic movie trailer score about seeing the whole world through a strange new pair of glasses. Opens very quiet: one soft electronic pulse and a held string note",
+  "hush": [
+   [
+    17.4,
+    22.25
+   ]
+  ]
+ },
+ "poster": 0,
+ "also": {
+  "train": {
+   "rom": "../film-to-atari/site/carts/train.bin",
+   "play": {
+    "steps": "_30 F6 _900",
+    "wander": "_",
+    "seconds": 14
+   }
+  },
+  "dance": {
+   "rom": "../film-to-atari/site/carts/dance.bin",
+   "play": {
+    "steps": "_30 F6 _900",
+    "wander": "_",
+    "seconds": 14
+   }
+  },
+  "moon": {
+   "rom": "../film-to-atari/site/carts/moon.bin",
+   "play": {
+    "steps": "_30 F6 _900",
+    "wander": "_",
+    "seconds": 14
+   }
+  },
+  "bunny": {
+   "rom": "../film-to-atari/site/carts/bunny.bin",
+   "play": {
+    "steps": "_30 F6 _900",
+    "wander": "_",
+    "seconds": 14
+   }
+  },
+  "horse": {
+   "rom": "../film-to-atari/site/carts/horse.bin",
+   "play": {
+    "steps": "_30 F6 _900",
+    "wander": "_",
+    "seconds": 14
+   }
+  },
+  "bytes": {
+   "rom": "build/roms/cake-sound.bin",
+   "play": {
+    "steps": "_600",
+    "wander": "_",
+    "seconds": 9
+   }
+  }
+ }
+}

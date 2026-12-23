@@ -14,6 +14,7 @@ Each shot runs from its "at" time to the next shot's. Kinds:
   {"at": 9, "film": "cartwright/walls"}               a full-screen recording of a program, shown as it is
 Extras: "zoom": [1, 1.1] ("glide": true starts and stops it gently), "focus": [0.5, 0.5], "in"/"out": "fade" or "flash",
 "over": words on top of a clip or painting, "bars": false to fill the screen with a painting, "sound": loudness of a clip's own sound,
+"hush" in the music: [[20, 29]] silences the score for those seconds.
 "hear": ["cartwright-tune/play", 0]: another clip's sound under this shot, from that second.
 """
 import concurrent.futures as cf
@@ -185,7 +186,8 @@ def sound(spec, shots, total, out):
         group.append(f"[{name}]")
 
     m = spec["music"]
-    add(["-ss", str(m.get("from", 0)), "-i", B / "music" / m["file"]], f"volume={m.get('volume', 0.9)},adelay={int(m.get('at', 0) * 1000)}:all=1", beds)
+    add(["-ss", str(m.get("from", 0)), "-i", B / "music" / m["file"]], f"volume={m.get('volume', 0.9)},adelay={int(m.get('at', 0) * 1000)}:all=1"
+        + "".join(f",volume='1-min(1,max(0,min((t-{a})/0.25,({b}-t)/0.25)))':eval=frame" for a, b in m.get("hush", [])), beds)
     for at, d in m.get("fill", []):                  # the quiet opening again, under a gap
         add(["-ss", str(m["fill_from"]), "-t", str(d), "-i", B / "music" / m["file"]],
             f"volume={m['fill_volume']},afade=t=in:d=1.5,afade=t=out:st={max(0, d - 2)}:d=2,adelay={int(at * 1000)}:all=1", beds)
@@ -220,8 +222,8 @@ def sound(spec, shots, total, out):
             add(["-f", "lavfi", "-t", "4", "-i", f"aevalsrc='{hits}':s=48000"],
                 f"aecho=0.8:0.6:38|90:0.25|0.12,volume={e.get('volume', 0.5)},adelay={at}:all=1", beds)
     graph = ";".join(parts)
-    graph += f";{''.join(voices)}amix=inputs={len(voices)}:normalize=0,apad,atrim=0:{total},asplit[v][key]"
-    graph += f";{''.join(beds)}amix=inputs={len(beds)}:normalize=0,apad,atrim=0:{total}[bed]"
+    graph += f";{''.join(voices)}amix=inputs={len(voices)}:normalize=0,apad=whole_dur={total},atrim=0:{total},asplit[v][key]"
+    graph += f";{''.join(beds)}amix=inputs={len(beds)}:normalize=0,apad=whole_dur={total},atrim=0:{total}[bed]"
     graph += ";[bed][key]sidechaincompress=threshold=0.04:ratio=5:attack=40:release=450[low]"
     graph += f";[low][v]amix=inputs=2:normalize=0,afade=t=out:st={total - 1.2}:d=1.2[out]"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *map(str, inputs), "-filter_complex", graph, "-map", "[out]", "-ar", "48000",

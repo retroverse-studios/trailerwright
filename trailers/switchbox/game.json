@@ -1,0 +1,273 @@
+{
+ "title": "Switchbox",
+ "address": "switchbox.retroverse.studio",
+ "length": 52.5,
+ "say": {
+  "story0": [
+   3.2,
+   "Nineteen seventy-seven. One room."
+  ],
+  "story1": [
+   8.0,
+   "Three things to do, and one little switch."
+  ],
+  "card0": [
+   11.85,
+   "Watch."
+  ],
+  "films": [
+   13.6,
+   "Old films, all day and all night."
+  ],
+  "card1": [
+   19.1,
+   "Listen."
+  ],
+  "radio": [
+   21.4,
+   "A radio station, with a song for every game."
+  ],
+  "card2": [
+   29.1,
+   "Play."
+  ],
+  "title": [
+   43.8,
+   "Switchbox."
+  ],
+  "end": [
+   48.2,
+   "Come in. Sit down."
+  ]
+ },
+ "noises": [
+  {
+   "kind": "wind",
+   "at": 0,
+   "for": 20,
+   "volume": 0.35
+  },
+  {
+   "kind": "boom",
+   "at": 11.75,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 19,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 29,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 41.25,
+   "volume": 0.9
+  },
+  {
+   "kind": "boom",
+   "at": 43.5,
+   "volume": 0.9
+  },
+  {
+   "kind": "wind",
+   "at": 46,
+   "for": 6.5,
+   "volume": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "card": "RETROVERSE STUDIOS",
+   "small": "PRESENTS",
+   "size": 76,
+   "small_size": 32,
+   "in": "fade",
+   "in_time": 1.0,
+   "out": "fade"
+  },
+  {
+   "at": 2.5,
+   "film": "switchbox/room",
+   "in": "fade",
+   "in_time": 0.8
+  },
+  {
+   "at": 7.5,
+   "film": "switchbox/switch",
+   "in": "fade",
+   "in_time": 0.3
+  },
+  {
+   "at": 11.75,
+   "card": "WATCH",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 13,
+   "film": "switchbox/channels"
+  },
+  {
+   "at": 19,
+   "card": "LISTEN",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 20.25,
+   "film": "switchbox/radio",
+   "hear": [
+    "switchbox-song/play",
+    0
+   ],
+   "sound": 0.9
+  },
+  {
+   "at": 25.5,
+   "film": "switchbox/lights",
+   "in": "flash",
+   "hear": [
+    "switchbox-song/play",
+    5.25
+   ],
+   "sound": 0.9
+  },
+  {
+   "at": 29,
+   "card": "PLAY",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 30.25,
+   "film": "switchbox/shelf",
+   "from": 0.6
+  },
+  {
+   "at": 37.25,
+   "clip": "county-seat/play",
+   "from": 45,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 37.75,
+   "clip": "wake-diver/play",
+   "from": 30,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 38.25,
+   "clip": "piton/play",
+   "from": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 38.75,
+   "clip": "still-life/play",
+   "from": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 39.25,
+   "film": "switchbox/ride",
+   "from": 1.1,
+   "in": "flash"
+  },
+  {
+   "at": 41.25,
+   "film": "switchbox/ride",
+   "from": 11.2,
+   "in": "flash"
+  },
+  {
+   "at": 43.5,
+   "art": "switchbox/0",
+   "dim": 0.42,
+   "zoom": [
+    1.14,
+    1.0
+   ],
+   "over": "SWITCHBOX",
+   "small": "RADIO, TV AND GAMES, IN A ROOM FROM ABOUT 1977",
+   "size": 210,
+   "small_size": 42,
+   "in": "flash",
+   "out": "fade"
+  },
+  {
+   "at": 48,
+   "card": "FREE, IN YOUR BROWSER",
+   "small": "switchbox.retroverse.studio",
+   "size": 60,
+   "small_size": 46,
+   "in": "fade",
+   "in_time": 0.4,
+   "out": "fade",
+   "out_time": 0.9,
+   "foot": "Recorded in the page, with its buttons hidden\nThe song is Pole Ten, by Third Voice, and the first film is A Trip to the Moon, 1902\nSongs, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+  }
+ ],
+ "art": [
+  {
+   "file": "build/art/switchbox/room.png"
+  },
+  {
+   "file": "build/art/switchbox/table.png"
+  },
+  {
+   "file": "build/art/switchbox/room.png"
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral hybrid 1970s analog synth trailer",
+  "about": "epic movie trailer score about a living room in 1977 coming to life at night. Opens very quiet: a warm analog synthesizer note and a slow ticking clock",
+  "hush": [
+   [
+    20.1,
+    29
+   ]
+  ]
+ },
+ "poster": 0
+}

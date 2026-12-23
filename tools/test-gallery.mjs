@@ -10,7 +10,7 @@ for (const [kind, size] of [['desktop', { width: 1440, height: 900 }], ['phone',
   if (kind === 'desktop') await Promise.all(films.map(async (all) => { for (const f of all) { const r = await fetch(f, { method: 'HEAD', signal: AbortSignal.timeout(20000) }); no(r.ok, `${r.status} ${f}`); if (/vtt|mp4/.test(f)) no(r.headers.get('access-control-allow-origin') === '*', `not open to this page: ${f}`); } }));
   no(films.length === want, `${films.length} films, not ${want}`);
   const shown = (k) => c.js(`document.querySelector('.film-pills [data-group="${k}"]').click(), [...document.querySelectorAll('a[data-trailer]')].filter((a) => a.offsetParent).length`);
-  no(await shown(6) === 2 && await shown('all') === want, kind + ': the pills do not filter'); no(await c.js('document.documentElement.scrollWidth <= innerWidth + 1'), kind + ': too wide');
+  no(await shown(6) === 5 && await shown('all') === want, kind + ': the pills do not filter'); no(await c.js('document.documentElement.scrollWidth <= innerWidth + 1'), kind + ': too wide');
   await c.js(`document.querySelectorAll('a[data-trailer]')[20].click()`);
   no(await c.until(`(() => { const v = document.querySelector('.rv-stage video'); return v && v.currentTime > .4 && v.textTracks[0]?.cues?.length > 3 })()`, 20000) || (await c.js(`document.querySelector('.rv-stage video').textTracks[0].mode = 'showing', 1`), await c.until(`document.querySelector('.rv-stage video').textTracks[0].cues?.length > 3 && document.querySelector('.rv-stage video').currentTime > .4`, 10000)), kind + ': did not play with captions');
   await c.wait(9000); if (process.env.SHOTS) await c.shot(`${process.env.SHOTS}/gallery-${kind}.png`);

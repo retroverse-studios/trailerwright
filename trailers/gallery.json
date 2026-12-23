@@ -31,7 +31,8 @@
   ["stella-was-alone", "Stella Was Alone", "A red rectangle in a black room, in 4K", "https://stellasevolution.retroverse.studio/"],
   ["stella-was-together", "Stella Was Together", "The second game of Stella's Evolution", "https://stellasevolution.retroverse.studio/"],
   ["still-life", "Still Life", "Falling blocks that come alive", "https://still-life.retroverse.studio/"],
-  ["two-voices", "Two Voices", "Singalong cartridges: sing it, or play it", "https://two-voices.retroverse.studio/"]]},
+  ["two-voices", "Two Voices", "Singalong cartridges: sing it, or play it", "https://two-voices.retroverse.studio/"],
+  ["numeron", "NUMERON", "A tin fortune teller adds up your birthday", "https://numeron-2600.retroverse.studio/"]]},
  {"group": "Labs and life", "films": [
   ["b3s23", "B3/S23", "Conway's Game of Life, with Red v Blue", "https://b3s23.retroverse.studio/"],
   ["agar", "Agar", "Living patterns in jars", "https://agar.retroverse.studio/"],
@@ -41,5 +42,8 @@
   ["hands-on-ca-lab", "Hands-on CA Lab", "Small rules that every cell follows at once", "https://hands-on-ca.retroverse.studio/"]]},
  {"group": "Make and explore", "films": [
   ["cartwright", "Cartwright", "Make your own 2600 game in the browser, with or without code", "https://cartwright.retroverse.studio/", {"go": "Make one", "made": "The app was recorded as it ran, with the drawing sped up. The paintings, music and voice were made with generative AI models."}],
-  ["cartridge-worlds", "Cartridge Worlds", "Old cartridges played in a new order, telling stories nobody wrote", "https://worlds.retroverse.studio/", {"go": "Pick a world", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}]]}
+  ["cartridge-worlds", "Cartridge Worlds", "Old cartridges played in a new order, telling stories nobody wrote", "https://worlds.retroverse.studio/", {"go": "Pick a world", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+  ["switchbox", "Switchbox", "A 1970s living room where the radio, the television and the console all work", "https://switchbox.retroverse.studio/", {"go": "Come in", "made": "The room was recorded in the page. The song is Pole Ten, by Third Voice. The songs, music and voice were made with generative AI models."}],
+  ["picture-cart", "Picture Cart", "Turn your photos into a cartridge", "https://picture-cart.retroverse.studio/", {"go": "Make one", "made": "The page and the cartridge it saved were recorded as they ran. The pictures in the album are paintings. The paintings, music and voice were made with generative AI models."}],
+  ["goggles", "2600 Goggles", "Photos, songs, films and any file at all, as a 2600 would show and play them", "https://2600-goggles.retroverse.studio/", {"go": "Try yours", "made": "The pages and the cartridges they make were recorded as they ran. The paintings, music and voice were made with generative AI models."}]]}
 ]

@@ -23,6 +23,7 @@ changed are remade. In it:
     sub                        the line under the title, if not "For the Atari 2600"
     voice                      a voice on the Voicebox server
     music                      {"file": "take1.mp3"} from build/music/GAME, or {"genre", "about"} to compose one
+                               "hush": [[20, 29]] silences it for those seconds, for a shot with music of its own
     credit                     what generative AI models made, for the last card
     unbroken                   true shows the ten seconds before the big moment in one shot, with no zoom, for a game
                                whose moves take time to see. It uses the first three moments and the hit
@@ -165,7 +166,7 @@ def music(name, g):
         fill.append([44.5, 8.0])
     open_from = next((i for i, v in enumerate(e) if v > 0.006), 0) / 50
     quiet = np.sqrt((e[int(open_from * 50):int(open_from * 50) + 400] ** 2).mean())
-    return {"file": f"{name}/{f.name}", "volume": m.get("volume", 1.25), "at": at, "from": start,
+    return {"hush": m.get("hush", []), "file": f"{name}/{f.name}", "volume": m.get("volume", 1.25), "at": at, "from": start,
             "fill": fill, "fill_from": open_from, "fill_volume": round(float(np.clip(0.07 / max(quiet, 1e-4), 0.5, 6)), 2)}
 
 

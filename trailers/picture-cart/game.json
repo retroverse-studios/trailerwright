@@ -1,0 +1,298 @@
+{
+ "title": "Picture Cart",
+ "address": "picture-cart.retroverse.studio",
+ "length": 52.5,
+ "say": {
+  "story0": [
+   3.2,
+   "Somewhere, there is a box of photographs."
+  ],
+  "one": [
+   8.0,
+   "Here is one."
+  ],
+  "two": [
+   10.1,
+   "Here it is on an Atari 2600."
+  ],
+  "story1": [
+   13.3,
+   "Now picture the whole album."
+  ],
+  "card0": [
+   16.1,
+   "Add your pictures."
+  ],
+  "card1": [
+   21.6,
+   "Dress it up."
+  ],
+  "card2": [
+   26.6,
+   "Raise the curtain."
+  ],
+  "many": [
+   30.4,
+   "Up to sixteen pages, on one cartridge."
+  ],
+  "story2": [
+   37.8,
+   "A present nobody else will bring."
+  ],
+  "title": [
+   43.8,
+   "Picture Cart."
+  ]
+ },
+ "noises": [
+  {
+   "kind": "wind",
+   "at": 0,
+   "for": 16,
+   "volume": 0.35
+  },
+  {
+   "kind": "boom",
+   "at": 16,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 21.5,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 26.5,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 41.25,
+   "volume": 0.9
+  },
+  {
+   "kind": "boom",
+   "at": 43.5,
+   "volume": 0.9
+  },
+  {
+   "kind": "wind",
+   "at": 46,
+   "for": 6.5,
+   "volume": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "card": "RETROVERSE STUDIOS",
+   "small": "PRESENTS",
+   "size": 76,
+   "small_size": 32,
+   "in": "fade",
+   "in_time": 1.0,
+   "out": "fade"
+  },
+  {
+   "at": 2.5,
+   "art": "picture-cart/0",
+   "over": "SOMEWHERE, THERE IS A BOX OF PHOTOGRAPHS",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1,
+    1.14
+   ],
+   "in": "fade",
+   "in_time": 0.8
+  },
+  {
+   "at": 7.5,
+   "film": "picture-cart/slide",
+   "in": "fade",
+   "in_time": 0.3
+  },
+  {
+   "at": 12.75,
+   "art": "picture-cart/1",
+   "over": "NOW PICTURE THE WHOLE ALBUM",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.02,
+    1.16
+   ],
+   "in": "fade",
+   "in_time": 0.3
+  },
+  {
+   "at": 16,
+   "card": "ADD YOUR PICTURES",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 17.25,
+   "film": "picture-cart/add"
+  },
+  {
+   "at": 21.5,
+   "card": "DRESS IT UP",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 22.75,
+   "film": "picture-cart/dress",
+   "from": 0.1
+  },
+  {
+   "at": 26.5,
+   "card": "RAISE THE CURTAIN",
+   "size": 140,
+   "in": "flash"
+  },
+  {
+   "at": 27.75,
+   "clip": "picture-cart-album/play",
+   "from": 1.9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ]
+  },
+  {
+   "at": 29.75,
+   "clip": "picture-cart-album/play",
+   "from": 5.5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ]
+  },
+  {
+   "at": 32.5,
+   "clip": "picture-cart-album/play",
+   "from": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ]
+  },
+  {
+   "at": 35,
+   "clip": "picture-cart-album/play",
+   "from": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ]
+  },
+  {
+   "at": 37.5,
+   "art": "picture-cart/2",
+   "over": "A PRESENT NOBODY ELSE WILL BRING",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.02,
+    1.16
+   ],
+   "in": "fade",
+   "in_time": 0.3
+  },
+  {
+   "at": 41.25,
+   "clip": "picture-cart-album/play",
+   "from": 21.7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 43.5,
+   "art": "picture-cart/2",
+   "dim": 0.42,
+   "zoom": [
+    1.14,
+    1.0
+   ],
+   "over": "PICTURE CART",
+   "small": "YOUR PHOTOS ON AN ATARI 2600 CARTRIDGE",
+   "size": 200,
+   "small_size": 42,
+   "in": "flash",
+   "out": "fade"
+  },
+  {
+   "at": 48,
+   "card": "FREE, IN YOUR BROWSER",
+   "small": "picture-cart.retroverse.studio",
+   "size": 60,
+   "small_size": 46,
+   "in": "fade",
+   "in_time": 0.4,
+   "out": "fade",
+   "out_time": 0.9,
+   "foot": "Recorded in the page and from the cartridge it saved\nThe pictures in the album are paintings, not photographs\nPaintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+  }
+ ],
+ "art": [
+  {
+   "paint": "An open shoebox full of old square photographs on a wooden attic floor, dust in a warm beam of sunlight from a small window, one photograph lying apart from the others, its picture too small to see. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A dark living room at night with a family seen from behind on a sofa, all lit by the warm glow of one old wooden television, birthday balloons and paper chains on the ceiling. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "A small plain black box with its lid open, tied with a wide gold ribbon, on a dark wooden table, warm golden light and a stream of small glowing square pictures pouring up out of it into the dark. Nothing is written anywhere. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 3
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral warm nostalgic trailer",
+  "about": "epic movie trailer score about finding a box of family photographs. Opens very quiet: a tender lonely piano, slow, over a soft string note"
+ },
+ "poster": 1,
+ "also": {
+  "album": {
+   "rom": "build/roms/picture-cart.bin",
+   "play": {
+    "steps": "_240 F6 _1500",
+    "wander": "_",
+    "seconds": 28
+   }
+  }
+ }
+}

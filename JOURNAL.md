@@ -73,3 +73,15 @@ Notes as Trailerwright is made, for a later making-of. The day's conversation is
 **On the trailers page.** He counted them as 2600 enough for the page of trailers, and asked for filter pills. They are in a group of their own, Make and explore, the same name as their YouTube playlist, and each group has a pill.
 
 **Two Voices again.** The cartridge gained a title that picks one of three modes, SING, PLAY and LISTEN, each with its own start screen, and snow at the Christmas house. Its trailer was to be the channel's first upload, so it was filmed again. The cards are now Sing along, Sit back and listen, and Then play it, and the big moment lands on the 100% score. The lower line of words was being cut off, so the trailer now shows 206 lines of the picture, not 192.
+
+## 2026-12-23
+
+**Trailers for pages.** Michael asked whether the newer projects needed trailers, or whether they should be called promotional videos. They are called trailers, like the rest. Four were made: Switchbox, Picture Cart, NUMERON and 2600 Goggles. Switchbox covers the radio and the picture house, and Goggles covers the four converters, so those have none of their own.
+
+**Filming a web page.** A screen recording of a 3D room dropped frames. So the page was given a clock of its own that moves on a sixtieth of a second for each picture taken. A scene takes a minute to film and plays at full speed.
+
+**The song.** Switchbox plays an internet radio station, so its trailer stops its own music and plays Pole Ten. He is still working on the radio's hosts, so the trailer shows songs only.
+
+**Mistakes on the way.** Picture Cart lets no outside script in, which stopped the recorder's clock and turned the first takes black. The first cake painting was wallpaper. The first cartridge painting had a brand name on it, so it became a present with a ribbon. The sound mixer padded with endless silence and, with enough sounds, never stopped; it now pads to the length of the film.
+
+**On the pages.** NUMERON and 2600 Goggles play the trailer in the page. Picture Cart allows no outside scripts, because people open their own photos in it, so it has a plain link to the page of trailers. So does Switchbox.
