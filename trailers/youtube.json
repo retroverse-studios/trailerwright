@@ -534,6 +534,29 @@
   }
  },
  {
+  "game": "mawkin",
+  "title": "Mawkin: a frightening game for the Atari 2600 | Trailer",
+  "hook": "Five scarecrows stand in a misty field. One of them has the key. One of them is not a scarecrow.",
+  "about": "You get one sense at a time. Hold the button and your eyes are open: you can see it, and it can't move. Let go and your eyes are shut: you can hear it, and it can.\n\nStand in the dark long enough and the key clinks in the wind. Find whose pocket it is in, get to the farmhouse, and don't walk up to the wrong one. A mawkin is an old country word for a scarecrow. It needs the sound on. This is a first test build.",
+  "cart": "128K cartridge, no extra chips, 1 player",
+  "url": "https://mawkin.retroverse.studio/",
+  "repo": "mawkin",
+  "playlist": "Adventures",
+  "tags": [
+   "mawkin",
+   "horror game",
+   "scarecrow",
+   "scary retro game",
+   "first person"
+  ],
+  "thumb": {
+   "words": "MAWKIN",
+   "art": 0,
+   "at": 41.9,
+   "zoom": 1.15
+  }
+ },
+ {
   "game": "stella-was-alone",
   "title": "Stella Was Alone: a platformer in 4K for the Atari 2600 | Trailer",
   "hook": "She is a red rectangle in a black room. She can walk, and she can jump. She does not know why.",

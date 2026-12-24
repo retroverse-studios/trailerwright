@@ -6,7 +6,8 @@
   ["phosphor-deep", "Phosphor Deep", "A roguelike in green phosphor text", "https://phosphor-deep.retroverse.studio/"],
   ["please-go-on", "Please Go On", "A detective game you play by talking", "https://please-go-on.retroverse.studio/"],
   ["many-worlds", "Many Worlds", "Six small worlds. Answer left or right, and every answer costs", "https://many-worlds.retroverse.studio/"],
-  ["long-haul", "Long Haul", "Space trading across a universe where news travels at the speed of ships. Still being built", "https://long-haul.retroverse.studio/"]]},
+  ["long-haul", "Long Haul", "Space trading across a universe where news travels at the speed of ships. Still being built", "https://long-haul.retroverse.studio/"],
+  ["mawkin", "Mawkin", "Five scarecrows, and one of them isn't", "https://mawkin.retroverse.studio/"]]},
  {"group": "The Deep Six", "films": [
   ["soundings", "Soundings", "Game 1 of 6, on a plain 4K cartridge", "https://deep-six.retroverse.studio/soundings/"],
   ["downclimb", "Downclimb", "Game 2 of 6, on a plain 4K cartridge", "https://deep-six.retroverse.studio/downclimb/"],
