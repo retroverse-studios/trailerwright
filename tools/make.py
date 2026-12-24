@@ -27,6 +27,7 @@ changed are remade. In it:
     credit                     what generative AI models made, for the last card
     unbroken                   true shows the ten seconds before the big moment in one shot, with no zoom, for a game
                                whose moves take time to see. It uses the first three moments and the hit
+    loud                       how loud the game's own sound is under the music, if not 0.4. Mawkin has to be heard
     focus                      which part of the game's picture to keep when it is cut to a wide screen: [0.5, 1.0] is the
                                bottom, [0.5, 0.0] the top
     lines                      how many TV lines tall the game's picture is, if it draws below line 192
@@ -179,7 +180,7 @@ def cut(name, g, meta, score):
     low = g.get("focus", [0.5, 1.0])
 
     def clip(at, start, **k):
-        S.append({"at": at, "clip": film, "from": round(start, 4), "focus": low, "sound": 0.4, "zoom": [1.0, 1.08], **({"lines": g["lines"]} if "lines" in g else {}), **k})
+        S.append({"at": at, "clip": film, "from": round(start, 4), "focus": low, "sound": g.get("loud", 0.4), "zoom": [1.0, 1.08], **({"lines": g["lines"]} if "lines" in g else {}), **k})
 
     def still(at, n, words, **k):
         S.append({"at": at, "art": f"{name}/{n}", "over": words, "caption": True, "size": 66, "y": 0.79, **k})

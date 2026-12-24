@@ -1,0 +1,65 @@
+{
+ "title": "MAWKIN",
+ "maker": "RetroVerse Studios",
+ "address": "mawkin.retroverse.studio",
+ "cart": "3E",
+ "rom": "../mawkin/downloads/mawkin.bin",
+ "story": [
+  {
+   "say": "There are five scarecrows in the field."
+  },
+  {
+   "say": "One of them has the key."
+  },
+  {
+   "say": "One of them is not a scarecrow."
+  }
+ ],
+ "cards": [
+  "Open your eyes",
+  "Shut them, and listen",
+  "Which one moved?"
+ ],
+ "art": [
+  {
+   "file": "../mawkin/art/field.png"
+  },
+  {
+   "file": "../mawkin/art/key.png"
+  },
+  {
+   "file": "../mawkin/art/near.png"
+  }
+ ],
+ "music": {
+  "genre": "cinematic horror trailer",
+  "about": "slow frightening movie trailer score about something in a dark field. Opens almost silent: one low bowed double bass note, a far off music box out of tune, wind",
+  "hush": [
+   [
+    27.4,
+    30.0
+   ],
+   [
+    36.4,
+    41.15
+   ]
+  ]
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Mawkin",
+ "sub": "A frightening game for the Atari 2600",
+ "play": {
+  "steps": "_362 F6 _220 F230 _110 F62 _105 F150 _400 F6 _230 F150 UF4 F60 UF4 F60 RF4 F50 _200 F90 UF4 F70 LF4 F70 _220 F120",
+  "wander": "_",
+  "seconds": 52
+ },
+ "unbroken": true,
+ "moments": [
+  33.3,
+  31.25,
+  37.2
+ ],
+ "hit": 18.3,
+ "loud": 0.45,
+ "poster": 0
+}
