@@ -987,7 +987,7 @@
   "game": "pick-and-mix",
   "title": "Pick & Mix: a party game for the Atari 2600 | Trailer",
   "hook": "A party game for the Atari 2600: a bag of small games, one button each, and a podium after every one.",
-  "about": "Hold your button for seventeen seconds with no clock. Count what falls, and only then find out what you were meant to be counting. Get rid of the potato. Wait for the bell, and not the false one. Shoot the ducks in your own colour.\n\nTwo players, or one against the computer, with gold, silver and a medal table after every game. This is an early build with five games. More games, more players and a board are planned.",
+  "about": "Hold your button for seventeen seconds with no clock. Count what falls, and only then find out what you were meant to be counting. Get rid of the potato. Wait for the bell, and not the false one. Shoot the ducks in your own colour.\n\nTwo players, or one against the computer, with gold, silver and a medal table after every game. This is an early build with twelve games. Five of them are in the trailer. More players and a board are planned.",
   "cart": "16K cartridge, no extra chips, 1 or 2 players, still being built",
   "url": "https://pick-and-mix.retroverse.studio/",
   "repo": "pick-and-mix",
@@ -1005,7 +1005,7 @@
    "at": 41.9,
    "zoom": 1.15
   },
-  "check": "It says the game is an early build with five games. Change that if there are more by now."
+  "check": "It says the game is an early build with twelve games, five of them in the trailer. Change that if it is finished by now."
  },
  {
   "game": "twenty-seven-fields",
