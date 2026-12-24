@@ -1,0 +1,65 @@
+{
+ "title": "Twenty-Seven\nFields",
+ "name": "Twenty-Seven Fields",
+ "maker": "RetroVerse Studios",
+ "address": "twenty-seven-fields.retroverse.studio",
+ "end": "Still being built. Play the first test now",
+ "rom": "../twenty-seven-fields/site/twenty-seven-fields.bin",
+ "story": [
+  {
+   "say": "In this war, nothing is ever destroyed. The bell rings, and everyone gets up."
+  },
+  {
+   "say": "People have learned to farm around it."
+  },
+  {
+   "say": "Then you find a tank that burned."
+  }
+ ],
+ "cards": [
+  "Fight, or run for it",
+  "Fetch the mender",
+  "Beat the bell"
+ ],
+ "art": [
+  {
+   "paint": "A wide patchwork country of green and gold fields divided by thick dark hedges, seen from a low hill at first light. One small red tank drives through a gap in a hedge, and far off across the next field a small blue tank waits. Long shadows, mist in the hollows, a grey town of orange roofs far away. Plain unmarked tanks. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "paint": "Two farm workers in straw hats cutting hay in a golden field at evening, calm and unhurried, while on the far horizon beyond the hedges thin columns of dark smoke rise into a red sky. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 3
+  },
+  {
+   "paint": "A wide empty country landscape under a pale stormy sky. In the middle distance, small in the picture, a burnt-out rusted black tank sits beside a country road with long green grass and wild flowers growing up through it. Lots of sky above it, a dark hedge behind, no people. Plain unmarked tank. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 3
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral war drama trailer",
+  "about": "epic movie trailer score about a war that has gone on for ever in quiet farming country. Opens very quiet: one distant tolling bell, wind, a lone cello"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Twenty-Seven Fields",
+ "sub": "An open world for the Atari 2600",
+ "play": {
+  "steps": "steps.txt",
+  "wander": "_",
+  "seconds": 126
+ },
+ "poster": 2,
+ "moments": [
+  24.0,
+  12.0,
+  47.6,
+  62.4,
+  37.6,
+  55.0,
+  39.6,
+  16.3,
+  57.4,
+  38.8,
+  59.0
+ ],
+ "hit": 119.0,
+ "lines": 206
+}

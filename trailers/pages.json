@@ -36,6 +36,8 @@
   {"page": "astron-2600/site/index.html", "trailers": ["astron"], "button": "<a class=\"btn\" href=\"astron.bin\"", "class": "btn", "stage": "<svg class=\"scene\"", "url": "https://astron-2600.retroverse.studio/"},
   {"page": "mawkin/site/index.html", "trailers": ["mawkin"], "button": "<a class=\"btn\" href=\"mawkin.bin\"", "class": "btn", "stage": "<div class=\"hero\"", "url": "https://mawkin.retroverse.studio/"},
   {"page": "pick-and-mix/site/index.html", "trailers": ["pick-and-mix"], "button": "<a class=\"btn\" href=\"manual.html\"", "class": "btn", "stage": "<section class=\"hero\"", "url": "https://pick-and-mix.retroverse.studio/"},
+  {"page": "twenty-seven-fields/site/index.html", "trailers": ["twenty-seven-fields"], "button": "<a class=\"btn main\" href=\"#world\"", "class": "btn", "stage": "<header class=\"land\"", "url": "https://twenty-seven-fields.retroverse.studio/"},
+  {"page": "mind-the-walls/site/index.html", "trailers": ["mind-the-walls"], "button": "<a class=\"btn main\" href=\"#world\"", "class": "btn", "stage": "<header id=\"top\"", "url": "https://mind-the-walls.retroverse.studio/"},
   {"page": "2600-goggles/site/index.html", "trailers": ["goggles"], "button": "<a class=\"go\" href=\"#tools\"", "class": "go quiet", "stage": "<figure class=\"set\"", "made": "The pages and the cartridges they make were recorded as they ran. The paintings, music and voice were made with generative AI models.", "url": "https://2600-goggles.retroverse.studio/"},
   {"page": "picture-cart/site/index.html", "trailers": ["picture-cart"], "own": true, "url": "https://picture-cart.retroverse.studio/"},
   {"page": "switchbox/site/index.html", "trailers": ["switchbox"], "own": true, "url": "https://switchbox.retroverse.studio/"}

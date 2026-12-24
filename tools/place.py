@@ -40,7 +40,7 @@ def seconds(name):
 
 def card(name, many, kind, entry):
     g = json.loads((ROOT / "trailers" / name / "game.json").read_text())
-    title = html.escape(g["title"].replace("\n", ": "))
+    title = html.escape(g.get("name", g["title"].replace("\n", ": ")))
     words = f"{title.split(': ')[-1]}: the trailer" if many else "Watch the trailer"
     s = seconds(name)
     made = f' data-made="{html.escape(entry["made"])}"' if "made" in entry else ""

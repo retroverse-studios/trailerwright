@@ -9,6 +9,7 @@ The file is trailers/GAME/game.json. Change it and run this again: only the part
 changed are remade. In it:
 
     title, maker, address      words for the cards; "end" is the last card
+    name                       the title on one line, for the web page, when the card breaks it in the middle of a name
     rom, cart, seed            the cartridge, its bank switching if it is not recognised, another robot run
     play                       direct the robot: {"steps": "_60 F6 (R40 F6)*3", "wander": "LRF", "seconds": 75}. Hold
                                U D L R (stick), F (fire), S (Select), X (Reset) or _ (nothing) for so many frames.
@@ -19,7 +20,8 @@ changed are remade. In it:
     story                      three lines: "say" is spoken (and shown, unless there is a "show")
     cards                      three short cards, spoken and shown
     art                        three pictures, as a path, or {"file", "focus": [x, y], "width": 0 to 1} for a part of one,
-                               or {"paint": "what is in it"} to have Limn paint it (add "seed": 2 for another try)
+                               or {"paint": "what is in it"} to have Limn paint it (add "seed": 2 for another try).
+                               "look": [0.5, 0] holds on the top of it, when the black bars would cut off a head
     sub                        the line under the title, if not "For the Atari 2600"
     voice                      a voice on the Voicebox server
     music                      {"file": "take1.mp3"} from build/music/GAME, or {"genre", "about"} to compose one
@@ -183,7 +185,8 @@ def cut(name, g, meta, score):
         S.append({"at": at, "clip": film, "from": round(start, 4), "focus": low, "sound": g.get("loud", 0.4), "zoom": [1.0, 1.08], **({"lines": g["lines"]} if "lines" in g else {}), **k})
 
     def still(at, n, words, **k):
-        S.append({"at": at, "art": f"{name}/{n}", "over": words, "caption": True, "size": 66, "y": 0.79, **k})
+        look = g["art"][n].get("look") if isinstance(g["art"][n], dict) else None
+        S.append({"at": at, "art": f"{name}/{n}", "over": words, "caption": True, "size": 66, "y": 0.79, **({"focus": look} if look else {}), **k})
 
     def card(at, n):
         S.append({"at": at, "card": g["cards"][n].upper(), "size": 140, "in": "flash"})

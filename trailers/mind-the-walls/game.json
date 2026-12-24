@@ -1,0 +1,62 @@
+{
+ "title": "Mind the\nWalls",
+ "name": "Mind the Walls",
+ "maker": "RetroVerse Studios",
+ "address": "mind-the-walls.retroverse.studio",
+ "end": "Still being built. Play the first test now",
+ "rom": "../mind-the-walls/site/nine-rooms.bin",
+ "story": [
+  {
+   "say": "Every room you leave is rebuilt behind you."
+  },
+  {
+   "say": "Nobody has told the robots to stop."
+  },
+  {
+   "say": "But one room has never changed."
+  }
+ ],
+ "cards": [
+  "Stand very still",
+  "But not for long",
+  "He walks through walls"
+ ],
+ "art": [
+  {
+   "paint": "A maze of roofless blue rooms seen from high above at night, like a doll's house with the lid off. One tiny visitor in a yellow coat carrying a lamp walks out through a doorway, and in the room just left behind, small round tin robots are lifting the walls and carrying them to new places. Deep crimson floor, pools of warm light. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 3
+  },
+  {
+   "paint": "Three round friendly tin robots, like polite old hotel porters in black bow ties, carry a long section of blue painted wall on their shoulders through a dark crimson hall at night, one of them holding up a lantern. Smooth plain bodies, tired round glowing eyes. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 11,
+   "look": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "paint": "At the far end of a long dark blue corridor, one door stands open and warm golden light spills out along the floor toward us. Inside the small warm room, one empty armchair beside a little round table with one white teacup on it, steam rising. Nobody there. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 3
+  }
+ ],
+ "music": {
+  "genre": "cinematic suspense mystery trailer",
+  "about": "uneasy movie trailer score about a building that keeps changing its rooms. Opens almost silent: a slow ticking, a detuned hotel piano far away, low strings"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Mind the Walls",
+ "sub": "An open world for the Atari 2600",
+ "play": {
+  "steps": "steps.txt",
+  "wander": "_",
+  "seconds": 63
+ },
+ "poster": 0,
+ "unbroken": true,
+ "moments": [
+  4.6,
+  15.4,
+  33.0
+ ],
+ "hit": 55.42
+}

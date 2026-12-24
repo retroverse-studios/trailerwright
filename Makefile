@@ -33,6 +33,10 @@ plans: node_modules
 # Mawkin prints the runs it finds, one a line. The one used, 17, is written into its game.json by hand.
 	$(BUNDLE) tools/plans/mawkin.mjs && node build/plans/mawkin.mjs ../mawkin/build/mawkin.bin ../mawkin/build/mawkin.sym 0 35 > build/plans/mawkin.txt
 	$(BUNDLE) tools/plans/pick-and-mix.mjs && node build/plans/pick-and-mix.mjs ../pick-and-mix/site/pick-and-mix.a26 ../pick-and-mix/build/pick-and-mix.sym 7 > build/plans/pick-and-mix.txt && mv build/plans/pick-and-mix.txt trailers/pick-and-mix/steps.txt
+# The two open worlds. The numbers at the end are the starts to try: 8 and 0 are the ones used.
+	$(BUNDLE) tools/plans/twenty-seven-fields.mjs tools/plans/mind-the-walls.mjs
+	node build/plans/twenty-seven-fields.mjs ../twenty-seven-fields/site/twenty-seven-fields.bin ../twenty-seven-fields/open-world/build/world.sym 8 8 > build/plans/twenty-seven-fields.txt && mv build/plans/twenty-seven-fields.txt trailers/twenty-seven-fields/steps.txt
+	node build/plans/mind-the-walls.mjs ../mind-the-walls/site/nine-rooms.bin ../mind-the-walls/nine-rooms/build/nine.sym 0 0 > build/plans/mind-the-walls.txt && mv build/plans/mind-the-walls.txt trailers/mind-the-walls/steps.txt
 	python3 -B tools/plans/piton.py 26 > build/plans/piton.txt && mv build/plans/piton.txt trailers/piton/steps.txt
 	python3 -B tools/plans/county-seat.py bank normal > build/plans/county-seat.txt && mv build/plans/county-seat.txt trailers/county-seat/steps.txt
 # Cartwright filmed as its starter game is made in it, and the cartridges it saves. About two minutes.

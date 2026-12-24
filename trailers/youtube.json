@@ -1008,6 +1008,55 @@
   "check": "It says the game is an early build with five games. Change that if there are more by now."
  },
  {
+  "game": "twenty-seven-fields",
+  "title": "Twenty-Seven Fields: a war where nothing is destroyed | Atari 2600 trailer",
+  "hook": "An open world for the Atari 2600, where the war starts again every time the bell rings, and then you find a burnt-out tank.",
+  "about": "Drive from field to field. Fight for a field or run for it, and it goes quiet until the next bell. Use the quiet: fetch the mender from the town, bring him to the ford, and the bridge he opens stays open.\n\nIt is inspired by Combat and has none of its code or pictures. This is an early test cartridge with nine places and one errand. The helicopter, the plane and most of the story are still to come.",
+  "cart": "32K cartridge, 1 player, still being built",
+  "url": "https://twenty-seven-fields.retroverse.studio/",
+  "repo": "twenty-seven-fields",
+  "playlist": "Adventures",
+  "tags": [
+   "open world",
+   "tank game",
+   "combat",
+   "adventure game"
+  ],
+  "thumb": {
+   "words": "Twenty-Seven\nFields",
+   "art": 2,
+   "at": 7,
+   "zoom": 1.0,
+   "side": "right",
+   "light": 1.3
+  },
+  "check": "It says the game is an early test with nine places and one errand. Change that, and film it again, if there is more by now."
+ },
+ {
+  "game": "mind-the-walls",
+  "title": "Mind the Walls: every room is rebuilt behind you | Atari 2600 trailer",
+  "hook": "An open world for the Atari 2600, in a building where every room you leave is rebuilt behind you.",
+  "about": "Walk next door and back, and the walls have moved. Stand quietly beside a robot and it stops work, and that room holds still. Stand about for too long and the walls grow hot, and the watchman comes, straight through them.\n\nIt is inspired by Berzerk and has none of its code or pictures. This is an early test cartridge with nine rooms and no story yet.",
+  "cart": "8K cartridge, 1 player, still being built",
+  "url": "https://mind-the-walls.retroverse.studio/",
+  "repo": "mind-the-walls",
+  "playlist": "Adventures",
+  "tags": [
+   "open world",
+   "maze game",
+   "berzerk",
+   "robots"
+  ],
+  "thumb": {
+   "words": "Mind\nthe Walls",
+   "art": 0,
+   "at": 41.9,
+   "zoom": 1.0,
+   "light": 1.4
+  },
+  "check": "It says the game is an early test with nine rooms and no story. Change that, and film it again, if there is more by now."
+ },
+ {
   "game": "long-haul",
   "title": "Long Haul: news travels at the speed of ships | Atari 2600 trailer",
   "hook": "An open-world space trader for the Atari 2600, with 256 quadrants and one sector no chart can fill.",
