@@ -1,6 +1,6 @@
 # Making the trailers
 
-How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 36 follow the formula below and are made by one command. Cartwright and Cartridge Worlds are not games, so each has its own shot list; see [Trailers that are not for a game](#trailers-that-are-not-for-a-game).
+How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 37 follow the formula below and are made by one command. Cartwright and Cartridge Worlds are not games, so each has its own shot list; see [Trailers that are not for a game](#trailers-that-are-not-for-a-game).
 
 ## In short
 
@@ -103,6 +103,7 @@ The footage is always the cartridge running in an emulator. Nothing in it is gen
 | Piton | It searches the game's own physics model for the run that is best to watch: 26 swings in a row across ten chambers, each let go going forward, with the next piton thrown in mid-air |
 | Two Voices | It steps the title through SING, PLAY and LISTEN, sings a little of Jingle Bells, then plays it with STICK set to HOLD: it watches the screen, and when a bar comes down to the line it points the stick at that lane and presses fire. It hits 97 notes out of 97. Then LISTEN, on the house in the snow. `SNAP=folder` saves a picture at each step |
 | Mawkin | It starts a game at each of 36 different moments, which gives 36 different fields, turns to face the mawkin, then shuts and opens its eyes until it is beside the player. The one used comes straight up, three squares in six seconds. A second game follows it for the shorter shots, written by hand |
+| Pick & Mix | One round of each of its five games, on the left stick, against the cartridge's own computer player. It reads the console's memory: it lets go of *Hold it* a quarter of a second late, taps the right count, passes the potato, presses on the bell and shoots ahead of its ducks. The times drawn depend on when the first button is pressed, and three starts were tried |
 | Dot & Dash, the open world | It drives by the van's place in the console's memory: some streets, the chapel, the hidden door, and the passage as far as the shut door |
 
 Some cartridges are not quite the ones on the games' pages. `make roms` builds them from the same source:
@@ -191,6 +192,7 @@ The tool stops if a title is too long, a trailer has no entry, or a description 
 | NUMERON | Tells the fortune of 14 July 1987, which comes to 1, spells ADA, then matches with a friend. The big moment is the number arriving |
 | ASTRON | Looks up the sky of 13 July 1987, reads about Mars and Jupiter, then puts a friend on the same wheel. The big moment is the whole sky lighting up in every colour. The cartridge has to be given as `"cart": "3E"`, because at 64K it is taken for another type |
 | Mawkin | The screen really is black for part of it, because the player's eyes are shut and the sound is the game. So `"hush"` stops the music there, and `"loud"` brings the cartridge's own sound up. The capture is not shown. Its paintings are put together in the game's own repo |
+| Pick & Mix | A joke told straight: a sweet shop after closing time, with the full epic voice and score. The big moment is a bang in *Hot potato*, when the screen flashes yellow. Its four paintings are in the game's own repo, with their words |
 | Switchbox, Picture Cart, 2600 Goggles | Filmed from the real pages with `make page-films`. `tools/film.mjs` gives the page a clock of its own and takes one picture at a time, so a slow scene still plays smoothly. The music stops for the song: `"hush": [[20, 29]]` in the music |
 
-Not made: Pick & Mix, which is at an early stage; Stella's Journey and Stella Was Aware, which are not finished; Twenty-Seven Fields and Mind the Walls, which are patches of other people's games so far; and Spell Caster.
+Not made: Stella's Journey and Stella Was Aware, which are not finished; Twenty-Seven Fields and Mind the Walls, which are patches of other people's games so far; and Spell Caster.

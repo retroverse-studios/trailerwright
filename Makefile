@@ -32,6 +32,7 @@ plans: node_modules
 	node build/plans/dot-and-dash-open-world.mjs build/roms/open-world-wire.bin > build/plans/open-world.txt && mv build/plans/open-world.txt trailers/dot-and-dash-open-world/steps.txt
 # Mawkin prints the runs it finds, one a line. The one used, 17, is written into its game.json by hand.
 	$(BUNDLE) tools/plans/mawkin.mjs && node build/plans/mawkin.mjs ../mawkin/build/mawkin.bin ../mawkin/build/mawkin.sym 0 35 > build/plans/mawkin.txt
+	$(BUNDLE) tools/plans/pick-and-mix.mjs && node build/plans/pick-and-mix.mjs ../pick-and-mix/site/pick-and-mix.a26 ../pick-and-mix/build/pick-and-mix.sym 7 > build/plans/pick-and-mix.txt && mv build/plans/pick-and-mix.txt trailers/pick-and-mix/steps.txt
 	python3 -B tools/plans/piton.py 26 > build/plans/piton.txt && mv build/plans/piton.txt trailers/piton/steps.txt
 	python3 -B tools/plans/county-seat.py bank normal > build/plans/county-seat.txt && mv build/plans/county-seat.txt trailers/county-seat/steps.txt
 # Cartwright filmed as its starter game is made in it, and the cartridges it saves. About two minutes.
