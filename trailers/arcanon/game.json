@@ -1,0 +1,83 @@
+{
+ "title": "ARCANON",
+ "maker": "RetroVerse Studios",
+ "address": "arcanon-2600.retroverse.studio",
+ "cart": "3E",
+ "rom": "../arcanon-2600/site/arcanon.bin",
+ "story": [
+  {
+   "say": "A fool steps out along the edge of a cliff."
+  },
+  {
+   "say": "Lightning finds the tower."
+  },
+  {
+   "say": "And Death has brought you a rose."
+  }
+ ],
+ "cards": [
+  "Ask a question",
+  "Shuffle the pack",
+  "Turn one over"
+ ],
+ "art": [
+  {
+   "file": "../arcanon-2600/art/fool.png",
+   "width": 0.96
+  },
+  {
+   "paint": "One enormous jagged white-gold lightning bolt comes down from the clouds and strikes the top of a tall lonely stone tower on a black crag, the battlements bursting off in sparks, night, violet and deep blue storm clouds, rough sea far below. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 4,
+   "width": 0.94,
+   "focus": [
+    0.6,
+    0.2
+   ]
+  },
+  {
+   "paint": "A tall hooded skeleton in a long black robe stands alone in a green meadow, facing us, gently holding out one single red rose in its bony hand, a kind skull face inside the hood, enormous low sunset sky of violet, crimson and orange behind. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos.",
+   "seed": 3,
+   "width": 0.8,
+   "focus": [
+    0.25,
+    0.0
+   ],
+   "look": [
+    0.5,
+    0
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral mystery trailer",
+  "about": "epic movie trailer score about turning over a card at midnight. Opens very quiet: a lone harp and a low hammered dulcimer over a held cello note, patient and strange"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Arcanon",
+ "sub": "A tarot toy for the Atari 2600",
+ "poster": 0,
+ "play": {
+  "steps": "steps.txt",
+  "wander": "_",
+  "seconds": 154
+ },
+ "moments": [
+  47.2,
+  8.9,
+  12.0,
+  24.8,
+  26.75,
+  31.5,
+  63.3,
+  41.1,
+  82.1,
+  69.0,
+  137.3
+ ],
+ "hit": 143.07,
+ "focus": [
+  0.5,
+  0.0
+ ],
+ "lines": 212
+}

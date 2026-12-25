@@ -37,6 +37,7 @@ plans: node_modules
 	$(BUNDLE) tools/plans/twenty-seven-fields.mjs tools/plans/mind-the-walls.mjs
 	node build/plans/twenty-seven-fields.mjs ../twenty-seven-fields/site/twenty-seven-fields.bin ../twenty-seven-fields/open-world/build/world.sym 8 8 > build/plans/twenty-seven-fields.txt && mv build/plans/twenty-seven-fields.txt trailers/twenty-seven-fields/steps.txt
 	node build/plans/mind-the-walls.mjs ../mind-the-walls/site/nine-rooms.bin ../mind-the-walls/nine-rooms/build/nine.sym 0 0 > build/plans/mind-the-walls.txt && mv build/plans/mind-the-walls.txt trailers/mind-the-walls/steps.txt
+	$(BUNDLE) tools/plans/arcanon.mjs && node build/plans/arcanon.mjs ../arcanon-2600/site/arcanon.bin ../arcanon-2600/build/arcanon.sym > build/plans/arcanon.txt && mv build/plans/arcanon.txt trailers/arcanon/steps.txt
 	python3 -B tools/plans/piton.py 26 > build/plans/piton.txt && mv build/plans/piton.txt trailers/piton/steps.txt
 	python3 -B tools/plans/county-seat.py bank normal > build/plans/county-seat.txt && mv build/plans/county-seat.txt trailers/county-seat/steps.txt
 # Cartwright filmed as its starter game is made in it, and the cartridges it saves. About two minutes.

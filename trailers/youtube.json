@@ -1057,6 +1057,30 @@
   "check": "It says the game is an early test with nine rooms and no story. Change that, and film it again, if there is more by now."
  },
  {
+  "game": "arcanon",
+  "title": "ARCANON: a tarot toy for the Atari 2600 | Trailer",
+  "hook": "Think of a question, and an Atari 2600 shuffles the tarot and lays out the cards.",
+  "about": "Hold the button while you think, and the cards shuffle. Let go, and turn them over one at a time. The Fool, the Tower, Death with a rose: 22 cards, each drawn new in a picture 48 dots wide, and each with something different to say for every place on the table.\n\nAt the end a code on the screen sends the reading to your phone.\n\nThe shuffle is fair. The meanings are the old tradition's, and nothing here predicts anything. This is an early build.",
+  "cart": "64K cartridge, 1 player",
+  "url": "https://arcanon-2600.retroverse.studio/",
+  "repo": "arcanon-2600",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "arcanon",
+   "tarot",
+   "tarot cards",
+   "major arcana",
+   "fortune teller"
+  ],
+  "thumb": {
+   "words": "ARCANON",
+   "art": 0,
+   "at": 42.1,
+   "zoom": 1.15
+  },
+  "check": "It says the game is an early build with 22 cards. Change that if it has all 78, or is finished, by now."
+ },
+ {
   "game": "long-haul",
   "title": "Long Haul: news travels at the speed of ships | Atari 2600 trailer",
   "hook": "An open-world space trader for the Atari 2600, with 256 quadrants and one sector no chart can fill.",

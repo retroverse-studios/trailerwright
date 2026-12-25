@@ -37,7 +37,8 @@
   ["pick-and-mix", "Pick & Mix", "A party game: twelve small games, and a podium after every one. Still being built", "https://pick-and-mix.retroverse.studio/"],
   ["two-voices", "Two Voices", "Singalong cartridges: sing it, or play it", "https://two-voices.retroverse.studio/"],
   ["numeron", "NUMERON", "A tin fortune teller adds up your birthday", "https://numeron-2600.retroverse.studio/"],
-  ["astron", "ASTRON", "Where the Sun, Moon and planets were on your birthday", "https://astron-2600.retroverse.studio/"]]},
+  ["astron", "ASTRON", "Where the Sun, Moon and planets were on your birthday", "https://astron-2600.retroverse.studio/"],
+  ["arcanon", "ARCANON", "Think of a question, and turn over the cards", "https://arcanon-2600.retroverse.studio/"]]},
  {"group": "Labs and life", "films": [
   ["b3s23", "B3/S23", "Conway's Game of Life, with Red v Blue", "https://b3s23.retroverse.studio/"],
   ["agar", "Agar", "Living patterns in jars", "https://agar.retroverse.studio/"],
