@@ -1,0 +1,73 @@
+{
+ "title": "HEXON",
+ "maker": "RetroVerse Studios",
+ "address": "hexon-2600.retroverse.studio",
+ "cart": "3E",
+ "rom": "../hexon-2600/site/hexon.bin",
+ "story": [
+  {
+   "say": "Thunder wakes, under the mountain."
+  },
+  {
+   "say": "Fire burns, above the lake."
+  },
+  {
+   "say": "And a dragon climbs into heaven."
+  }
+ ],
+ "cards": [
+  "Ask a question",
+  "Throw three coins",
+  "Watch it change"
+ ],
+ "art": [
+  {
+   "file": "../hexon-2600/art/thunder.png",
+   "width": 0.94
+  },
+  {
+   "file": "../hexon-2600/art/fire.png",
+   "width": 0.94
+  },
+  {
+   "file": "../hexon-2600/art/dragon.png",
+   "width": 0.94,
+   "focus": [
+    0.3,
+    0.2
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral mystery trailer",
+  "about": "epic movie trailer score about three bronze coins thrown in a mountain storm. Opens very quiet: one low bell, a lone plucked zither and a breathy bamboo flute over a held cello note, patient and strange, with far off drums"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Hexon",
+ "sub": "An I Ching toy for the Atari 2600",
+ "poster": 2,
+ "play": {
+  "steps": "steps.txt",
+  "wander": "_",
+  "seconds": 101
+ },
+ "moments": [
+  24.2,
+  6.9,
+  10.35,
+  17.45,
+  32.6,
+  33.85,
+  64.35,
+  66.0,
+  81.5,
+  84.0,
+  87.8
+ ],
+ "hit": 96.18,
+ "opening": 2.2,
+ "focus": [
+  0.5,
+  0.32
+ ]
+}
