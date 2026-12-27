@@ -1081,6 +1081,29 @@
   "check": "It says the game is an early build with 22 cards. Change that if it has all 78, or is finished, by now."
  },
  {
+  "game": "hexon",
+  "title": "HEXON: an I Ching toy for the Atari 2600 | Trailer",
+  "hook": "Think of a question, throw three coins six times, and an Atari 2600 builds one of the 64 figures of the I Ching.",
+  "about": "Hold the button to shake the coins, and let go to throw. Each throw makes a line, and six lines make a figure, with a landscape of its own: fire over a lake, thunder under a mountain. Then some of the lines change, and turn it into another.\n\nThe words can be warm, funny or serious. At the end a code on the screen sends the reading to your phone.\n\nThe coins are fair. For the trailer, a program chose when to let go of the button. The I Ching is a very old Chinese book that people still use, and nothing here predicts anything.",
+  "cart": "128K cartridge, 1 player",
+  "url": "https://hexon-2600.retroverse.studio/",
+  "repo": "hexon-2600",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "hexon",
+   "i ching",
+   "book of changes",
+   "hexagram",
+   "fortune teller"
+  ],
+  "thumb": {
+   "words": "HEXON",
+   "art": 2,
+   "at": 35.2,
+   "zoom": 1.15
+  }
+ },
+ {
   "game": "long-haul",
   "title": "Long Haul: news travels at the speed of ships | Atari 2600 trailer",
   "hook": "An open-world space trader for the Atari 2600, with 256 quadrants and one sector no chart can fill.",
