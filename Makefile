@@ -39,6 +39,7 @@ plans: node_modules
 	node build/plans/mind-the-walls.mjs ../mind-the-walls/site/nine-rooms.bin ../mind-the-walls/nine-rooms/build/nine.sym 0 0 > build/plans/mind-the-walls.txt && mv build/plans/mind-the-walls.txt trailers/mind-the-walls/steps.txt
 	$(BUNDLE) tools/plans/arcanon.mjs && node build/plans/arcanon.mjs ../arcanon-2600/site/arcanon.bin ../arcanon-2600/build/arcanon.sym > build/plans/arcanon.txt && mv build/plans/arcanon.txt trailers/arcanon/steps.txt
 	$(BUNDLE) tools/plans/hexon.mjs && node build/plans/hexon.mjs ../hexon-2600/site/hexon.bin ../hexon-2600/build/hexon.sym > build/plans/hexon.txt && mv build/plans/hexon.txt trailers/hexon/steps.txt
+	$(BUNDLE) tools/plans/esperon.mjs && node build/plans/esperon.mjs ../esperon-2600/site/esperon.bin ../esperon-2600/build/esperon.sym > build/plans/esperon.txt && mv build/plans/esperon.txt trailers/esperon/steps.txt
 	python3 -B tools/plans/piton.py 26 > build/plans/piton.txt && mv build/plans/piton.txt trailers/piton/steps.txt
 	python3 -B tools/plans/county-seat.py bank normal > build/plans/county-seat.txt && mv build/plans/county-seat.txt trailers/county-seat/steps.txt
 # Cartwright filmed as its starter game is made in it, and the cartridges it saves. About two minutes.

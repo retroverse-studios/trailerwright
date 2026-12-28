@@ -1,0 +1,82 @@
+{
+ "title": "ESPERON",
+ "maker": "RetroVerse Studios",
+ "address": "esperon-2600.retroverse.studio",
+ "cart": "3E",
+ "rom": "../esperon-2600/site/esperon.bin",
+ "story": [
+  {
+   "say": "A ship comes in, by moonlight."
+  },
+  {
+   "say": "It has brought you a letter."
+  },
+  {
+   "say": "And a fox has already read it."
+  }
+ ],
+ "cards": [
+  "Shuffle the cards",
+  "Read your neighbours",
+  "Or roll the dice"
+ ],
+ "art": [
+  {
+   "file": "../esperon-2600/art/ship.png",
+   "width": 1,
+   "look": [
+    0.5,
+    0.1
+   ]
+  },
+  {
+   "file": "../esperon-2600/art/letter.png",
+   "width": 1,
+   "look": [
+    0.6,
+    0.35
+   ]
+  },
+  {
+   "file": "../esperon-2600/art/fox.png",
+   "width": 1,
+   "look": [
+    0.0,
+    0.75
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral mystery trailer",
+  "about": "epic movie trailer score about a letter that somebody has already opened. Opens very quiet: a lone accordion and a plucked double bass by a harbour at night, a slow sea swell, patient and sly, with one distant ship's bell"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Esperon",
+ "sub": "Lenormand cards for the Atari 2600",
+ "poster": 2,
+ "play": {
+  "steps": "steps.txt",
+  "wander": "_",
+  "seconds": 292
+ },
+ "moments": [
+  101.75,
+  53.4,
+  104.75,
+  107.45,
+  197.15,
+  203.0,
+  229.6,
+  109.75,
+  66.0,
+  58.2,
+  185.0
+ ],
+ "hit": 178.9,
+ "opening": 0.5,
+ "lines": 220,
+ "focus": [
+  0.5,
+  0.15
+ ]
+}
