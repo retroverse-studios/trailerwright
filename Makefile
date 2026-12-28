@@ -32,7 +32,7 @@ plans: node_modules
 	node build/plans/dot-and-dash-open-world.mjs build/roms/open-world-wire.bin > build/plans/open-world.txt && mv build/plans/open-world.txt trailers/dot-and-dash-open-world/steps.txt
 # Mawkin prints the runs it finds, one a line. The one used, 17, is written into its game.json by hand.
 	$(BUNDLE) tools/plans/mawkin.mjs && node build/plans/mawkin.mjs ../mawkin/build/mawkin.bin ../mawkin/build/mawkin.sym 0 35 > build/plans/mawkin.txt
-	$(BUNDLE) tools/plans/pick-and-mix.mjs && node build/plans/pick-and-mix.mjs ../pick-and-mix/site/pick-and-mix.a26 ../pick-and-mix/build/pick-and-mix.sym 7 > build/plans/pick-and-mix.txt && mv build/plans/pick-and-mix.txt trailers/pick-and-mix/steps.txt
+# Pick & Mix was played on its first early build, of five games. That cartridge is kept beside its steps.txt, because the title has changed since.
 # The two open worlds. The numbers at the end are the starts to try: 8 and 0 are the ones used.
 	$(BUNDLE) tools/plans/twenty-seven-fields.mjs tools/plans/mind-the-walls.mjs
 	node build/plans/twenty-seven-fields.mjs ../twenty-seven-fields/site/twenty-seven-fields.bin ../twenty-seven-fields/open-world/build/world.sym 8 8 > build/plans/twenty-seven-fields.txt && mv build/plans/twenty-seven-fields.txt trailers/twenty-seven-fields/steps.txt

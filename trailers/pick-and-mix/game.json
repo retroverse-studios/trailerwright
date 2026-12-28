@@ -2,7 +2,7 @@
  "title": "Pick & Mix",
  "maker": "RetroVerse Studios",
  "address": "pick-and-mix.retroverse.studio",
- "rom": "../pick-and-mix/site/pick-and-mix.a26",
+ "rom": "trailers/pick-and-mix/early-build.a26",
  "cart": "16k_F6",
  "story": [
   {
