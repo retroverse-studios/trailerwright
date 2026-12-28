@@ -1104,6 +1104,29 @@
   }
  },
  {
+  "game": "esperon",
+  "title": "ESPERON: Lenormand cards for the Atari 2600 | Trailer",
+  "hook": "A ship, a letter, a fox. Thirty-six cards with one plain picture each, shuffled and read on an Atari 2600.",
+  "about": "Hold the button to shuffle, and let go when you like. Your own card is somewhere in the 36, and the eight around it are read in pairs: the past, what is on your mind, the reason why, and what is next. Each pair makes a sentence. At the end a code on the screen sends it all to your phone.\n\nThe cards were made for a dice game, about 1799, and that is on the cartridge too, for one or two players.\n\nThe shuffle and the dice are fair. For the trailer, a program chose when to let go of the button. Nothing here predicts anything.",
+  "cart": "64K cartridge, 1 or 2 players",
+  "url": "https://esperon-2600.retroverse.studio/",
+  "repo": "esperon-2600",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "esperon",
+   "lenormand",
+   "petit lenormand",
+   "fortune teller",
+   "cartomancy"
+  ],
+  "thumb": {
+   "words": "ESPERON",
+   "art": 2,
+   "at": 41.6,
+   "zoom": 1.15
+  }
+ },
+ {
   "game": "long-haul",
   "title": "Long Haul: news travels at the speed of ships | Atari 2600 trailer",
   "hook": "An open-world space trader for the Atari 2600, with 256 quadrants and one sector no chart can fill.",
