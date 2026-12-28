@@ -190,7 +190,7 @@ The tool stops if a title is too long, a trailer has no entry, or a description 
 | Wake Diver, County Seat, Piton | The first three made with the formula. Their music is a chosen take, `take1.mp3`, so `--new music` does nothing until `music` is changed to a `genre` and an `about` |
 | Phosphor Deep | Follows a route found by that game's own test program, from the first floor to the dragon |
 | Keepers: Arcade | Starts empty and buys four machines |
-| Hands-on labs | A tour of the rooms: seven each in AI and Algorithms, four in Security |
+| Hands-on labs | A tour of the rooms: seven in AI, nine in Algorithms, eight in CA, five in Security. Each goes through the station's list on the map, so a new room changes how far down the others are. Made again on 2026-12-28 when the labs got colour, and the cards now show what they name: a sort, a shuffle, a flock |
 | Dot & Dash | The arcade game and the open world have a trailer each. The old wire is only in the open world, so only that trailer hints at it |
 | Two Voices | One trailer for the series, filmed on the Christmas cartridge that is on its page |
 | NUMERON | Tells the fortune of 14 July 1987, which comes to 1, spells ADA, then matches with a friend. The big moment is the number arriving |
