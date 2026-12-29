@@ -1127,6 +1127,30 @@
   }
  },
  {
+  "game": "sablon",
+  "title": "SABLON: geomancy for the Atari 2600 | Trailer",
+  "hook": "A very small animal pokes the sand, and a Judge gives you your answer. An old way of asking a question, on an Atari 2600.",
+  "about": "Ask a question that a yes or a no would answer. Tap some marks in the sand, and do not count them. An odd number makes one dot and an even number makes two. Sixteen rows make four figures, and the console adds those up, where you can watch, until one is left. That one is the Judge.\n\nIt answers yes, no or something in between, and a code on the screen sends the reading to your phone. If you would rather watch, a jerboa will poke the sand for you.\n\nThe sums are exact. For the trailer, a program chose how many marks to make. Nothing here predicts anything.",
+  "cart": "32K cartridge, 1 player",
+  "url": "https://sablon-2600.retroverse.studio/",
+  "repo": "sablon-2600",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "sablon",
+   "geomancy",
+   "geomantic figures",
+   "fortune teller",
+   "jerboa"
+  ],
+  "thumb": {
+   "words": "SABLON",
+   "art": 2,
+   "at": 40.6,
+   "zoom": 1.15,
+   "wide": 740
+  }
+ },
+ {
   "game": "long-haul",
   "title": "Long Haul: news travels at the speed of ships | Atari 2600 trailer",
   "hook": "An open-world space trader for the Atari 2600, with 256 quadrants and one sector no chart can fill.",

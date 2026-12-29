@@ -37,6 +37,7 @@
   {"page": "arcanon-2600/site/index.html", "trailers": ["arcanon"], "button": "<a class=\"btn\" href=\"arcanon.bin\"", "class": "btn", "stage": "<div class=\"hero\"", "url": "https://arcanon-2600.retroverse.studio/"},
   {"page": "hexon-2600/site/index.html", "trailers": ["hexon"], "button": "<a href=\"manual.html\">Read the manual</a>", "class": "go plain", "stage": "<header>", "url": "https://hexon-2600.retroverse.studio/"},
   {"page": "esperon-2600/site/index.html", "trailers": ["esperon"], "button": "<a href=\"manual.html\">Read the manual</a>", "class": "go plain", "stage": "<header>", "url": "https://esperon-2600.retroverse.studio/"},
+  {"page": "sablon-2600/site/index.html", "trailers": ["sablon"], "button": "<a href=\"manual.html\">Read the manual</a>", "class": "go plain", "stage": "<header>", "url": "https://sablon-2600.retroverse.studio/"},
   {"page": "mawkin/site/index.html", "trailers": ["mawkin"], "button": "<a class=\"btn\" href=\"mawkin.bin\"", "class": "btn", "stage": "<div class=\"hero\"", "url": "https://mawkin.retroverse.studio/"},
   {"page": "pick-and-mix/site/index.html", "trailers": ["pick-and-mix"], "button": "<a class=\"btn\" href=\"manual.html\"", "class": "btn", "stage": "<section class=\"hero\"", "url": "https://pick-and-mix.retroverse.studio/"},
   {"page": "twenty-seven-fields/site/index.html", "trailers": ["twenty-seven-fields"], "button": "<a class=\"btn main\" href=\"#world\"", "class": "btn", "stage": "<header class=\"land\"", "url": "https://twenty-seven-fields.retroverse.studio/"},
