@@ -29,12 +29,16 @@ changed are remade. In it:
     credit                     what generative AI models made, for the last card
     unbroken                   true shows the ten seconds before the big moment in one shot, with no zoom, for a game
                                whose moves take time to see. It uses the first three moments and the hit
-    steady                     true keeps every zoom under 8%, for a game with words along the top and the bottom of its picture
+    steady                     true keeps every zoom under 8%, for a game with words along the top and the bottom of its picture.
+                               A number is the most it may be: 1.02 for a picture that reaches both sides
     loud                       how loud the game's own sound is under the music, if not 0.4. Mawkin has to be heard
     focus                      which part of the game's picture to keep when it is cut to a wide screen: [0.5, 1.0] is the
                                bottom, [0.5, 0.0] the top
     lines                      how many TV lines tall the game's picture is, if it draws below line 192
     moments, hit, opening      times in seconds in the robot's play, to choose the gameplay yourself
+    closing                    where the long shot before the big moment starts, if it does not run straight into it
+    hit_look                   how the big moment is shown: {"zoom": [3, 3.2], "focus": [0.5, 0.9]} goes in close,
+                               and "strip": [0.84, 0.9] shows only that band of the picture, for one line of words
 
 A trailer that is not for one game can leave the formula, and lay out its own film:
 
@@ -183,8 +187,8 @@ def cut(name, g, meta, score):
     low = g.get("focus", [0.5, 1.0])
 
     def clip(at, start, **k):
-        if g.get("steady"):
-            k["zoom"] = [min(z, 1.08) for z in k.get("zoom", [1.0, 1.08])]
+        if g.get("steady") and not (at == HIT and "hit_look" in g):
+            k["zoom"] = [min(z, 1.08 if g["steady"] is True else g["steady"]) for z in k.get("zoom", [1.0, 1.08])]
         S.append({"at": at, "clip": film, "from": round(start, 4), "focus": low, "sound": g.get("loud", 0.4), "zoom": [1.0, 1.08], **({"lines": g["lines"]} if "lines" in g else {}), **k})
 
     def still(at, n, words, **k):
@@ -221,8 +225,8 @@ def cut(name, g, meta, score):
         clip(33.75, c[6])
         for i in range(4):
             clip(35 + i * 0.625, c[7 + i], zoom=[1.05, 1.12], **{"in": "flash"})
-        clip(37.5, hit - LEAD, zoom=[1.0, 1.25], sound=0.6, **{"in": "fade", "in_time": 0.3})
-        clip(HIT, hit, zoom=[1.25, 1.05], sound=1.2, **{"in": "flash"})
+        clip(37.5, g.get("closing", hit - LEAD), zoom=[1.0, 1.25], sound=0.6, **{"in": "fade", "in_time": 0.3})
+        clip(HIT, hit, **{"zoom": [1.25, 1.05], "sound": 1.2, "in": "flash", **g.get("hit_look", {})})
     S.append({"at": 42.5, "art": f"{name}/0", "dim": 0.42, "zoom": [1.14, 1.0], "over": g["title"].upper(), "small": g.get("sub", "For the Atari 2600").upper(),
               "size": 150 if "\n" in g["title"] else 230, "small_size": 50, "in": "flash", "out": "fade"})
     S.append({"at": 47.5, "card": g.get("end", "Play it now in your browser").upper(), "small": g["address"], "size": 60, "small_size": 46,

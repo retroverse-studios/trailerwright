@@ -15,6 +15,7 @@ Each shot runs from its "at" time to the next shot's. Kinds:
 Extras: "zoom": [1, 1.1] ("glide": true starts and stops it gently), "focus": [0.5, 0.5], "in"/"out": "fade" or "flash",
 "over": words on top of a clip or painting, "bars": false to fill the screen with a painting, "sound": loudness of a clip's own sound,
 "hush" in the music: [[20, 29]] silences the score for those seconds.
+"strip": [0.84, 0.9]: only that band of a clip, from the top of its picture, as wide as the screen. "zoom" has to be 1.34 or more.
 "hear": ["cartwright-tune/play", 0]: another clip's sound under this shot, from that second.
 """
 import concurrent.futures as cf
@@ -132,8 +133,16 @@ def render(job):
             back = small.resize((20, 12), Image.BOX).resize((W, H), Image.BICUBIC).point(lambda v: v * 0.38)
             pw = H * 4 // 3
             tall = small.resize((1440, small.height * 6), Image.NEAREST)
-            game = tall.resize((pw, H), Image.BILINEAR, box=window(p, zoom, focus, 1440, small.height * 6))
-            back.paste(game, ((W - pw) // 2, 0))
+            if "strip" in shot:                          # one line of words, across the whole screen, and black round it
+                top, foot = (v * tall.height for v in shot["strip"])
+                z = zoom[0] + (zoom[1] - zoom[0]) * p
+                wide, high = W / (pw * z) * 1440, round((foot - top) / tall.height * H * z)
+                line = tall.resize((W, high), Image.BILINEAR, box=((1440 - wide) * focus[0], top, (1440 - wide) * focus[0] + wide, foot))
+                back = Image.new("RGB", (W, H))
+                back.paste(line, (0, (H - high) // 2))
+            else:
+                game = tall.resize((pw, H), Image.BILINEAR, box=window(p, zoom, focus, 1440, small.height * 6))
+                back.paste(game, ((W - pw) // 2, 0))
             frame = back
         elif "film" in shot:
             if len(raw := reel.stdout.read(W * H * 3)) == W * H * 3:      # the last picture is held if the film is short

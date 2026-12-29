@@ -40,6 +40,7 @@ plans: node_modules
 	$(BUNDLE) tools/plans/arcanon.mjs && node build/plans/arcanon.mjs ../arcanon-2600/site/arcanon.bin ../arcanon-2600/build/arcanon.sym > build/plans/arcanon.txt && mv build/plans/arcanon.txt trailers/arcanon/steps.txt
 	$(BUNDLE) tools/plans/hexon.mjs && node build/plans/hexon.mjs ../hexon-2600/site/hexon.bin ../hexon-2600/build/hexon.sym > build/plans/hexon.txt && mv build/plans/hexon.txt trailers/hexon/steps.txt
 	$(BUNDLE) tools/plans/esperon.mjs && node build/plans/esperon.mjs ../esperon-2600/site/esperon.bin ../esperon-2600/build/esperon.sym > build/plans/esperon.txt && mv build/plans/esperon.txt trailers/esperon/steps.txt
+	$(BUNDLE) tools/plans/sablon.mjs && node build/plans/sablon.mjs ../sablon-2600/site/sablon.bin ../sablon-2600/build/sablon.sym > build/plans/sablon.txt && mv build/plans/sablon.txt trailers/sablon/steps.txt
 	python3 -B tools/plans/please-go-on.py > build/plans/please-go-on.txt && mv build/plans/please-go-on.txt trailers/please-go-on/steps.txt
 	python3 -B tools/plans/piton.py 26 > build/plans/piton.txt && mv build/plans/piton.txt trailers/piton/steps.txt
 	python3 -B tools/plans/county-seat.py bank normal > build/plans/county-seat.txt && mv build/plans/county-seat.txt trailers/county-seat/steps.txt

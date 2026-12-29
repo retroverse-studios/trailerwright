@@ -1,0 +1,97 @@
+{
+ "title": "SABLON",
+ "maker": "RetroVerse Studios",
+ "address": "sablon-2600.retroverse.studio",
+ "cart": "3E",
+ "rom": "../sablon-2600/site/sablon.bin",
+ "story": [
+  {
+   "say": "Far out in the desert, somebody asks a question."
+  },
+  {
+   "say": "A very small animal pokes the sand."
+  },
+  {
+   "say": "And the Judge will see you now."
+  }
+ ],
+ "cards": [
+  "Poke the sand",
+  "Do not count",
+  "Watch it add up"
+ ],
+ "art": [
+  {
+   "file": "../sablon-2600/art/desert.png",
+   "width": 1,
+   "look": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "file": "../sablon-2600/art/jerboa.png",
+   "width": 1,
+   "look": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "file": "../sablon-2600/art/judge.png",
+   "width": 1,
+   "look": [
+    0.5,
+    0.0
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral desert mystery trailer",
+  "about": "epic movie trailer score about a tiny animal in front of a colossal stone judge in a desert at night. Opens very quiet: a lone breathy reed flute over a low held cello note, a soft frame drum like a small heartbeat, wind, patient and solemn"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Sablon",
+ "sub": "Geomancy for the Atari 2600",
+ "poster": 2,
+ "play": {
+  "steps": "steps.txt",
+  "wander": "_",
+  "seconds": 147
+ },
+ "moments": [
+  10.0,
+  86.0,
+  22.0,
+  94.6,
+  106.5,
+  114.5,
+  119.0,
+  129.5,
+  132.2,
+  72.3,
+  139.2
+ ],
+ "closing": 123.3,
+ "hit": 143.0,
+ "hit_look": {
+  "zoom": [
+   2.0,
+   2.15
+  ],
+  "strip": [
+   0.84,
+   0.902
+  ],
+  "focus": [
+   0.45,
+   0.5
+  ]
+ },
+ "opening": 0.5,
+ "focus": [
+  0.5,
+  0.3
+ ],
+ "steady": 1.02
+}
