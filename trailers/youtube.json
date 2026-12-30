@@ -1151,6 +1151,30 @@
   }
  },
  {
+  "game": "bioron",
+  "title": "BIORON: biorhythms for the Atari 2600 | Trailer",
+  "hook": "On the day you were born, three waves set out. One very sure computer has been counting ever since, on an Atari 2600.",
+  "about": "Drop a coin and enter a birthday. The console counts every day you have lived, and prints a chart with three waves on it: 23 days for your body, 28 for your feelings and 33 for your mind. Then it reads the day to you, as an arcade computer of 1977 might have. Add a friend, and it says how far apart you are. A code on the screen sends the chart to your phone.\n\nBiorhythms were a craze in the 1970s. They have been tested many times, and they do not work. The sums are exact. The birthday in the trailer is the console's own, and all three of its waves really do start together again on 18 November 2035. Nothing here predicts anything.",
+  "cart": "64K cartridge, 1 or 2 players",
+  "url": "https://bioron-2600.retroverse.studio/",
+  "repo": "bioron-2600",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "bioron",
+   "biorhythm",
+   "biorhythms",
+   "1970s",
+   "fortune teller"
+  ],
+  "thumb": {
+   "words": "BIORON",
+   "art": 1,
+   "at": 40.6,
+   "zoom": 1.15,
+   "wide": 740
+  }
+ },
+ {
   "game": "long-haul",
   "title": "Long Haul: news travels at the speed of ships | Atari 2600 trailer",
   "hook": "An open-world space trader for the Atari 2600, with 256 quadrants and one sector no chart can fill.",
