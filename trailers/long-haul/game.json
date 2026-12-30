@@ -3,6 +3,12 @@
  "maker": "RetroVerse Studios",
  "address": "long-haul.retroverse.studio",
  "rom": "../long-haul/site/long-haul.bin",
+ "cart": "3E",
+ "play": {
+  "seconds": 78,
+  "steps": "_180 F6 _600 S6 _120 S6 _120 S6 _120 S6 _120 F6 _180 F6 _180 F6 _220 F6 _160 L6 _30 F6 _160 R6 _30 F6 _160 L6 _30 F6 _160 R6 _20 R6 _30 F6 _160 R6 _20 R6 _20 F6 _180 F6 _150 F6 _120 S6 _220 R6 _20 R6 _20 U6 _20 F6 _260 R6 _20 R6 _20 R6 _20 R6 _20 F6 _180 S6 _180 L6 _20 L6 _20 L6 _20 D6 _20 F6 _260",
+  "wander": "LRF"
+ },
  "story": [
   {
    "say": "News travels at the speed of ships."
@@ -36,19 +42,22 @@
   "about": "epic movie trailer score for one small freighter crossing an unknown galaxy. Opens very quiet: a faint radio beacon and one low organ note"
  },
  "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "opening": 1.2,
+ "steady": true,
  "moments": [
-  5.2,
-  8,
-  71,
-  25.3,
-  11.3,
-  72.3,
-  39,
-  6.7,
-  52.3,
-  10,
-  70.9
+  10.0,
+  17.5,
+  30.0,
+  32.5,
+  25.0,
+  47.5,
+  50.0,
+  15.0,
+  40.0,
+  22.5,
+  65.0
  ],
- "hit": 70.9,
+ "closing": 61.5,
+ "hit": 67.5,
  "poster": 1
 }

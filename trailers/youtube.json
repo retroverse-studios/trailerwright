@@ -1178,8 +1178,8 @@
   "game": "long-haul",
   "title": "Long Haul: news travels at the speed of ships | Atari 2600 trailer",
   "hook": "An open-world space trader for the Atari 2600, with 256 quadrants and one sector no chart can fill.",
-  "about": "Fly a small freighter. Plot a course, trade on old rumours, and follow a cartographer's ghost toward the one gap on every chart.\n\nThe whole galaxy grows from a single 16-bit number, and nothing in it travels faster than a ship. That includes the news. Long Haul is still being built, and you can play the work in progress.",
-  "cart": "32K cartridge, 1 player, still being built",
+  "about": "Fly a small freighter. Plot a course, trade on old rumours, and follow a cartographer's ghost toward the one gap on every chart.\n\nThe whole galaxy grows from a single 16-bit number, and nothing in it travels faster than a ship. That includes the news. At the end, a code on the television opens your whole voyage on your phone: the route on the chart, and where the profit came from.\n\nIt plays free in your browser, with a manual, a strategy guide and a hint book on its page.",
+  "cart": "64K cartridge, 1 player",
   "url": "https://long-haul.retroverse.studio/",
   "repo": "long-haul",
   "playlist": "Adventures",
@@ -1194,7 +1194,6 @@
    "at": 28,
    "zoom": 1.18,
    "light": 1.5
-  },
-  "check": "It says the game is still being built. Change that if it is finished by now."
+  }
  }
 ]
