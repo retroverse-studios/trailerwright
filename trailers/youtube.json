@@ -1175,6 +1175,28 @@
   }
  },
  {
+  "game": "points-and-crossings",
+  "title": "Points & Crossings: three tracks, no brakes | Atari 2600 trailer",
+  "hook": "Three railway tracks, something coming on one of them, and you cannot stop running. A new game for the Atari 2600.",
+  "about": "Change tracks, jump what is low, and go round the rest. A rail turns red before you can see what is on it. A ramp throws you high enough to clear anything, but look for the shadows first: no shadow, and the coins behind it are on the track, not in the air. A lightning bolt doubles your coins and makes you faster.\n\nThere are four places, by day and by night: a city, a safari, open water and space. So it is not always a train.\n\nRunning along three railway tracks is the idea of Subway Surfers, by Kiloo and SYBO, and the bends come from Larry Miller's Enduro. This is an early build. It plays free in your browser, with a manual, a strategy guide, and a box and posters to print on its page.",
+  "cart": "64K cartridge, 1 player",
+  "url": "https://points-and-crossings.retroverse.studio/",
+  "repo": "points-and-crossings",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "endless runner",
+   "running game",
+   "trains",
+   "railway"
+  ],
+  "thumb": {
+   "words": "Points &\nCrossings",
+   "art": 0,
+   "at": 25,
+   "zoom": 1.15
+  }
+ },
+ {
   "game": "long-haul",
   "title": "Long Haul: news travels at the speed of ships | Atari 2600 trailer",
   "hook": "An open-world space trader for the Atari 2600, with 256 quadrants and one sector no chart can fill.",
