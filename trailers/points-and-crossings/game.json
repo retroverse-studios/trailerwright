@@ -1,0 +1,71 @@
+{
+ "title": "Points &\nCrossings",
+ "name": "Points & Crossings",
+ "maker": "RetroVerse Studios",
+ "address": "points-and-crossings.retroverse.studio",
+ "rom": "../points-and-crossings/site/points-and-crossings.bin",
+ "cart": "64k_EF",
+ "story": [
+  {
+   "say": "Three tracks. And no way to stop."
+  },
+  {
+   "say": "Something is coming on one of them."
+  },
+  {
+   "say": "It is not always a train."
+  }
+ ],
+ "cards": [
+  "Change tracks",
+  "Jump the shark",
+  "Trust the ramp?"
+ ],
+ "art": [
+  {
+   "file": "../points-and-crossings/art/wide.png",
+   "look": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "file": "../points-and-crossings/art/space.png"
+  },
+  {
+   "file": "../points-and-crossings/art/safari.png"
+  }
+ ],
+ "music": {
+  "genre": "epic orchestral action chase trailer",
+  "about": "urgent movie trailer score about running from a train. Opens very quiet: a steady ticking pulse like wheels on rails, far off low brass, one held string note"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Points and Crossings",
+ "sub": "A running game for the Atari 2600",
+ "poster": 0,
+ "play": {
+  "steps": "steps.txt",
+  "wander": "_",
+  "seconds": 113
+ },
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "steady": 1.0,
+ "moments": [
+  13.0,
+  20.8,
+  83.6,
+  55.9,
+  31.4,
+  49.6,
+  70.7,
+  62.1,
+  91.4,
+  99.8,
+  109.0
+ ],
+ "hit": 51.5
+}
