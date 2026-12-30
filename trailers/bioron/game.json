@@ -1,0 +1,83 @@
+{
+ "title": "BIORON",
+ "maker": "RetroVerse Studios",
+ "address": "bioron-2600.retroverse.studio",
+ "cart": "3E",
+ "rom": "../bioron-2600/build/bioron.bin",
+ "story": [
+  {
+   "say": "On the day you were born, three waves set out."
+  },
+  {
+   "say": "One machine has been counting ever since."
+  },
+  {
+   "say": "And now, they meet again."
+  }
+ ],
+ "cards": [
+  "Drop a coin",
+  "Bring a friend",
+  "Believe nothing"
+ ],
+ "art": [
+  {
+   "file": "../bioron-2600/art/pram.png",
+   "width": 1,
+   "look": [
+    0.5,
+    0.1
+   ]
+  },
+  {
+   "file": "../bioron-2600/art/machine.png",
+   "width": 1,
+   "look": [
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "file": "../bioron-2600/art/waves.png",
+   "width": 1,
+   "look": [
+    0.5,
+    0.3
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral trailer with 1970s analogue synthesizer",
+  "about": "epic movie trailer score about three colossal ocean waves and a cheerful, very confident computer from 1977. Opens very quiet: a lone warm analogue synthesizer pulse like a machine counting, a soft low cello note, a distant sea swell, patient and full of wonder"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Bioron",
+ "sub": "Biorhythms for the Atari 2600",
+ "poster": 2,
+ "play": {
+  "steps": "steps.txt",
+  "wander": "_",
+  "seconds": 86
+ },
+ "focus": [
+  0.5,
+  0.35
+ ],
+ "steady": 1.04,
+ "moments": [
+  12.6,
+  7.8,
+  48.2,
+  53.3,
+  28.4,
+  34.2,
+  37.0,
+  17.6,
+  22.5,
+  50.4,
+  39.6
+ ],
+ "closing": 70.3,
+ "hit": 78.2,
+ "opening": 0.5
+}
