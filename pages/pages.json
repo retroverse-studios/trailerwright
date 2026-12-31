@@ -6,6 +6,10 @@
       "to": "making-trailers.html"
     },
     {
+      "from": "trailers/deep-six/SCRIPT.md",
+      "to": "deep-six-script.html"
+    },
+    {
       "from": "AI-USE.md",
       "to": "ai-use.html"
     },
