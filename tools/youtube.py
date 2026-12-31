@@ -9,6 +9,9 @@ The order of youtube.json is the order of release: move an entry and run this ag
 Two go out a week, on the DAYS below. An entry with "posted": "2026-12-22" went out on that day,
 and one with "scheduled" is already in YouTube Studio with that date, so neither moves. The rest take the next free days from START, so if a week is missed, move START and run this again.
 
+The playlists' titles and descriptions are in trailers/playlists.json. "playlist" in youtube.json is a
+playlist's "name" there.
+
 "thumb" in youtube.json:
   words   the name, broken into lines        art    which painting: 0 to 2, or a file name
   at      the second of the film to show     side   where the words go: left, or right
@@ -36,6 +39,8 @@ HOME = "https://2600.retroverse.studio/"
 START = dt.date(2027, 2, 2)                                 # the first day for a trailer not posted or scheduled yet
 DAYS = (1, 4)                                               # Tuesday and Friday; Monday is 0
 ALWAYS = ["atari 2600", "atari 2600 homebrew", "new atari 2600 games", "atari vcs", "homebrew", "retro gaming", "game trailer", "retroverse studios"]
+
+PLAYLISTS = json.loads((ROOT / "trailers" / "playlists.json").read_text())
 
 
 def font(size):
@@ -174,7 +179,10 @@ def check(entries):
     made = {p.parent.name for p in (ROOT / "trailers").glob("*/game.json")} | {"last-spur"}
     names = [e["game"] for e in entries]
     bad += [f"{n}: no entry in youtube.json" for n in made - set(names)] + [f"{n}: in youtube.json twice" for n in set(names) if names.count(n) > 1]
+    lists = {p["name"] for p in PLAYLISTS}
     for e in entries:
+        if e["playlist"] not in lists:
+            bad.append(f"{e['game']}: no playlist called {e['playlist']} in playlists.json")
         text = e["title"] + description(e)
         for wrong, why in ((len(e["title"]) > 75, "title is over 75 letters, so it will be cut short"), (len(description(e)) > 5000, "description is too long"),
                            (len(tags(e)) > 480, "too many tags"), ("<" in text or ">" in text, "YouTube refuses < and >"),
@@ -211,24 +219,32 @@ def page(entries):
 <h3>Tags <button>Copy</button></h3><pre>{q(tags(e))}</pre>
 <p>Playlist: <b>{q(e['playlist'])}</b> &nbsp; Files: <code>build/youtube/{d}/</code> &nbsp; <a href="{d}/{e['game']}-trailer.mp4">Watch the film</a></p>
 </div></div></section>""")
+    first = {}
+    for e, day in zip(entries, days):
+        first.setdefault(e["playlist"], f"{e['thumb']['words'].replace(chr(10), ' ')}, {day.day} {day:%B %Y}")
+    lists = "\n".join(f"""<details><summary>{q(p['name'])} (first: {q(first.get(p['name'], 'none yet'))})</summary>
+<h3>Title <button>Copy</button></h3><pre>{q(p['title'])}</pre>
+<h3>Description <button>Copy</button></h3><pre>{q(p['description'])}</pre>{f'<p>{q(p["note"])}</p>' if p.get('note') else ''}</details>""" for p in PLAYLISTS)
     (Y / "index.html").write_text("""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YouTube, two trailers a week</title>
 <style>body{font:16px/1.5 system-ui;margin:0 auto;max-width:1240px;padding:24px;background:#15110f;color:#ece2d0}a{color:#ffd060}h1{margin-bottom:0}
 section{border-top:1px solid #4a3f36;padding:20px 0}h2{margin:0 0 12px;color:#ffd060}h3{margin:14px 0 4px;font-size:15px}.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px}
-img{width:100%;border-radius:10px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#241d19;padding:10px 12px;border-radius:8px;margin:0}.long{max-height:220px;overflow:auto}
+img{width:100%;border-radius:10px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#241d19;padding:10px 12px;border-radius:8px;margin:0}details details{margin:8px 0 8px 20px}summary{cursor:pointer}.long{max-height:220px;overflow:auto}
 button{font:inherit;font-size:14px;margin-left:8px;padding:2px 12px;border-radius:6px;border:0;background:#ffd060;color:#15110f;cursor:pointer}.check{background:#5b2d12;padding:8px 12px;border-radius:8px;margin:0}
 input{width:20px;height:20px;vertical-align:-3px}.done .row{display:none}@media(max-width:800px){.row{grid-template-columns:1fr}}</style>
 <h1>Two trailers a week</h1><p>Tuesdays and Fridays. Tick one when it is posted or scheduled and it folds away. This browser remembers.</p>
 <details open><summary><b>Once, before the first upload</b></summary><ol>
 <li>Verify the channel's phone number at youtube.com/verify. Without it YouTube will not take your own thumbnails.</li>
 <li>Turn on advanced features in Studio, under Settings, Channel, Feature eligibility. Without them the links in descriptions cannot be clicked.</li>
-<li>Make these playlists: PLAYLISTS.</li></ol></details>
+</ol></details>
+<details open><summary><b>The playlists</b></summary><p>Make each one when its first trailer goes up. Each title starts with the name shown on the trailers below.</p>
+PLAYLISTS</details>
 <details open><summary><b>Each trailer</b></summary><ol>
 <li>Drop the film from the trailer's folder into YouTube Studio. Paste the title, the description and the tags, and add the thumbnail and the playlist.</li>
 <li>Audience: not made for kids. Category: Gaming.</li>
 <li>AI use: Yes. YouTube asks for this when a video has music made with AI, and says it does not limit who sees the video.</li>
 <li>Subtitles: upload captions.vtt, with timing, in English.</li>
 <li>Visibility: choose Schedule and give it the date shown here. Several can be done in one sitting.</li></ol></details>
-""".replace("PLAYLISTS", q("; ".join(dict.fromkeys(e["playlist"] for e in entries)))) + "\n".join(out) + """
+""".replace("PLAYLISTS", lists) + "\n".join(out) + """
 <script>document.addEventListener('click',async e=>{if(e.target.tagName!=='BUTTON')return;const t=e.target.parentNode.nextElementSibling.textContent;
 await navigator.clipboard.writeText(t);e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy',1500)});
 for(const c of document.querySelectorAll('input')){const s=c.closest('section'),k='yt-'+c.dataset.k;c.checked=!!localStorage[k];s.classList.toggle('done',c.checked);

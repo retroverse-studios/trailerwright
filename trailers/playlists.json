@@ -1,0 +1,43 @@
+[
+ {
+  "name": "Adventures",
+  "title": "Adventures: new Atari 2600 games with somewhere to explore",
+  "description": "Places to explore on an Atari 2600: a Western, sunken wrecks, dungeons and more."
+ },
+ {
+  "name": "Arcade, puzzles and songs",
+  "title": "Arcade, puzzles and songs: quick new games for the Atari 2600",
+  "description": "Quick games, puzzles and singalongs for the Atari 2600."
+ },
+ {
+  "name": "Building and strategy",
+  "title": "Building and strategy: towns, rivals and a ship on an Atari 2600",
+  "description": "Raise a town, outbuild a rival or pay off a ship, on an Atari 2600."
+ },
+ {
+  "name": "The Deep Six",
+  "title": "The Deep Six: six Atari 2600 games, one journey",
+  "description": "Six new games for the Atari 2600, each on a plain 4K cartridge. Together they make one trip through the world: down through the sea and the rock, round the centre, and up and out on the far side.\n\nIn story order: Soundings, Downclimb, Undercut, Piton, Rail Ghost, Cloudbase. The rest of the trailers are on their way.\n\nPlay all six free in your browser: https://deep-six.retroverse.studio/",
+  "note": "Set its order to Manual, and drag the games into story order as they come out. After Cloudbase, take out the line that says the rest are on their way."
+ },
+ {
+  "name": "The Fortune Machines",
+  "title": "The Fortune Machines: eight fortune tellers for the Atari 2600",
+  "description": "Eight fortune-telling toys for the Atari 2600: numbers, stars, cards, coins, sand, waves and runes. Just for fun."
+ },
+ {
+  "name": "Make and explore",
+  "title": "Make and explore: make your own Atari 2600 games and pictures",
+  "description": "Make your own Atari 2600 games and pictures, and explore the world around them."
+ },
+ {
+  "name": "Labs and life",
+  "title": "Labs and life: AI, codebreaking and living cells on an Atari 2600",
+  "description": "Hands-on labs and living cells on an Atari 2600."
+ },
+ {
+  "name": "Keepers",
+  "title": "Keepers: six Atari 2600 games about running a place",
+  "description": "Six Atari 2600 games about looking after a place through good years and bad."
+ }
+]
