@@ -10,6 +10,8 @@ changed are remade. In it:
 
     title, maker, address      words for the cards; "end" is the last card
     name                       the title on one line, for the web page, when the card breaks it in the middle of a name
+    halves                     true joins each pair of frames, for a game that draws two things in turn. Rail Ghost
+                               draws the cart in one frame and the ghost in the next
     rom, cart, seed            the cartridge, its bank switching if it is not recognised, another robot run
     play                       direct the robot: {"steps": "_60 F6 (R40 F6)*3", "wander": "LRF", "seconds": 75}. Hold
                                U D L R (stick), F (fire), S (Select), X (Reset) or _ (nothing) for so many frames.
@@ -25,7 +27,8 @@ changed are remade. In it:
     sub                        the line under the title, if not "For the Atari 2600"
     voice                      a voice on the Voicebox server
     music                      {"file": "take1.mp3"} from build/music/GAME, or {"genre", "about"} to compose one
-                               "hush": [[20, 29]] silences it for those seconds, for a shot with music of its own
+                               "hush": [[20, 29]] silences it for those seconds, for a shot with music of its own,
+                               and "fill": false leaves the gaps empty, for a score with a silence in it
     credit                     what generative AI models made, for the last card
     unbroken                   true shows the ten seconds before the big moment in one shot, with no zoom, for a game
                                whose moves take time to see. It uses the first three moments and the hit
@@ -69,16 +72,20 @@ def stale(mark, *what):
     return lambda: (mark.parent.mkdir(parents=True, exist_ok=True), mark.write_text(now))
 
 
-def play(name, g):
+def play(name, g, folder=None):
     out, rom, how = B / "clips" / name, (ROOT / g["rom"]).resolve(), g.get("play", {})
     if how.get("steps", "").endswith(".txt"):
-        how = {**how, "steps": " ".join((ROOT / "trailers" / name / how["steps"]).read_text().split())}
+        how = {**how, "steps": " ".join((ROOT / "trailers" / (folder or name) / how["steps"]).read_text().split())}
     done = stale(out / ".made", hashlib.sha256(rom.read_bytes()).hexdigest(), g.get("cart"), g.get("seed", 1), how, (ROOT / "app/play.js").read_text(), (ROOT / "tools/robot.mjs").read_text())
     if done:
         run("node", B / "robot.mjs", rom, out, "--seed", g.get("seed", 1), *(["--cart", g["cart"]] if g.get("cart") else []),
             *[x for k, v in how.items() for x in (f"--{k}", v)])
         done()
-    return json.loads((out / "play.json").read_text())
+    meta = json.loads((out / "play.json").read_text())
+    if g.get("halves") and not meta.get("halves"):
+        meta["halves"] = True
+        (out / "play.json").write_text(json.dumps(meta))
+    return meta
 
 
 def moments(name, meta):
@@ -170,7 +177,9 @@ def music(name, g):
     # If it starts late or dies away before the last card, its own quiet opening fills the gap.
     late = e[int((start + 47 - at) * 50):int((start + 51 - at) * 50)]
     fill = [[0, round(at + 1.5, 2)]] if at > 1 else []
-    if len(late) < 150 or np.sqrt((late ** 2).mean()) < 0.03:
+    if m.get("fill") is False:
+        fill = []
+    elif len(late) < 150 or np.sqrt((late ** 2).mean()) < 0.03:
         fill.append([44.5, 8.0])
     open_from = next((i for i, v in enumerate(e) if v > 0.006), 0) / 50
     quiet = np.sqrt((e[int(open_from * 50):int(open_from * 50) + 400] ** 2).mean())
@@ -261,7 +270,7 @@ def one(name, flags):
                 m.unlink()
     meta = play(name, g) if "rom" in g else {}
     for k, more in g.get("also", {}).items():
-        play(f"{name}-{k}", more)
+        play(f"{name}-{k}", more, name)
     if "--moments" in flags:
         return moments(name, meta)
     work = B / "make" / name

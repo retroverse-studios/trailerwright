@@ -11,6 +11,7 @@
   ["twenty-seven-fields", "Twenty-Seven Fields", "An open world where the war starts again at every bell. Still being built", "https://twenty-seven-fields.retroverse.studio/"],
   ["mind-the-walls", "Mind the Walls", "An open world where every room you leave is rebuilt behind you. Still being built", "https://mind-the-walls.retroverse.studio/"]]},
  {"group": "The Deep Six", "films": [
+  ["deep-six", "The Deep Six", "All six games in one trip, from the sea to the far-side sky", "https://deep-six.retroverse.studio/", {"go": "See all six"}],
   ["soundings", "Soundings", "Game 1 of 6, on a plain 4K cartridge", "https://deep-six.retroverse.studio/soundings/"],
   ["downclimb", "Downclimb", "Game 2 of 6, on a plain 4K cartridge", "https://deep-six.retroverse.studio/downclimb/"],
   ["undercut", "Undercut", "Game 3 of 6, on a plain 4K cartridge", "https://deep-six.retroverse.studio/undercut/"],

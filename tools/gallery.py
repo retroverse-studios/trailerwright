@@ -33,7 +33,7 @@ for k, g in enumerate(json.loads((ROOT / "trailers" / "gallery.json").read_text(
         go = html.escape(more.get("go", "Play it"))
         extra = "".join(f' data-{a}="{html.escape(more[a])}"' for a in ("go", "made") if a in more)
         cards.append(f"""          <article class="film" id="{name}">
-            <a class="rv-card" data-trailer data-page="{page}"{extra} data-captions="{page}trailer/{name}.vtt" href="{page}trailer/{name}.mp4" aria-label="Watch the {t} trailer">
+            <a class="rv-card" data-trailer data-page="{page}"{extra} data-captions="{page}trailer/{name}.vtt" href="{page}trailer/{name}.mp4" aria-label="Watch the {t.removeprefix("The ")} trailer">
               <img src="img/trailers/{name}.jpg" width="640" height="360" alt="" loading="lazy">
               <span class="rv-play" aria-hidden="true"></span><span class="rv-label"><span>{t}</span><span>{long}</span></span>
             </a>

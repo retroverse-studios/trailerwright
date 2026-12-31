@@ -44,7 +44,7 @@ def card(name, many, kind, entry):
     words = f"{title.split(': ')[-1]}: the trailer" if many else "Watch the trailer"
     s = seconds(name)
     made = f' data-made="{html.escape(entry["made"])}"' if "made" in entry else ""
-    link = f'data-trailer data-captions="trailer/{name}.vtt" href="trailer/{name}.mp4"{made} aria-label="Watch the {title} trailer, {s} seconds"'
+    link = f'data-trailer data-captions="trailer/{name}.vtt" href="trailer/{name}.mp4"{made} aria-label="Watch the {title.removeprefix("The ")} trailer, {s} seconds"'
     play = '<span class="rv-play" aria-hidden="true"></span>'
     if kind == "button":
         return f'<a class="{entry["class"]}" data-poster="trailer/{name}.jpg" {link}>{words} <span class="rv-time">0:{s}</span></a>'

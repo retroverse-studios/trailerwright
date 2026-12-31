@@ -1,0 +1,447 @@
+{
+ "title": "The Deep Six",
+ "address": "deep-six.retroverse.studio",
+ "length": 52.5,
+ "say": {
+  "sounding": [
+   2.9,
+   "A ship took a sounding over the deepest water on the chart."
+  ],
+  "answered": [
+   7.5,
+   "The sea floor answered. Then something under it did."
+  ],
+  "somebody": [
+   11.35,
+   "Somebody has to go and see."
+  ],
+  "sea": [
+   13.9,
+   "Down through the sea."
+  ],
+  "rope": [
+   17.5,
+   "Down a rope that somebody left."
+  ],
+  "rock": [
+   21.1,
+   "Down through the rock."
+  ],
+  "middle": [
+   24.4,
+   "To the middle of the world."
+  ],
+  "round": [
+   27.6,
+   "And round it."
+  ],
+  "way_out": [
+   31.6,
+   "There is only one way out."
+  ],
+  "far": [
+   34.3,
+   "The far side."
+  ],
+  "title": [
+   45.75,
+   "The Deep Six."
+  ]
+ },
+ "noises": [
+  {
+   "kind": "wind",
+   "at": 0,
+   "for": 24,
+   "volume": 0.35
+  },
+  {
+   "kind": "boom",
+   "at": 11.25,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 31.5,
+   "volume": 0.7
+  },
+  {
+   "kind": "boom",
+   "at": 41.25,
+   "volume": 0.9
+  },
+  {
+   "kind": "boom",
+   "at": 45.35,
+   "volume": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "card": "RETROVERSE STUDIOS",
+   "small": "PRESENTS",
+   "size": 76,
+   "small_size": 32,
+   "in": "fade",
+   "in_time": 1.0,
+   "out": "fade"
+  },
+  {
+   "at": 2.5,
+   "art": "deep-six/0",
+   "over": "A SHIP TOOK A SOUNDING OVER THE DEEPEST WATER ON THE CHART",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1,
+    1.14
+   ],
+   "in": "fade",
+   "in_time": 0.8
+  },
+  {
+   "at": 7.25,
+   "art": "deep-six/1",
+   "over": "THE SEA FLOOR ANSWERED. THEN SOMETHING UNDER IT DID",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.02,
+    1.16
+   ],
+   "in": "fade",
+   "in_time": 0.4
+  },
+  {
+   "at": 11.25,
+   "card": "SOMEBODY HAS TO GO",
+   "size": 120,
+   "in": "flash"
+  },
+  {
+   "at": 13.25,
+   "clip": "deep-six-soundings/play",
+   "from": 11.0,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.08
+   ],
+   "over": "DOWN THROUGH THE SEA",
+   "caption": true,
+   "size": 58,
+   "y": 0.86
+  },
+  {
+   "at": 17.25,
+   "clip": "deep-six-downclimb/play",
+   "from": 8.55,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.08
+   ],
+   "over": "DOWN A ROPE SOMEBODY LEFT",
+   "caption": true,
+   "size": 58,
+   "y": 0.12
+  },
+  {
+   "at": 20.75,
+   "clip": "deep-six-undercut/play",
+   "from": 28.5,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.08
+   ],
+   "over": "DOWN THROUGH THE ROCK",
+   "caption": true,
+   "size": 58,
+   "y": 0.86
+  },
+  {
+   "at": 24.25,
+   "art": "deep-six/2",
+   "over": "TO THE MIDDLE OF THE WORLD",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.02,
+    1.12
+   ],
+   "in": "fade",
+   "in_time": 0.3
+  },
+  {
+   "at": 26.5,
+   "clip": "deep-six-piton/play",
+   "from": 8.35,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "at": 31.5,
+   "card": "THERE IS ONLY\nONE WAY OUT",
+   "size": 120,
+   "in": "flash"
+  },
+  {
+   "at": 33.25,
+   "clip": "deep-six-rail-ghost/play",
+   "from": 38.1,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1,
+    1.08
+   ],
+   "over": "THE FAR SIDE",
+   "caption": true,
+   "size": 58,
+   "y": 0.86
+  },
+  {
+   "at": 37.25,
+   "clip": "deep-six-soundings/play",
+   "from": 16.4,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 37.9,
+   "clip": "deep-six-downclimb/play",
+   "from": 10.6,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 38.55,
+   "clip": "deep-six-undercut/play",
+   "from": 38.0,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 39.2,
+   "clip": "deep-six-piton/play",
+   "from": 19.2,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 39.85,
+   "clip": "deep-six-rail-ghost/play",
+   "from": 41.2,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 40.5
+  },
+  {
+   "at": 41.25,
+   "clip": "deep-six-cloudbase/play",
+   "from": 24.3,
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "sound": 0.8,
+   "zoom": [
+    1.2,
+    1.0
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 45.35,
+   "art": "deep-six/3",
+   "dim": 0.42,
+   "zoom": [
+    1.14,
+    1.0
+   ],
+   "over": "THE DEEP SIX",
+   "small": "SIX 4K GAMES FOR THE ATARI 2600, ONE JOURNEY",
+   "size": 200,
+   "small_size": 42,
+   "in": "flash",
+   "out": "fade"
+  },
+  {
+   "at": 48.25,
+   "card": "PLAY ALL SIX FREE IN YOUR BROWSER",
+   "small": "deep-six.retroverse.studio",
+   "size": 60,
+   "small_size": 46,
+   "in": "fade",
+   "in_time": 0.4,
+   "out": "fade",
+   "out_time": 0.9,
+   "foot": "Game footage recorded from the cartridges\nPaintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+  }
+ ],
+ "art": [
+  {
+   "file": "../deep-six/games/01-soundings/art/boxart-b.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../deep-six/art/series-key.png",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "../deep-six/games/04-piton/art/boxart-b.png",
+   "focus": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "file": "../deep-six/games/06-cloudbase/art/boxart-a.png",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  }
+ ],
+ "music": {
+  "file": "score.wav",
+  "hit": 41.25,
+  "fill": false,
+  "composed": {
+   "dark1": {
+    "genre": "cinematic orchestral dark deep sea trailer",
+    "key": "C minor",
+    "seed": 1,
+    "seconds": 42,
+    "about": "Movie trailer score for a journey down through black water, a shaft and solid rock to the middle of the world. Opens almost silent: deep water, one very low held note, empty space. A slow low pulse begins and gets heavier and closer. Low strings, low drums and dark choir pile up, faster and faster, a rising tide with no release, and at the very end it is cut off dead"
+   },
+   "bright1": {
+    "genre": "cinematic orchestral soaring triumphant trailer",
+    "key": "C major",
+    "seed": 1,
+    "seconds": 13,
+    "about": "The moment a movie hero comes out of the dark into a wide blue sky. Begins at once, on the first beat, with one gigantic major key orchestral hit: full brass, choir, cymbals and bells. Then a soaring joyful melody in strings and horns, wide open, rising, and one last great major chord that rings out into silence"
+   }
+  }
+ },
+ "poster": 1,
+ "also": {
+  "soundings": {
+   "rom": "../deep-six/hub/soundings/soundings.bin"
+  },
+  "downclimb": {
+   "rom": "../deep-six/hub/downclimb/downclimb.bin",
+   "play": {
+    "steps": "downclimb.txt",
+    "wander": "_",
+    "seconds": 45
+   }
+  },
+  "undercut": {
+   "rom": "../deep-six/hub/undercut/undercut.bin",
+   "play": {
+    "steps": "_150 F6 _60",
+    "wander": "LRDDD"
+   }
+  },
+  "piton": {
+   "rom": "../deep-six/hub/piton/piton.bin",
+   "play": {
+    "steps": "../piton/steps.txt",
+    "seconds": 32
+   }
+  },
+  "rail-ghost": {
+   "rom": "../deep-six/hub/rail-ghost/railghost.bin",
+   "halves": true,
+   "play": {
+    "steps": "rail-ghost.txt",
+    "wander": "_",
+    "seconds": 43.5
+   }
+  },
+  "cloudbase": {
+   "rom": "../deep-six/hub/cloudbase/cloudbase.bin",
+   "play": {
+    "steps": "cloudbase.txt",
+    "wander": "_",
+    "seconds": 61.8
+   }
+  }
+ }
+}

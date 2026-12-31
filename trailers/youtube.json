@@ -413,6 +413,35 @@
   "check": "The description says it is an early build."
  },
  {
+  "game": "deep-six",
+  "title": "The Deep Six: six new games, one journey | Atari 2600 trailer",
+  "hook": "Something under the deepest sea answered a ship. Six new Atari 2600 games go down to find it.",
+  "about": "One trip through the world, told by six games. A submarine goes down a trench. A climber goes down a shaft, and then a digger goes down through the rock. In the middle there is only a rope. A mine cart goes out on the far side, and a wing goes up.\n\nEach game is different, and each one fits a plain 4K cartridge. Play them in any order, or in story order: Soundings, Downclimb, Undercut, Piton, Rail Ghost, Cloudbase.",
+  "play": "Play all six free in your browser, or download the cartridges",
+  "made": "The gameplay is recorded from all six games, running in an emulator, with a program playing.",
+  "cart": "Six 4K cartridges, 1 player",
+  "url": "https://deep-six.retroverse.studio/",
+  "repo": "deep-six",
+  "playlist": "The Deep Six",
+  "tags": [
+   "the deep six",
+   "series",
+   "4k",
+   "adventure",
+   "submarine",
+   "caving"
+  ],
+  "thumb": {
+   "words": "The Deep\nSix",
+   "art": 0,
+   "show": [
+    "deep-six/1",
+    "deep-six/2",
+    "deep-six/3"
+   ]
+  }
+ },
+ {
   "game": "soundings",
   "title": "Soundings: a submarine, a ping and the dark | Atari 2600 trailer",
   "hook": "You can only see the trench by sonar, and every ping costs you air.",
