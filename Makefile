@@ -42,6 +42,7 @@ plans: node_modules
 	$(BUNDLE) tools/plans/esperon.mjs && node build/plans/esperon.mjs ../esperon-2600/site/esperon.bin ../esperon-2600/build/esperon.sym > build/plans/esperon.txt && mv build/plans/esperon.txt trailers/esperon/steps.txt
 	$(BUNDLE) tools/plans/sablon.mjs && node build/plans/sablon.mjs ../sablon-2600/site/sablon.bin ../sablon-2600/build/sablon.sym > build/plans/sablon.txt && mv build/plans/sablon.txt trailers/sablon/steps.txt
 	$(BUNDLE) tools/plans/bioron.mjs && node build/plans/bioron.mjs ../bioron-2600/build/bioron.bin ../bioron-2600/build/bioron.sym > build/plans/bioron.txt && mv build/plans/bioron.txt trailers/bioron/steps.txt
+	$(BUNDLE) tools/plans/runon.mjs && node build/plans/runon.mjs ../runon-2600/site/runon.bin ../runon-2600/build/runon.sym > build/plans/runon.txt && mv build/plans/runon.txt trailers/runon/steps.txt
 	$(BUNDLE) tools/plans/points-and-crossings.mjs && node build/plans/points-and-crossings.mjs ../points-and-crossings/build/points.bin ../points-and-crossings/build/points.sym 5 5 > build/plans/points-and-crossings.txt && mv build/plans/points-and-crossings.txt trailers/points-and-crossings/steps.txt
 	python3 -B tools/plans/please-go-on.py > build/plans/please-go-on.txt && mv build/plans/please-go-on.txt trailers/please-go-on/steps.txt
 	python3 -B tools/plans/piton.py 26 > build/plans/piton.txt && mv build/plans/piton.txt trailers/piton/steps.txt

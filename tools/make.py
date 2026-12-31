@@ -244,7 +244,7 @@ def seconds(f):
 
 def captions(name, g, at):
     stamp = lambda t: f"00:{int(t // 60):02d}:{t % 60:06.3f}"
-    said, starts, rows = lines(g), sorted(at.values()), ["WEBVTT", ""]
+    said, starts, rows = {**lines(g), "title": g.get("name", g["title"]).replace("\n", " ")}, sorted(at.values()), ["WEBVTT", ""]     # as it is spelled, not as it is said
     for k, t in at.items():
         until = min([t + seconds(B / "voice" / name / f"{k}.wav") - 0.3] + [s - 0.05 for s in starts if s > t])
         rows += [f"{stamp(t)} --> {stamp(until)}", said[k], ""]

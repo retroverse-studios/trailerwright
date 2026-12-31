@@ -1,0 +1,97 @@
+{
+ "title": "RUNON",
+ "maker": "RetroVerse Studios",
+ "address": "runon-2600.retroverse.studio",
+ "cart": "3E",
+ "rom": "../runon-2600/site/runon.bin",
+ "story": [
+  {
+   "say": "In the middle of the world, there stands a tree."
+  },
+  {
+   "say": "One squirrel carries all its messages."
+  },
+  {
+   "say": "And it has one for you."
+  }
+ ],
+ "cards": [
+  "Shake the bag",
+  "Draw three",
+  "Argue with them"
+ ],
+ "art": [
+  {
+   "file": "../runon-2600/art/tree.png",
+   "width": 1,
+   "look": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "file": "../runon-2600/art/squirrel.png",
+   "width": 1,
+   "look": [
+    0.6,
+    0.15
+   ]
+  },
+  {
+   "file": "../runon-2600/art/bag.png",
+   "width": 1,
+   "look": [
+    0.5,
+    0.55
+   ]
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral northern epic trailer",
+  "about": "epic movie trailer score about a very small squirrel with a very important message, running down a tree as tall as the sky. Opens very quiet: a lone wooden flute over a low held cello note, and a soft hand drum like a small quick heartbeat that never stops and slowly grows, patient and full of wonder, one long steady climb with no pauses"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "say_title": "Roo-non",
+ "sub": "Runes for the Atari 2600",
+ "poster": 2,
+ "play": {
+  "steps": "steps.txt",
+  "wander": "_",
+  "seconds": 119
+ },
+ "steady": 1.03,
+ "opening": 0.5,
+ "moments": [
+  9.3,
+  13.6,
+  20.45,
+  26.2,
+  48.25,
+  76.2,
+  53.7,
+  31.0,
+  57.0,
+  85.5,
+  7.05
+ ],
+ "closing": 94.1,
+ "hit": 98.0,
+ "hit_look": {
+  "zoom": [
+   1.95,
+   2.05
+  ],
+  "strip": [
+   0.7214,
+   0.8464
+  ],
+  "focus": [
+   0.42,
+   0.5
+  ]
+ },
+ "focus": [
+  0.5,
+  0.3
+ ]
+}
