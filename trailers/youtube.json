@@ -44,14 +44,15 @@
    "art": "rider",
    "at": 40,
    "side": "right"
-  }
+  },
+  "posted": "2026-12-31"
  },
  {
   "game": "pick-and-mix",
   "title": "Pick & Mix: a party game for the Atari 2600 | Trailer",
   "hook": "A party game for the Atari 2600: a bag of small games, most with one button, and a podium after every one.",
-  "about": "Hold your button for seventeen seconds with no clock. Count what falls, and only then find out what you were meant to be counting. Get rid of the potato. Wait for the bell, and not the false one. Shoot the ducks in your own colour.\n\nOne to four players, with one joystick passed round if that is all you have, and a medal table after every game. Play it as a party, or walk along a board and play what you land on. This is an early build with twelve games. Five of them are in the trailer.",
-  "cart": "64K cartridge, 1 to 4 players, early build",
+  "about": "Hold your button for seventeen seconds with no clock. Count what falls, and only then find out what you were meant to be counting. Get rid of the potato. Wait for the bell, and not the false one. Shoot the ducks in your own colour.\n\nOne to four players, with one joystick passed round if that is all you have, and a medal table after every game. Play it as a party, or walk along a board and play what you land on. There are twelve games, and five of them are in the trailer.",
+  "cart": "64K cartridge, 1 to 4 players",
   "url": "https://pick-and-mix.retroverse.studio/",
   "repo": "pick-and-mix",
   "playlist": "Arcade, puzzles and songs",
@@ -68,7 +69,7 @@
    "at": 41.9,
    "zoom": 1.15
   },
-  "check": "The description says it is an early build with twelve games."
+  "scheduled": "2027-01-05"
  },
  {
   "game": "wake-diver",
@@ -92,7 +93,8 @@
    "art": 1,
    "at": 28,
    "zoom": 1.3
-  }
+  },
+  "scheduled": "2027-01-08"
  },
  {
   "game": "county-seat",
@@ -115,7 +117,8 @@
    "art": 0,
    "at": 40
   },
-  "check": "The description says it is an early build."
+  "check": "The description says it is an early build.",
+  "scheduled": "2027-01-12"
  },
  {
   "game": "points-and-crossings",
@@ -137,13 +140,14 @@
    "art": 0,
    "at": 25,
    "zoom": 1.15
-  }
+  },
+  "scheduled": "2027-01-15"
  },
  {
   "game": "piton",
   "title": "Piton: a swinging game with no jump button | Atari 2600 trailer",
-  "hook": "You cannot jump. Throw the piton, swing, and let go at the right moment.",
-  "about": "The floor fell away under your boots. Now you hang in the Hollow, a ring of 255 chambers round the centre of the world, and the pit glows below you like a furnace door.\n\nCross the gaps on a rope and follow the echo round the ring before your lamp burns out. Game 4 of The Deep Six, six games on plain 4K cartridges that tell one journey through the world.",
+  "hook": "You cannot jump. Throw the piton, swing, let go. Part four of The Deep Six, six games that tell one journey.",
+  "about": "The floor fell away under your boots. Now you hang in the Hollow, a ring of 255 chambers round the centre of the world, and the pit glows below you like a furnace door.\n\nCross the gaps on a rope and follow the echo round the ring before your lamp burns out.\n\nTHE DEEP SIX\nSix games, each on a plain 4K cartridge, make one trip through the world: down through the sea and the rock, round the centre, and up and out on the far side. Piton is the fourth, at the centre. All six are here: https://deep-six.retroverse.studio/",
   "cart": "4K cartridge, 1 player",
   "url": "https://deep-six.retroverse.studio/piton/",
   "repo": "deep-six",
@@ -159,7 +163,8 @@
    "art": 0,
    "at": 40
   },
-  "note": "In this trailer a program is playing. It found a long run of swings for the camera."
+  "note": "In this trailer a program is playing. It found a long run of swings for the camera.",
+  "scheduled": "2027-01-19"
  },
  {
   "game": "numeron",
@@ -182,7 +187,8 @@
    "art": 2,
    "at": 42.1,
    "zoom": 1.15
-  }
+  },
+  "scheduled": "2027-01-22"
  },
  {
   "game": "switchbox",
@@ -210,7 +216,8 @@
    "at": 42.3,
    "zoom": 1.15,
    "tag": "Radio, TV, games"
-  }
+  },
+  "scheduled": "2027-01-26"
  },
  {
   "game": "dot-and-dash",
@@ -233,7 +240,8 @@
    "at": 13,
    "zoom": 1.15
   },
-  "check": "It says the open-world trailer is still to come, so post this one first."
+  "check": "It says the open-world trailer is still to come, so post this one first.",
+  "scheduled": "2027-01-29"
  },
  {
   "game": "phosphor-deep",

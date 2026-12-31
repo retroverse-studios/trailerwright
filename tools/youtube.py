@@ -6,8 +6,8 @@ build/youtube/NN-GAME/ gets the full-size film, its captions, the thumbnail, the
 description. build/youtube/index.html shows them in order, with buttons that copy the words.
 The order of youtube.json is the order of release: move an entry and run this again.
 
-Two go out a week, on the DAYS below. An entry with "posted": "2026-12-22" went out on that day. The
-rest take the next free days from START, so if a week is missed, move START and run this again.
+Two go out a week, on the DAYS below. An entry with "posted": "2026-12-22" went out on that day,
+and one with "scheduled" is already in YouTube Studio with that date, so neither moves. The rest take the next free days from START, so if a week is missed, move START and run this again.
 
 "thumb" in youtube.json:
   words   the name, broken into lines        art    which painting: 0 to 2, or a file name
@@ -33,7 +33,7 @@ W, H = 1920, 1080
 FONT = "/System/Library/Fonts/Supplemental/Copperplate.ttc"
 GOLD, INK = (255, 208, 96), (16, 12, 10)
 HOME = "https://2600.retroverse.studio/"
-START = dt.date(2027, 1, 1)                                 # the first day for a trailer that is not posted yet
+START = dt.date(2027, 2, 2)                                 # the first day for a trailer not posted or scheduled yet
 DAYS = (1, 4)                                               # Tuesday and Friday; Monday is 0
 ALWAYS = ["atari 2600", "atari 2600 homebrew", "new atari 2600 games", "atari vcs", "homebrew", "retro gaming", "game trailer", "retroverse studios"]
 
@@ -188,8 +188,8 @@ def dates(entries):
     """The day each one goes out."""
     day, out = START, []
     for e in entries:
-        if e.get("posted"):
-            out.append(dt.date.fromisoformat(e["posted"]))
+        if e.get("posted") or e.get("scheduled"):
+            out.append(dt.date.fromisoformat(e.get("posted") or e["scheduled"]))
             continue
         while day.weekday() not in DAYS:
             day += dt.timedelta(1)
@@ -203,7 +203,7 @@ def page(entries):
     out, days = [], dates(entries)
     for i, e in enumerate(entries, 1):
         d = f"{i:02d}-{e['game']}"
-        out.append(f"""<section id="{d}"><h2><label><input type="checkbox" data-k="{e['game']}"> {i}. {q(e["thumb"]["words"].replace(chr(10), " "))}, {"posted " if e.get("posted") else ""}{days[i - 1]:%A} {days[i - 1].day} {days[i - 1]:%B %Y}</label></h2>
+        out.append(f"""<section id="{d}"><h2><label><input type="checkbox" data-k="{e['game']}"> {i}. {q(e["thumb"]["words"].replace(chr(10), " "))}, {"posted " if e.get("posted") else "scheduled for " if e.get("scheduled") else ""}{days[i - 1]:%A} {days[i - 1].day} {days[i - 1]:%B %Y}</label></h2>
 <div class="row"><img src="{d}/thumbnail.jpg" alt="" loading="lazy"><div>
 {f'<p class="check"><b>Check first:</b> {q(e["check"])}</p>' if e.get("check") else ""}
 <h3>Title <button>Copy</button></h3><pre>{q(e['title'])}</pre>
