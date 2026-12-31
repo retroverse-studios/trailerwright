@@ -34,11 +34,13 @@
  {
   "name": "Labs and life",
   "title": "Labs and life: AI, codebreaking and living cells on an Atari 2600",
-  "description": "Hands-on labs and living cells on an Atari 2600."
+  "description": "Hands-on labs and living cells on an Atari 2600.",
+  "note": "Put the Hands-on Labs series trailer first when it comes out."
  },
  {
   "name": "Keepers",
   "title": "Keepers: six Atari 2600 games about running a place",
-  "description": "Six Atari 2600 games about looking after a place through good years and bad."
+  "description": "Six Atari 2600 games about looking after a place through good years and bad.\n\nPlay all six free in your browser: https://keepers.retroverse.studio/",
+  "note": "Put the series trailer first when it comes out."
  }
 ]

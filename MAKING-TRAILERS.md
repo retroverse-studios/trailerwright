@@ -153,6 +153,17 @@ If the cartridges change, run the plans again before filming: `python3 -B tools/
 
 Neither Cartwright's page nor Cartridge Worlds' has a painting at the top, so each gets a "Watch the trailer" button in its row of buttons, and the film plays in place of the big picture below: the tab carousel on Cartwright's page, the map on the Cartridge Worlds hub. The hub is written by `tools/build.py` in that repo, which makes the button itself from `"trailer"` in `worlds/hub.json`; `place.py` only copies the files there. The line under the film says there is no cartridge footage in them.
 
+**The Hands-on Labs** is one film for four cartridges, and its script is in [`trailers/hands-on-labs/SCRIPT.md`](trailers/hands-on-labs/SCRIPT.md). It asks you to guess, waits, and then shows the answer.
+
+- **The play.** The CA, Security and AI Labs are played as in their own trailers. The Algorithms Lab sets its shelf to NEARLY SORTED, where quicksort comes last. The AI Lab goes through 41 titles to reach KWIBBLE, which was a real game.
+- **The score.** [`tools/plans/hands-on-labs-score.py`](tools/plans/hands-on-labs-score.py) joins two pieces and makes a clock from noise and sine waves. The music drops away at two of the answers. The last sound is the ant's feet, which are the clock again, smaller and quicker.
+
+**Keepers** is one film for six cartridges, and its script is in [`trailers/keepers/SCRIPT.md`](trailers/keepers/SCRIPT.md). The same small figure is in all six games, and the film is about that person.
+
+- **The camera.** `"follow": [66, 72, 200]` keeps whatever is that colour in the middle of a clip, as far as the picture goes. It is the blue of the keeper's trousers. With `"zoom": [1, 4]` and `"glide": true` a shot starts on the whole place and ends on the person.
+- **The cartridges.** Run `make roms` first. Five of the six are built with a busy board, so there is something to look after.
+- **The score.** [`tools/plans/keepers-score.py`](tools/plans/keepers-score.py) joins two pieces, with a light switch in the silence between them and a shop bell before the last words.
+
 ## The mix
 
 The voice pushes the music down while it speaks. The game's own sound is kept, quietly, and comes up at the big moment. Low booms sit under the first card, the big moment and the title, with wind under the opening. The whole mix is brought to −15 LUFS with one steady gain, so the quiet parts stay quiet. The film is 1920 by 1080 at 60 frames a second.
@@ -191,8 +202,8 @@ make youtube              # build/youtube/, one folder for each trailer, and a p
 
 `trailers/youtube.json` holds the title, the description, the tags and the thumbnail's settings for each trailer. Its order is the order of release, so move an entry and run it again to change the plan. Each trailer's folder then has the full-size film, the captions, the thumbnail and the words. The page lists them with their dates, copies the words with a click, and has the steps for the channel and for each upload.
 
-- **The dates.** Two a week, on Tuesdays and Fridays, from 5 January 2027 to 2 July 2027. An entry that has gone out has `"posted": "2026-12-22"`, and one waiting in YouTube Studio has `"scheduled"` with its date. The rest take the next free days from `START` in `tools/youtube.py`, so after a missed week, move `START` and run it again.
-- **The order.** Two Voices went first because it is Christmas carols. Some of the strongest games come next, one of each kind. To a new viewer every game is new, so when a game was made does not count. Each series is spread out, and the same playlist never comes up twice in a row, except that a series trailer goes out just before one of its own games: The Deep Six before Soundings, and The Fortune Machines before ASTRON. The first Dot & Dash trailer says another is coming, so The Open World goes after it. Long Haul is last.
+- **The dates.** Two a week, on Tuesdays and Fridays, from 5 January 2027 to 9 July 2027. An entry that has gone out has `"posted": "2026-12-22"`, and one waiting in YouTube Studio has `"scheduled"` with its date. The rest take the next free days from `START` in `tools/youtube.py`, so after a missed week, move `START` and run it again.
+- **The order.** Two Voices went first because it is Christmas carols. Some of the strongest games come next, one of each kind. To a new viewer every game is new, so when a game was made does not count. Each series is spread out, and the same playlist never comes up twice in a row, except that a series trailer goes out just before one of its own games: The Deep Six before Soundings, The Fortune Machines before ASTRON, the Hands-on Labs before the AI Lab, and Keepers before Junction. The first Dot & Dash trailer says another is coming, so The Open World goes after it. Long Haul is last.
 - **The playlists.** Their titles and descriptions are in `trailers/playlists.json`, and the page has buttons to copy them. They match the groups on the 2600 site, and each title says what is inside, because somebody searching has not heard of the series.
 - **The first line.** YouTube shows only the start of a description, so it opens with one sentence about the game and then the link to play it.
 - **The thumbnail.** One of the trailer's paintings, the name in the trailer's own lettering, and a frame of the real game on a small television. The bottom right corner stays clear, because YouTube puts the length there. Look at them at 168 pixels wide, which is the size most people see.

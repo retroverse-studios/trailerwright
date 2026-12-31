@@ -16,6 +16,7 @@ Extras: "zoom": [1, 1.1] ("glide": true starts and stops it gently), "focus": [0
 "over": words on top of a clip or painting, "bars": false to fill the screen with a painting, "sound": loudness of a clip's own sound,
 "hush" in the music: [[20, 29]] silences the score for those seconds.
 "strip": [0.84, 0.9]: only that band of a clip, from the top of its picture, as wide as the screen. "zoom" has to be 1.34 or more.
+"follow": [66, 72, 200]: the camera keeps whatever is that colour in the middle of a clip, as far as the picture goes.
 "hear": ["cartwright-tune/play", 0]: another clip's sound under this shot, from that second.
 """
 import concurrent.futures as cf
@@ -96,6 +97,28 @@ def window(p, zoom, focus, w, h, glide=False):
     return (x, y, x + bw, y + bh)
 
 
+def follow(film, colour):
+    """Where the thing of one colour is in each frame, as parts of the picture, smoothed over half a second."""
+    at, last = [], None
+    for picture in film:
+        y, x = np.nonzero((np.abs(picture.astype(int) - colour) < 6).all(-1))
+        last = ((x.mean() + 0.5) / film.shape[2], (y.mean() + 0.5) / film.shape[1]) if len(x) else last
+        at.append(last)
+    first = next((a for a in at if a), (0.5, 0.5))
+    path = np.array([a or first for a in at])
+    bell = np.hanning(FPS // 2 + 1)
+    side = len(bell) // 2
+    wide = np.pad(path, ((side, side), (0, 0)), mode="edge")
+    return np.stack([np.convolve(wide[:, k], bell / bell.sum(), "valid") for k in (0, 1)], 1)
+
+
+def centred(p, zoom, middle, w, h, glide=False):
+    """The same slow push, with one point in the middle of what is seen."""
+    x, y, x2, y2 = window(p, zoom, (0, 0), w, h, glide)
+    x, y = (min(max(m * size - s / 2, 0), size - s) for m, s, size in ((middle[0], x2 - x, w), (middle[1], y2 - y, h)))
+    return (x, y, x + x2, y + y2)
+
+
 def clip_frames(shot, n):
     meta = json.loads((B / "clips" / f"{shot['clip']}.json").read_text())
     w, h = meta["width"], meta["height"]
@@ -117,6 +140,7 @@ def render(job):
     words = words_layer(shot) if any(k in shot for k in ("card", "over", "foot")) else None
     if "clip" in shot:
         film = clip_frames(shot, n)
+        path = follow(film, shot["follow"]) if "follow" in shot else None
     elif "film" in shot:
         reel = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{shot.get('from', 0):.4f}", "-i", B / "clips" / f"{shot['film']}.mkv", "-frames:v", str(n),
                                  "-vf", f"scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
@@ -141,7 +165,9 @@ def render(job):
                 back = Image.new("RGB", (W, H))
                 back.paste(line, (0, (H - high) // 2))
             else:
-                game = tall.resize((pw, H), Image.BILINEAR, box=window(p, zoom, focus, 1440, small.height * 6))
+                seen = (window(p, zoom, focus, 1440, tall.height, shot.get("glide")) if path is None else
+                        centred(p, zoom, path[min(f, len(path) - 1)], 1440, tall.height, shot.get("glide")))
+                game = tall.resize((pw, H), Image.BILINEAR, box=seen)
                 back.paste(game, ((W - pw) // 2, 0))
             frame = back
         elif "film" in shot:

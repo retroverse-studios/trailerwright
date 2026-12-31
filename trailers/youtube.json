@@ -724,6 +724,32 @@
   }
  },
  {
+  "game": "hands-on-labs",
+  "title": "The Hands-on Labs: guess first, then find out | Atari 2600 trailer",
+  "hook": "An ant with two rules, a password with three letters, and a sorting race that Quick loses. Guess what an Atari 2600 will do.",
+  "about": "Four cartridges of small rooms, sixty-five in all, and each room is one idea with knobs to turn. The AI Lab trains a neural network. The Security Lab cracks your password while you watch. The Algorithms Lab races three ways to tidy a shelf. The CA Lab lets an ant walk, and waits to see what it makes.\n\nThe answers in the trailer are the cartridges' own. There is no processor in any of them. The console does every sum itself, at 1.19 MHz.",
+  "play": "Play all four free in your browser, or download the cartridges",
+  "made": "The gameplay is recorded from all four cartridges, running in an emulator, with a program playing.",
+  "cart": "Four cartridges, from 32K to 256K, 1 player",
+  "url": "https://hands-on-labs.retroverse.studio/",
+  "repo": "hands-on-labs",
+  "playlist": "Labs and life",
+  "tags": [
+   "hands-on labs",
+   "langtons ant",
+   "sorting algorithms",
+   "password cracking",
+   "cellular automata",
+   "machine learning",
+   "education"
+  ],
+  "thumb": {
+   "words": "The Hands-on\nLabs",
+   "art": 0,
+   "at": 43.0
+  }
+ },
+ {
   "game": "hands-on-ai-lab",
   "title": "An Atari 2600 that learns | Hands-on AI Lab trailer",
   "hook": "A machine from 1977 with 128 bytes of memory, training a neural network while you watch.",
@@ -923,6 +949,34 @@
    "wide": 800
   },
   "check": "The description says it is an early version."
+ },
+ {
+  "game": "keepers",
+  "title": "Keepers: six places, one small person | Atari 2600 trailer",
+  "hook": "An island in 1720, a railway in 1890, a dinosaur park in 1925. Every place needs somebody to look after it.",
+  "about": "Six management games for the Atari 2600. In each one you are a small figure who walks to whatever needs doing: bring in the harvest, turn the trains round, mend the fence, mow the runway, serve the cars, empty the coin boxes.\n\nThe good years come first, and then the hard ones. The job is to still be open at the end. Play them in any order: Arcade, Junction, Paddock, Roadside, Island, Airfield.",
+  "play": "Play all six free in your browser, or download the cartridges",
+  "made": "The gameplay is recorded from all six cartridges, running in an emulator, with a program playing.",
+  "cart": "Six 32K cartridges, 1 player, early builds",
+  "url": "https://keepers.retroverse.studio/",
+  "repo": "keepers",
+  "playlist": "Keepers",
+  "tags": [
+   "keepers",
+   "series",
+   "management sim",
+   "tycoon",
+   "dinosaur park",
+   "arcade",
+   "railway"
+  ],
+  "thumb": {
+   "words": "Keepers",
+   "art": 12,
+   "at": 45.2
+  },
+  "note": "Five of the six cartridges in this trailer start with a busy board, so there is something to see. The ones you download start from scratch.",
+  "check": "The description says they are early builds."
  },
  {
   "game": "keepers-junction",

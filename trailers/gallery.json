@@ -24,6 +24,7 @@
   ["stake-and-claim", "Stake & Claim", "Two realms take turns over one land", "https://stake-and-claim.retroverse.studio/"],
   ["collateral", "Collateral", "You owe the bank for the ship. The ship is the security", "https://collateral.retroverse.studio/"]]},
  {"group": "Keepers", "films": [
+  ["keepers", "Keepers", "Six places from 1720 to 1981, and the same small person looking after each", "https://keepers.retroverse.studio/", {"go": "See all six"}],
   ["keepers-arcade", "Arcade", "A video arcade, 1981 to 1983", "https://keepers.retroverse.studio/arcade/"],
   ["keepers-junction", "Junction", "A country railway, 1890 to 1899", "https://keepers.retroverse.studio/junction/"],
   ["keepers-paddock", "Paddock", "A dinosaur park, 1925 to 1934", "https://keepers.retroverse.studio/paddock/"],
@@ -48,6 +49,7 @@
   ["bioron", "BIORON", "Three waves set out on the day you were born", "https://bioron-2600.retroverse.studio/"],
   ["runon", "RUNON", "One squirrel carries all the messages, and it has one for you", "https://runon-2600.retroverse.studio/"]]},
  {"group": "Labs and life", "films": [
+  ["hands-on-labs", "The Hands-on Labs", "Four labs, and four things to guess", "https://hands-on-labs.retroverse.studio/", {"go": "See all four"}],
   ["b3s23", "B3/S23", "Conway's Game of Life, with Red v Blue", "https://b3s23.retroverse.studio/"],
   ["agar", "Agar", "Living patterns in jars", "https://agar.retroverse.studio/"],
   ["hands-on-ai-lab", "Hands-on AI Lab", "Early AI ideas, with knobs to turn", "https://hands-on-ai.retroverse.studio/"],

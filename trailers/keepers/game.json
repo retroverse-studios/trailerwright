@@ -1,0 +1,569 @@
+{
+ "title": "Keepers",
+ "address": "keepers.retroverse.studio",
+ "length": 53.5,
+ "say": {
+  "every": [
+   2.8,
+   "Every place needs somebody to look after it."
+  ],
+  "island": [
+   6.3,
+   "Seventeen twenty. Somebody has to bring in the harvest."
+  ],
+  "junction": [
+   11.0,
+   "Eighteen ninety. Somebody has to turn the trains round."
+  ],
+  "paddock": [
+   15.6,
+   "Nineteen twenty-five. Somebody has to mend the fence."
+  ],
+  "airfield": [
+   20.1,
+   "Somebody has to mow the runway."
+  ],
+  "roadside": [
+   23.9,
+   "Serve the cars."
+  ],
+  "arcade": [
+   26.4,
+   "Empty the coin boxes."
+  ],
+  "hard": [
+   29.3,
+   "Then the hard years come. They always do."
+  ],
+  "home": [
+   33.2,
+   "The crowds go home."
+  ],
+  "stay": [
+   36.4,
+   "Somebody has to stay."
+  ],
+  "same": [
+   41.5,
+   "It is the same somebody, every time."
+  ],
+  "you": [
+   44.35,
+   "It is you."
+  ],
+  "title": [
+   46.2,
+   "Keepers."
+  ],
+  "open": [
+   50.1,
+   "We are open."
+  ]
+ },
+ "noises": [
+  {
+   "kind": "boom",
+   "at": 28.9,
+   "volume": 0.7
+  },
+  {
+   "kind": "wind",
+   "at": 30.5,
+   "for": 8.5,
+   "volume": 0.35
+  },
+  {
+   "kind": "boom",
+   "at": 41.25,
+   "volume": 0.8
+  },
+  {
+   "kind": "boom",
+   "at": 45.8,
+   "volume": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "card": "RETROVERSE STUDIOS",
+   "small": "PRESENTS",
+   "size": 76,
+   "small_size": 32,
+   "in": "fade",
+   "in_time": 0.6,
+   "out": "fade"
+  },
+  {
+   "at": 2.3,
+   "art": "keepers/0",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "in": "fade",
+   "in_time": 0.8
+  },
+  {
+   "at": 6.0,
+   "art": "keepers/1",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "over": "1720",
+   "size": 230,
+   "dim": 0.72
+  },
+  {
+   "at": 7.7,
+   "clip": "keepers-in-island/play",
+   "from": 28.0,
+   "zoom": [
+    1.0,
+    4.0
+   ],
+   "glide": true,
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.35
+  },
+  {
+   "at": 10.7,
+   "art": "keepers/2",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "over": "1890",
+   "size": 230,
+   "dim": 0.72
+  },
+  {
+   "at": 12.3,
+   "clip": "keepers-in-junction/play",
+   "from": 9.0,
+   "zoom": [
+    1.0,
+    4.0
+   ],
+   "glide": true,
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.35
+  },
+  {
+   "at": 15.3,
+   "art": "keepers/3",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "over": "1925",
+   "size": 230,
+   "dim": 0.72
+  },
+  {
+   "at": 17.0,
+   "clip": "keepers-in-paddock/play",
+   "from": 6.0,
+   "zoom": [
+    1.0,
+    4.0
+   ],
+   "glide": true,
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.35
+  },
+  {
+   "at": 19.8,
+   "art": "keepers/4",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "over": "1946",
+   "size": 230,
+   "dim": 0.72
+  },
+  {
+   "at": 20.8,
+   "clip": "keepers-in-airfield/play",
+   "from": 28.8,
+   "zoom": [
+    1.0,
+    4.0
+   ],
+   "glide": true,
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.35
+  },
+  {
+   "at": 23.1,
+   "art": "keepers/5",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "over": "1950",
+   "size": 230,
+   "dim": 0.72
+  },
+  {
+   "at": 24.0,
+   "clip": "keepers-in-roadside/play",
+   "from": 25.0,
+   "zoom": [
+    1.0,
+    2.16
+   ],
+   "glide": true,
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.35
+  },
+  {
+   "at": 26.0,
+   "art": "keepers/6",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "over": "1981",
+   "size": 230,
+   "dim": 0.72
+  },
+  {
+   "at": 26.9,
+   "clip": "keepers-in-arcade/play",
+   "from": 68.0,
+   "zoom": [
+    1.0,
+    2.16
+   ],
+   "glide": true,
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.35
+  },
+  {
+   "at": 28.9,
+   "art": "keepers/7",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 30.5,
+   "art": "keepers/8",
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "at": 32.0,
+   "art": "keepers/9",
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "at": 33.4,
+   "art": "keepers/10",
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "at": 35.1,
+   "art": "keepers/11",
+   "zoom": [
+    1.0,
+    1.7
+   ],
+   "focus": [
+    0.66,
+    0.72
+   ],
+   "glide": true,
+   "out": "fade",
+   "out_time": 0.9
+  },
+  {
+   "at": 39.4
+  },
+  {
+   "at": 41.25,
+   "clip": "keepers-in-island/play",
+   "from": 29.4,
+   "zoom": [
+    5.0,
+    5.300000000000001
+   ],
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.25,
+   "in": "flash"
+  },
+  {
+   "at": 41.84,
+   "clip": "keepers-in-junction/play",
+   "from": 20.0,
+   "zoom": [
+    5.0,
+    5.300000000000001
+   ],
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.25,
+   "in": "flash"
+  },
+  {
+   "at": 42.43,
+   "clip": "keepers-in-paddock/play",
+   "from": 19.0,
+   "zoom": [
+    5.0,
+    5.300000000000001
+   ],
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.25,
+   "in": "flash"
+  },
+  {
+   "at": 43.02,
+   "clip": "keepers-in-airfield/play",
+   "from": 30.0,
+   "zoom": [
+    5.0,
+    5.300000000000001
+   ],
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.25,
+   "in": "flash"
+  },
+  {
+   "at": 43.61,
+   "clip": "keepers-in-roadside/play",
+   "from": 27.0,
+   "zoom": [
+    2.7,
+    2.8620000000000005
+   ],
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.25,
+   "in": "flash"
+  },
+  {
+   "at": 44.2,
+   "clip": "keepers-in-arcade/play",
+   "from": 44.1,
+   "zoom": [
+    2.7,
+    3.375
+   ],
+   "follow": [
+    66,
+    72,
+    200
+   ],
+   "sound": 0.25,
+   "in": "flash"
+  },
+  {
+   "at": 45.8,
+   "art": "keepers/12",
+   "dim": 0.55,
+   "zoom": [
+    1.14,
+    1.0
+   ],
+   "over": "KEEPERS",
+   "small": "SIX GAMES FOR THE ATARI 2600",
+   "size": 230,
+   "small_size": 46,
+   "in": "flash",
+   "out": "fade"
+  },
+  {
+   "at": 49.2,
+   "card": "PLAY ALL SIX FREE IN YOUR BROWSER",
+   "small": "keepers.retroverse.studio",
+   "size": 60,
+   "small_size": 46,
+   "in": "fade",
+   "in_time": 0.4,
+   "out": "fade",
+   "out_time": 0.9,
+   "foot": "Game footage recorded from the cartridges\nPaintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+  }
+ ],
+ "art": [
+  {
+   "file": "build/art/keepers-airfield/0.png"
+  },
+  {
+   "file": "build/art/keepers-island/0.png"
+  },
+  {
+   "file": "build/art/keepers-junction/0.png"
+  },
+  {
+   "file": "build/art/keepers-paddock/1.png"
+  },
+  {
+   "file": "build/art/keepers-airfield/1.png"
+  },
+  {
+   "file": "build/art/keepers-roadside/1.png"
+  },
+  {
+   "file": "build/art/keepers-arcade/1.png"
+  },
+  {
+   "file": "build/art/keepers-island/2.png"
+  },
+  {
+   "file": "build/art/keepers-junction/2.png"
+  },
+  {
+   "file": "build/art/keepers-paddock/2.png"
+  },
+  {
+   "file": "build/art/keepers-roadside/2.png"
+  },
+  {
+   "file": "build/art/keepers-arcade/2.png"
+  },
+  {
+   "file": "../keepers/art/series-key.png"
+  }
+ ],
+ "music": {
+  "file": "score.wav",
+  "hit": 41.25,
+  "fill": false,
+  "composed": {
+   "tend2": {
+    "genre": "cinematic folk orchestral inspiring trailer",
+    "key": "D major",
+    "seed": 2,
+    "seconds": 42,
+    "about": "Movie trailer score about one ordinary person who looks after a place, year after year, for three hundred years. Warm, tender and human. Opens with a solo piano, simple and quiet, a tune like a folk hymn. A solo cello joins, then acoustic guitar, soft strings and a slow steady heartbeat drum. It grows patiently and proudly, wider and stronger, and just before the end it becomes very moving"
+   },
+   "open2": {
+    "genre": "cinematic orchestral heartfelt triumphant trailer",
+    "key": "D major",
+    "seed": 2,
+    "seconds": 13,
+    "about": "The proud warm climax of a movie about an ordinary person. Begins at once, on the first beat, with one gigantic major key orchestral hit: full strings, horns, piano, cymbals and choir. Then the folk hymn tune played by everybody together, big hearted and generous, ending on one last warm major chord that rings out"
+   }
+  }
+ },
+ "poster": 12,
+ "also": {
+  "in-island": {
+   "rom": "build/roms/05-island.bin",
+   "cart": "3E",
+   "seed": 1,
+   "play": {
+    "steps": "_120 F6 _90",
+    "wander": "LRUD",
+    "seconds": 45
+   }
+  },
+  "in-junction": {
+   "rom": "build/roms/02-junction.bin",
+   "cart": "3E",
+   "seed": 1,
+   "play": {
+    "steps": "_120 F6 _60 F6 _30 (R20 F6 _10)*3 (L20 F6 _10)*5 (R20 F6 _10)*6 (L20 F6 _10)*8 (R20 F6 _10)*9",
+    "wander": "LRF",
+    "seconds": 45
+   }
+  },
+  "in-paddock": {
+   "rom": "build/roms/03-paddock.bin",
+   "cart": "3E",
+   "seed": 1,
+   "play": {
+    "steps": "_120 F6 _90",
+    "wander": "LRF",
+    "seconds": 45
+   }
+  },
+  "in-airfield": {
+   "rom": "build/roms/06-airfield.bin",
+   "cart": "3E",
+   "seed": 1,
+   "play": {
+    "steps": "_120 F6 _90",
+    "wander": "LRUD",
+    "seconds": 45
+   }
+  },
+  "in-roadside": {
+   "rom": "build/roms/04-roadside.bin",
+   "cart": "3E",
+   "seed": 1,
+   "play": {
+    "steps": "_120 F6 _90",
+    "wander": "LRF",
+    "seconds": 45
+   }
+  },
+  "in-arcade": {
+   "rom": "../keepers/site/arcade/arcade.bin",
+   "cart": "3E",
+   "seed": 1,
+   "play": {
+    "steps": "_120 F6 _240 R22 _20 (D6 _60 R6 _50 F6 _90 (D6 _20)*4 F6 _60 R8 _30)*5",
+    "wander": "LRF",
+    "seconds": 80
+   }
+  }
+ }
+}

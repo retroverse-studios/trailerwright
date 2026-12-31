@@ -14,6 +14,14 @@
       "to": "fortune-machines-script.html"
     },
     {
+      "from": "trailers/hands-on-labs/SCRIPT.md",
+      "to": "hands-on-labs-script.html"
+    },
+    {
+      "from": "trailers/keepers/SCRIPT.md",
+      "to": "keepers-script.html"
+    },
+    {
       "from": "AI-USE.md",
       "to": "ai-use.html"
     },
