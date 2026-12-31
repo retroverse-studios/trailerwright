@@ -1217,5 +1217,30 @@
    "zoom": 1.18,
    "light": 1.5
   }
+ },
+ {
+  "game": "runon",
+  "title": "RUNON: runes for the Atari 2600 | Trailer",
+  "hook": "In the middle of the world, there stands a tree. One squirrel carries all its messages, and it has one for you, on an Atari 2600.",
+  "about": "Choose a bag, hold the button to shake it, and let go to draw a stone. Three stones make a reading: how it is, the snag, and something to try. There are three bags, one for each old row of runes: 24 from the oldest, 16 from the Viking age and 29 from England. A code on the screen sends the reading to your phone.\n\nRunes were letters. People wrote their names with them, on combs and spears and stones. The tree and its squirrel come from Norse poems written down in the 1200s. One stone in the trailer says that nobody knows what it means, and nobody does. Nothing here predicts anything.",
+  "cart": "64K cartridge, 1 player",
+  "url": "https://runon-2600.retroverse.studio/",
+  "repo": "runon-2600",
+  "playlist": "Arcade, puzzles and songs",
+  "tags": [
+   "runon",
+   "runes",
+   "futhark",
+   "norse",
+   "fortune teller",
+   "squirrel"
+  ],
+  "thumb": {
+   "words": "RUNON",
+   "art": 2,
+   "at": 4.0,
+   "zoom": 1.15,
+   "wide": 740
+  }
  }
 ]
