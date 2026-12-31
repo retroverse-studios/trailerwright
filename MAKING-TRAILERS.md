@@ -144,6 +144,13 @@ The first run at the big moment had the ghost catch the player one second after 
 
 If the cartridges change, run the plans again before filming: `python3 -B tools/plans/deep-six.py rail-ghost > trailers/deep-six/rail-ghost.txt`, and the same for `downclimb` and `cloudbase`.
 
+**The Fortune Machines** is one film for eight cartridges, and its script is in [`trailers/fortune-machines/SCRIPT.md`](trailers/fortune-machines/SCRIPT.md). The voice and the music are solemn, and the advice is about sandwiches and coats.
+
+- **The play.** [`tools/plans/fortune-machines.mjs`](tools/plans/fortune-machines.mjs) shuffles ARCANON until the Tower and the Fool are both on the table, and takes BIORON to a day whose reading has a coat in it. The other six use the plans from their own trailers. HEXON's is held longer on one page, in `hexon.txt`.
+- **The words.** Each answer is shown twice, first on its page and then alone, large, with `strip`. A `strip` is measured on the 192 lines the film keeps, not on the 212 in the recording.
+- **The row.** [`tools/plans/fortune-machines.py`](tools/plans/fortune-machines.py) stands the arcade's eight painted cabinets in a line, and its painted dust sheets on the same spots.
+- **The score.** [`tools/plans/fortune-machines-score.py`](tools/plans/fortune-machines-score.py) joins an organ piece in G minor to a fairground piece in G major, and makes the switch, the hum and the coin.
+
 Neither Cartwright's page nor Cartridge Worlds' has a painting at the top, so each gets a "Watch the trailer" button in its row of buttons, and the film plays in place of the big picture below: the tab carousel on Cartwright's page, the map on the Cartridge Worlds hub. The hub is written by `tools/build.py` in that repo, which makes the button itself from `"trailer"` in `worlds/hub.json`; `place.py` only copies the files there. The line under the film says there is no cartridge footage in them.
 
 ## The mix
@@ -184,8 +191,8 @@ make youtube              # build/youtube/, one folder for each trailer, and a p
 
 `trailers/youtube.json` holds the title, the description, the tags and the thumbnail's settings for each trailer. Its order is the order of release, so move an entry and run it again to change the plan. Each trailer's folder then has the full-size film, the captions, the thumbnail and the words. The page lists them with their dates, copies the words with a click, and has the steps for the channel and for each upload.
 
-- **The dates.** Two a week, on Tuesdays and Fridays, from 5 January 2027 to 29 June 2027. An entry that has gone out has `"posted": "2026-12-22"`, and one waiting in YouTube Studio has `"scheduled"` with its date. The rest take the next free days from `START` in `tools/youtube.py`, so after a missed week, move `START` and run it again.
-- **The order.** Two Voices went first because it is Christmas carols. Some of the strongest games come next, one of each kind. To a new viewer every game is new, so when a game was made does not count. Each series is spread out, and the same playlist never comes up twice in a row, except that The Deep Six's series trailer goes out just before Soundings, its first game. The first Dot & Dash trailer says another is coming, so The Open World goes after it. Long Haul is last.
+- **The dates.** Two a week, on Tuesdays and Fridays, from 5 January 2027 to 2 July 2027. An entry that has gone out has `"posted": "2026-12-22"`, and one waiting in YouTube Studio has `"scheduled"` with its date. The rest take the next free days from `START` in `tools/youtube.py`, so after a missed week, move `START` and run it again.
+- **The order.** Two Voices went first because it is Christmas carols. Some of the strongest games come next, one of each kind. To a new viewer every game is new, so when a game was made does not count. Each series is spread out, and the same playlist never comes up twice in a row, except that a series trailer goes out just before one of its own games: The Deep Six before Soundings, and The Fortune Machines before ASTRON. The first Dot & Dash trailer says another is coming, so The Open World goes after it. Long Haul is last.
 - **The playlists.** Their titles and descriptions are in `trailers/playlists.json`, and the page has buttons to copy them. They match the groups on the 2600 site, and each title says what is inside, because somebody searching has not heard of the series.
 - **The first line.** YouTube shows only the start of a description, so it opens with one sentence about the game and then the link to play it.
 - **The thumbnail.** One of the trailer's paintings, the name in the trailer's own lettering, and a frame of the real game on a small television. The bottom right corner stays clear, because YouTube puts the length there. Look at them at 168 pixels wide, which is the size most people see.

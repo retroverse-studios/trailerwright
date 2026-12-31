@@ -10,6 +10,10 @@
       "to": "deep-six-script.html"
     },
     {
+      "from": "trailers/fortune-machines/SCRIPT.md",
+      "to": "fortune-machines-script.html"
+    },
+    {
       "from": "AI-USE.md",
       "to": "ai-use.html"
     },

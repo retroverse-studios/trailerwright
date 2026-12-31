@@ -40,6 +40,8 @@ plans: node_modules
 	$(BUNDLE) tools/plans/arcanon.mjs && node build/plans/arcanon.mjs ../arcanon-2600/site/arcanon.bin ../arcanon-2600/build/arcanon.sym > build/plans/arcanon.txt && mv build/plans/arcanon.txt trailers/arcanon/steps.txt
 	$(BUNDLE) tools/plans/hexon.mjs && node build/plans/hexon.mjs ../hexon-2600/site/hexon.bin ../hexon-2600/build/hexon.sym > build/plans/hexon.txt && mv build/plans/hexon.txt trailers/hexon/steps.txt
 	$(BUNDLE) tools/plans/esperon.mjs && node build/plans/esperon.mjs ../esperon-2600/site/esperon.bin ../esperon-2600/build/esperon.sym > build/plans/esperon.txt && mv build/plans/esperon.txt trailers/esperon/steps.txt
+	$(BUNDLE) tools/plans/fortune-machines.mjs && node build/plans/fortune-machines.mjs arcanon ../arcanon-2600/site/arcanon.bin ../arcanon-2600/build/arcanon.sym > build/plans/fm-arcanon.txt && mv build/plans/fm-arcanon.txt trailers/fortune-machines/arcanon.txt
+	node build/plans/fortune-machines.mjs bioron ../bioron-2600/build/bioron.bin ../bioron-2600/build/bioron.sym > build/plans/fm-bioron.txt && mv build/plans/fm-bioron.txt trailers/fortune-machines/bioron.txt
 	$(BUNDLE) tools/plans/sablon.mjs && node build/plans/sablon.mjs ../sablon-2600/site/sablon.bin ../sablon-2600/build/sablon.sym > build/plans/sablon.txt && mv build/plans/sablon.txt trailers/sablon/steps.txt
 	$(BUNDLE) tools/plans/bioron.mjs && node build/plans/bioron.mjs ../bioron-2600/build/bioron.bin ../bioron-2600/build/bioron.sym > build/plans/bioron.txt && mv build/plans/bioron.txt trailers/bioron/steps.txt
 	$(BUNDLE) tools/plans/runon.mjs && node build/plans/runon.mjs ../runon-2600/site/runon.bin ../runon-2600/build/runon.sym > build/plans/runon.txt && mv build/plans/runon.txt trailers/runon/steps.txt

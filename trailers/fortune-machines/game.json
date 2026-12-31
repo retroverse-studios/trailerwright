@@ -1,0 +1,621 @@
+{
+ "title": "The Fortune Machines",
+ "address": "fortune.retroverse.studio",
+ "length": 53.5,
+ "say": {
+  "shut": [
+   2.9,
+   "The arcade is shut. Eight machines stand in the dark."
+  ],
+  "coin": [
+   7.4,
+   "Then somebody finds a coin."
+  ],
+  "numbers": [
+   10.95,
+   "Numbers."
+  ],
+  "stars": [
+   12.7,
+   "Stars."
+  ],
+  "cards": [
+   14.45,
+   "Cards."
+  ],
+  "coins": [
+   16.2,
+   "Coins."
+  ],
+  "more": [
+   17.9,
+   "More cards."
+  ],
+  "runes": [
+   19.7,
+   "Runes."
+  ],
+  "sand": [
+   21.45,
+   "Sand."
+  ],
+  "sure": [
+   23.2,
+   "And one very sure computer."
+  ],
+  "ask": [
+   26.0,
+   "Ask them anything."
+  ],
+  "dog": [
+   28.35,
+   "Take the dog."
+  ],
+  "sandwich": [
+   30.85,
+   "Bring a sandwich."
+  ],
+  "coat": [
+   33.3,
+   "Put a coat on early."
+  ],
+  "borrow": [
+   35.6,
+   "Borrow a coat."
+  ],
+  "title": [
+   43.95,
+   "The Fortune Machines."
+  ],
+  "future": [
+   46.95,
+   "None of them can see the future."
+  ]
+ },
+ "noises": [
+  {
+   "kind": "boom",
+   "at": 25.9,
+   "volume": 0.6
+  },
+  {
+   "kind": "boom",
+   "at": 41.25,
+   "volume": 0.9
+  },
+  {
+   "kind": "boom",
+   "at": 43.6,
+   "volume": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "card": "RETROVERSE STUDIOS",
+   "small": "PRESENTS",
+   "size": 76,
+   "small_size": 32,
+   "in": "fade",
+   "in_time": 1.0,
+   "out": "fade"
+  },
+  {
+   "at": 2.5,
+   "art": "fortune-machines/0",
+   "over": "THE ARCADE IS SHUT. EIGHT MACHINES STAND IN THE DARK",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "in": "fade",
+   "in_time": 0.8
+  },
+  {
+   "at": 7.25,
+   "art": "fortune-machines/1",
+   "over": "THEN SOMEBODY FINDS A COIN",
+   "caption": true,
+   "size": 66,
+   "y": 0.79,
+   "zoom": [
+    1.02,
+    1.16
+   ],
+   "in": "fade",
+   "in_time": 0.4
+  },
+  {
+   "at": 10.75,
+   "clip": "fortune-machines-numeron/play",
+   "from": 24.0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 12.5,
+   "clip": "fortune-machines-astron/play",
+   "from": 31.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 14.25,
+   "clip": "fortune-machines-arcanon/play",
+   "from": 47.1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 16.0,
+   "clip": "fortune-machines-hexon/play",
+   "from": 80.3,
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 17.75,
+   "clip": "fortune-machines-esperon/play",
+   "from": 14.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 19.5,
+   "clip": "fortune-machines-runon/play",
+   "from": 46.0,
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 21.25,
+   "clip": "fortune-machines-sablon/play",
+   "from": 42.0,
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 23.0,
+   "clip": "fortune-machines-bioron/play",
+   "from": 4.0,
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 25.9,
+   "card": "ASK THEM ANYTHING",
+   "size": 120,
+   "in": "flash"
+  },
+  {
+   "at": 27.5,
+   "clip": "fortune-machines-arcanon/play",
+   "from": 71.6,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 28.5,
+   "clip": "fortune-machines-arcanon/play",
+   "from": 71.9,
+   "strip": [
+    0.77,
+    0.915
+   ],
+   "zoom": [
+    1.75,
+    1.81
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.0
+  },
+  {
+   "at": 30.0,
+   "clip": "fortune-machines-sablon/play",
+   "from": 65.4,
+   "focus": [
+    0.5,
+    0.9
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 31.0,
+   "clip": "fortune-machines-sablon/play",
+   "from": 65.5,
+   "strip": [
+    0.772,
+    0.918
+   ],
+   "zoom": [
+    1.85,
+    1.9100000000000001
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.0
+  },
+  {
+   "at": 32.5,
+   "clip": "fortune-machines-hexon/play",
+   "from": 90.95,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 33.45,
+   "clip": "fortune-machines-hexon/play",
+   "from": 91.0,
+   "strip": [
+    0.77,
+    0.915
+   ],
+   "zoom": [
+    1.85,
+    1.9100000000000001
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.0
+  },
+  {
+   "at": 35.0,
+   "clip": "fortune-machines-runon/play",
+   "from": 55.3,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 35.85,
+   "clip": "fortune-machines-runon/play",
+   "from": 55.6,
+   "strip": [
+    0.722,
+    0.8
+   ],
+   "zoom": [
+    2.3,
+    2.36
+   ],
+   "focus": [
+    0.22,
+    0.5
+   ],
+   "sound": 0.0
+  },
+  {
+   "at": 37.25,
+   "clip": "fortune-machines-arcanon/play",
+   "from": 52.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 37.9,
+   "clip": "fortune-machines-hexon/play",
+   "from": 82.6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 38.55,
+   "clip": "fortune-machines-runon/play",
+   "from": 47.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 39.2,
+   "clip": "fortune-machines-sablon/play",
+   "from": 22.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 39.85,
+   "clip": "fortune-machines-bioron/play",
+   "from": 22.9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 40.5
+  },
+  {
+   "at": 41.25,
+   "art": "fortune-machines/2",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "in": "flash"
+  },
+  {
+   "at": 43.6,
+   "art": "fortune-machines/2",
+   "dim": 0.36,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "over": "THE FORTUNE MACHINES",
+   "small": "EIGHT FORTUNE TELLERS FOR THE ATARI 2600",
+   "size": 170,
+   "small_size": 42,
+   "in": "flash",
+   "out": "fade"
+  },
+  {
+   "at": 46.5,
+   "card": "PLAY ALL EIGHT FREE IN YOUR BROWSER",
+   "small": "fortune.retroverse.studio",
+   "size": 60,
+   "small_size": 46,
+   "in": "fade",
+   "in_time": 0.3,
+   "out": "fade",
+   "out_time": 0.4,
+   "foot": "Game footage recorded from the cartridges\nPaintings, music and voice made with generative AI models\nMusic: Powered by Stability AI"
+  },
+  {
+   "at": 50.0,
+   "clip": "fortune-machines-bioron/play",
+   "from": 26.84,
+   "strip": [
+    0.665,
+    0.845
+   ],
+   "zoom": [
+    1.62,
+    1.62
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.7,
+   "out": "fade",
+   "out_time": 0.5
+  }
+ ],
+ "art": [
+  {
+   "file": "build/art/fortune-machines/row-dark.png"
+  },
+  {
+   "file": "build/art/fortune-machines/coin.png",
+   "painted": "limn, 1344x768, seed 3: Extreme close-up of a brass coin slot on the front of an old dark blue wooden fortune-telling machine, a single gold coin held at the slot by two fingers, about to drop, the coin blazing in one narrow beam of light, everything else deep black shadow. The coin is plain and smooth with nothing on it. Painted 1980s video game box art, gouache on board, dramatic cinematic light, rich colour, wide view, no text, no letters, no logos."
+  },
+  {
+   "file": "build/art/fortune-machines/row-lit.png"
+  }
+ ],
+ "music": {
+  "file": "score.wav",
+  "hit": 41.25,
+  "fill": false,
+  "composed": {
+   "solemn1": {
+    "genre": "cinematic pipe organ and choir epic trailer",
+    "key": "G minor",
+    "seed": 1,
+    "seconds": 42,
+    "about": "Movie trailer score for the most solemn night in history, in a dark empty arcade. Opens with one deep pipe organ note alone. A slow heavy drum, once every few seconds, like a clock. A low choir joins, very grave and ceremonial, then full pipe organ, tolling bells, strings and drums, rising step by step, louder and more solemn all the time, never playful, and cut off dead at the very peak"
+   },
+   "lights1": {
+    "genre": "cinematic orchestral fairground triumphant",
+    "key": "G major",
+    "seed": 1,
+    "seconds": 13,
+    "about": "A fairground opens all its lights at once. Begins on the first beat with one gigantic major key hit: full brass, theatre organ, cymbals, bells and choir. Then a grand joyful carnival march at full power, huge and proud, ending on one last great chord that rings out"
+   }
+  }
+ },
+ "poster": 2,
+ "also": {
+  "numeron": {
+   "rom": "../numeron-2600/site/numeron.bin",
+   "play": {
+    "steps": "_240 F6 _330 (U4 _6)*13 _20 R4 _16 (U4 _6)*6 _20 R4 _16 (U4 _6)*7 _50 F6 _720 F6 _90 F6 _240 D4 _120 F6 _60 D4 _14 D4 _30 F6 _120 F5 _14 (R4 _8)*3 F5 _14 (L4 _8)*3 F5 _14 (R4 _8)*9 D4 _8 D4 _8 F5 _520 F5 _60 F70 _70 D4 _12 F6 _260 F6 _70 D4 _14 D4 _30 F6 _120 (U4 _6)*11 _30 F6 _60 (F6 _40)*8 _480 F6 _300",
+    "wander": "_",
+    "seconds": 36
+   },
+   "cart": "3E"
+  },
+  "astron": {
+   "rom": "../astron-2600/downloads/astron.bin",
+   "cart": "3E",
+   "play": {
+    "steps": "_300 F6 _120 (U4 _6)*12 _16 R4 _16 (U4 _6)*6 _16 R4 _16 (U4 _6)*7 _40 F6 _520 F6 _800 (R4 _30)*5 _60 F6 _260 D4 _200 R4 _200 F6 _120 F70 _70 F6 _120 (U4 _6)*4 _16 R4 _16 (U4 _6)*3 _16 R4 _16 (U4 _6)*9 _40 F6 _500 F6 _300 (R4 _160)*6 _300",
+    "wander": "_",
+    "seconds": 56
+   }
+  },
+  "arcanon": {
+   "rom": "../arcanon-2600/site/arcanon.bin",
+   "cart": "3E",
+   "play": {
+    "steps": "arcanon.txt",
+    "wander": "_",
+    "seconds": 75
+   }
+  },
+  "hexon": {
+   "rom": "../hexon-2600/site/hexon.bin",
+   "cart": "3E",
+   "play": {
+    "steps": "hexon.txt",
+    "wander": "_",
+    "seconds": 94
+   }
+  },
+  "esperon": {
+   "rom": "../esperon-2600/site/esperon.bin",
+   "cart": "3E",
+   "play": {
+    "steps": "../esperon/steps.txt",
+    "wander": "_",
+    "seconds": 30
+   }
+  },
+  "runon": {
+   "rom": "../runon-2600/site/runon.bin",
+   "cart": "3E",
+   "play": {
+    "steps": "../runon/steps.txt",
+    "wander": "_",
+    "seconds": 62
+   }
+  },
+  "sablon": {
+   "rom": "../sablon-2600/site/sablon.bin",
+   "cart": "3E",
+   "play": {
+    "steps": "../sablon/steps.txt",
+    "wander": "_",
+    "seconds": 69
+   }
+  },
+  "bioron": {
+   "rom": "../bioron-2600/build/bioron.bin",
+   "cart": "3E",
+   "play": {
+    "steps": "bioron.txt",
+    "wander": "_",
+    "seconds": 34
+   }
+  }
+ }
+}

@@ -38,6 +38,7 @@
   ["points-and-crossings", "Points & Crossings", "Three railway tracks, no way to stop, and it is not always a train", "https://points-and-crossings.retroverse.studio/"],
   ["pick-and-mix", "Pick & Mix", "A party game: twelve small games, and a podium after every one", "https://pick-and-mix.retroverse.studio/"],
   ["two-voices", "Two Voices", "Singalong cartridges: sing it, or play it", "https://two-voices.retroverse.studio/"],
+  ["fortune-machines", "The Fortune Machines", "Eight fortune tellers, one coin, and some advice about coats", "https://fortune.retroverse.studio/", {"go": "See all eight"}],
   ["numeron", "NUMERON", "A tin fortune teller adds up your birthday", "https://numeron-2600.retroverse.studio/"],
   ["astron", "ASTRON", "Where the Sun, Moon and planets were on your birthday", "https://astron-2600.retroverse.studio/"],
   ["arcanon", "ARCANON", "Think of a question, and turn over the cards", "https://arcanon-2600.retroverse.studio/"],

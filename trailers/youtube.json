@@ -532,6 +532,34 @@
   }
  },
  {
+  "game": "fortune-machines",
+  "title": "The Fortune Machines: eight fortune tellers | Atari 2600 trailer",
+  "hook": "Eight fortune-telling machines stand in a shut arcade. Somebody finds a coin, and asks an Atari 2600 for advice.",
+  "about": "Eight toys for the Atari 2600, each on its own cartridge. NUMERON adds up your birthday. ASTRON shows you the sky on that day. ARCANON turns over tarot cards, HEXON throws three coins, and ESPERON shuffles 36 cards from a dice game of about 1799. RUNON has a bag of runes, SABLON reads marks poked in the sand, and BIORON draws three waves and is never in doubt.\n\nEvery answer in the trailer is on the cartridges, word for word. The shuffles and throws are fair, and a program chose which ones to film. They are for fun, and none of them predicts anything.",
+  "play": "Play all eight free in your browser, or download the cartridges",
+  "made": "The gameplay is recorded from all eight cartridges, running in an emulator, with a program playing.",
+  "cart": "Eight cartridges, from 32K to 128K",
+  "url": "https://fortune.retroverse.studio/",
+  "repo": "fortune-machines",
+  "playlist": "The Fortune Machines",
+  "tags": [
+   "the fortune machines",
+   "fortune teller",
+   "tarot",
+   "runes",
+   "i ching",
+   "numerology",
+   "penny arcade"
+  ],
+  "thumb": {
+   "words": "The Fortune\nMachines",
+   "art": 2,
+   "at": 28.0,
+   "zoom": 1.35,
+   "y": 0.35
+  }
+ },
+ {
   "game": "astron",
   "title": "ASTRON: your birthday sky on an Atari 2600 | Trailer",
   "hook": "Enter a birthday, and an Atari 2600 puts the Sun, the Moon and eight planets where they were that day.",
