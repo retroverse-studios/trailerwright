@@ -1,10 +1,13 @@
-"""Make everything one YouTube upload needs, a folder for each week, from trailers/youtube.json.
+"""Make everything one YouTube upload needs, a folder for each trailer, from trailers/youtube.json.
 
     python3 tools/youtube.py [--thumbs]        --thumbs: the thumbnails only
 
 build/youtube/NN-GAME/ gets the full-size film, its captions, the thumbnail, the title and the
 description. build/youtube/index.html shows them in order, with buttons that copy the words.
 The order of youtube.json is the order of release: move an entry and run this again.
+
+Two go out a week, on the DAYS below. An entry with "posted": "2026-12-22" went out on that day. The
+rest take the next free days from START, so if a week is missed, move START and run this again.
 
 "thumb" in youtube.json:
   words   the name, broken into lines        art    which painting: 0 to 2, or a file name
@@ -18,6 +21,7 @@ An entry that is not a game can have its own "play" (the line with the link), "m
 made, instead of the words about recording the cartridge) and "fine" (small print), and leave out "cart".
 """
 import concurrent.futures as cf
+import datetime as dt
 import html, json, pathlib, re, shutil, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
@@ -29,6 +33,8 @@ W, H = 1920, 1080
 FONT = "/System/Library/Fonts/Supplemental/Copperplate.ttc"
 GOLD, INK = (255, 208, 96), (16, 12, 10)
 HOME = "https://2600.retroverse.studio/"
+START = dt.date(2027, 1, 1)                                 # the first day for a trailer that is not posted yet
+DAYS = (1, 4)                                               # Tuesday and Friday; Monday is 0
 ALWAYS = ["atari 2600", "atari 2600 homebrew", "new atari 2600 games", "atari vcs", "homebrew", "retro gaming", "game trailer", "retroverse studios"]
 
 
@@ -178,12 +184,26 @@ def check(entries):
     return bad
 
 
+def dates(entries):
+    """The day each one goes out."""
+    day, out = START, []
+    for e in entries:
+        if e.get("posted"):
+            out.append(dt.date.fromisoformat(e["posted"]))
+            continue
+        while day.weekday() not in DAYS:
+            day += dt.timedelta(1)
+        out.append(day)
+        day += dt.timedelta(1)
+    return out
+
+
 def page(entries):
     q = html.escape
-    out = []
+    out, days = [], dates(entries)
     for i, e in enumerate(entries, 1):
         d = f"{i:02d}-{e['game']}"
-        out.append(f"""<section id="{d}"><h2><label><input type="checkbox" data-k="{e['game']}"> Week {i}</label></h2>
+        out.append(f"""<section id="{d}"><h2><label><input type="checkbox" data-k="{e['game']}"> {i}. {q(e["thumb"]["words"].replace(chr(10), " "))}, {"posted " if e.get("posted") else ""}{days[i - 1]:%A} {days[i - 1].day} {days[i - 1]:%B %Y}</label></h2>
 <div class="row"><img src="{d}/thumbnail.jpg" alt="" loading="lazy"><div>
 {f'<p class="check"><b>Check first:</b> {q(e["check"])}</p>' if e.get("check") else ""}
 <h3>Title <button>Copy</button></h3><pre>{q(e['title'])}</pre>
@@ -191,22 +211,23 @@ def page(entries):
 <h3>Tags <button>Copy</button></h3><pre>{q(tags(e))}</pre>
 <p>Playlist: <b>{q(e['playlist'])}</b> &nbsp; Files: <code>build/youtube/{d}/</code> &nbsp; <a href="{d}/{e['game']}-trailer.mp4">Watch the film</a></p>
 </div></div></section>""")
-    (Y / "index.html").write_text("""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YouTube, a trailer a week</title>
+    (Y / "index.html").write_text("""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YouTube, two trailers a week</title>
 <style>body{font:16px/1.5 system-ui;margin:0 auto;max-width:1240px;padding:24px;background:#15110f;color:#ece2d0}a{color:#ffd060}h1{margin-bottom:0}
 section{border-top:1px solid #4a3f36;padding:20px 0}h2{margin:0 0 12px;color:#ffd060}h3{margin:14px 0 4px;font-size:15px}.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px}
 img{width:100%;border-radius:10px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#241d19;padding:10px 12px;border-radius:8px;margin:0}.long{max-height:220px;overflow:auto}
 button{font:inherit;font-size:14px;margin-left:8px;padding:2px 12px;border-radius:6px;border:0;background:#ffd060;color:#15110f;cursor:pointer}.check{background:#5b2d12;padding:8px 12px;border-radius:8px;margin:0}
 input{width:20px;height:20px;vertical-align:-3px}.done .row{display:none}@media(max-width:800px){.row{grid-template-columns:1fr}}</style>
-<h1>A trailer a week</h1><p>Tick a week when it is posted and it folds away. This browser remembers.</p>
+<h1>Two trailers a week</h1><p>Tuesdays and Fridays. Tick one when it is posted or scheduled and it folds away. This browser remembers.</p>
 <details open><summary><b>Once, before the first upload</b></summary><ol>
 <li>Verify the channel's phone number at youtube.com/verify. Without it YouTube will not take your own thumbnails.</li>
 <li>Turn on advanced features in Studio, under Settings, Channel, Feature eligibility. Without them the links in descriptions cannot be clicked.</li>
 <li>Make these playlists: PLAYLISTS.</li></ol></details>
-<details open><summary><b>Each week</b></summary><ol>
-<li>Drop the film from the week's folder into YouTube Studio. Paste the title, the description and the tags, and add the thumbnail and the playlist.</li>
+<details open><summary><b>Each trailer</b></summary><ol>
+<li>Drop the film from the trailer's folder into YouTube Studio. Paste the title, the description and the tags, and add the thumbnail and the playlist.</li>
 <li>Audience: not made for kids. Category: Gaming.</li>
 <li>AI use: Yes. YouTube asks for this when a video has music made with AI, and says it does not limit who sees the video.</li>
-<li>Subtitles: upload captions.vtt, with timing, in English.</li></ol></details>
+<li>Subtitles: upload captions.vtt, with timing, in English.</li>
+<li>Visibility: choose Schedule and give it the date shown here. Several can be done in one sitting.</li></ol></details>
 """.replace("PLAYLISTS", q("; ".join(dict.fromkeys(e["playlist"] for e in entries)))) + "\n".join(out) + """
 <script>document.addEventListener('click',async e=>{if(e.target.tagName!=='BUTTON')return;const t=e.target.parentNode.nextElementSibling.textContent;
 await navigator.clipboard.writeText(t);e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy',1500)});
@@ -227,4 +248,4 @@ if __name__ == "__main__":
     with cf.ProcessPoolExecutor(4) as pool:
         list(pool.map(make, enumerate(entries, 1)))
     page(entries)
-    print(f"{len(entries)} weeks in {Y}")
+    print(f"{len(entries)} trailers in {Y}, the last on {max(dates(entries))}")

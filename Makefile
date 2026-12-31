@@ -62,7 +62,7 @@ worlds-pictures:
 # One page with every trailer that has been made, to watch in a browser.
 watch:
 	python3 tools/watch.py && open build/watch.html
-# A folder a week for YouTube: film, captions, thumbnail, title and description.
+# A folder for each trailer, for YouTube: film, captions, thumbnail, title and description.
 youtube:
 	python3 tools/youtube.py && open build/youtube/index.html
 # The banner, profile picture and watermark for the channel itself.

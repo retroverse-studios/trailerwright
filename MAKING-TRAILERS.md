@@ -171,16 +171,17 @@ These commands change files in the games' own repos and commit nothing.
 ## Putting them on YouTube
 
 ```sh
-make youtube              # build/youtube/, one folder for each week, and a page to copy the words from
+make youtube              # build/youtube/, one folder for each trailer, and a page to copy the words from
 ```
 
-`trailers/youtube.json` holds the title, the description, the tags and the thumbnail's settings for each trailer. Its order is the order of release, so move an entry and run it again to change the plan. Each week's folder then has the full-size film, the captions, the thumbnail and the words. The page lists the weeks, copies the words with a click, and has the steps for the channel and for each upload.
+`trailers/youtube.json` holds the title, the description, the tags and the thumbnail's settings for each trailer. Its order is the order of release, so move an entry and run it again to change the plan. Each trailer's folder then has the full-size film, the captions, the thumbnail and the words. The page lists them with their dates, copies the words with a click, and has the steps for the channel and for each upload.
 
-- **The order.** Two Voices is first because it is Christmas carols. The four strongest come next. Cartwright follows them, once people have seen what a 2600 game can look like, and Cartridge Worlds follows Soundings, because it grew out of The Deep Six. The series are spread out so the same kind of game does not come up twice in a row. Long Haul is last because it is still being built.
+- **The dates.** Two a week, on Tuesdays and Fridays, from 1 January 2027 to 25 June 2027. An entry that has gone out has `"posted": "2026-12-22"`. The rest take the next free days from `START` in `tools/youtube.py`, so after a missed week, move `START` and run it again.
+- **The order.** Two Voices went first because it is Christmas carols. Some of the strongest games come next, one of each kind. To a new viewer every game is new, so when a game was made does not count. Each series is spread out, and the same playlist never comes up twice in a row. The first Dot & Dash trailer says another is coming, so The Open World goes after it. Long Haul is last.
 - **The first line.** YouTube shows only the start of a description, so it opens with one sentence about the game and then the link to play it.
 - **The thumbnail.** One of the trailer's paintings, the name in the trailer's own lettering, and a frame of the real game on a small television. The bottom right corner stays clear, because YouTube puts the length there. Look at them at 168 pixels wide, which is the size most people see.
 - **Not a game.** An entry can have its own `play`, `made` and `fine` lines, and `show` puts three paintings on the thumbnail in place of the television.
-- **Early builds.** Some descriptions say a game is an early build. The page has a reminder on those weeks, because it may no longer be true by then.
+- **Early builds.** Some descriptions say a game is an early build. The page has a reminder on those trailers, because it may no longer be true by then.
 - **AI.** Every description says the paintings, music and voice were made with generative AI models, credits the music, and links to that game's `AI-USE.md`. YouTube also asks, and the answer is yes.
 
 `make youtube-channel` makes the pictures for the channel itself, in `build/youtube-channel/`: the banner, the profile picture and the watermark. YouTube shows the whole banner only on a television. A phone shows the middle 1544 by 422, so the name has to fit in that, and the tool stops if it does not.

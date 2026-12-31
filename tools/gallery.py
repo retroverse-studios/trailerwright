@@ -68,13 +68,14 @@ for f in ("player.css", "player.js"):
     <div class="container nav-inner">
       <a class="wordmark" href="./">RetroVerse 2600</a>
       <div class="nav-links">
-        <a href="./#read">Start here</a>
         <a href="./#games">Games</a>
+        <a href="./#listen">Switchbox</a>
         <a href="trailers.html" aria-current="page">Trailers</a>
-        <a href="./#tools">Workbench</a>
+        <a href="./#tools">Make your own</a>
+        <a href="./#reports">Reports</a>
+        <a href="./#read">Book</a>
         <a href="./#community">Community</a>
         <a href="https://www.youtube.com/@RetroVerse2600">YouTube</a>
-        <a href="https://github.com/retroverse-studios/2600">GitHub</a>
         <a class="nav-home" href="https://retroverse.studio/">RetroVerse Studios &rarr;</a>
       </div>
     </div>
@@ -110,7 +111,7 @@ for f in ("player.css", "player.js"):
         Made by <a href="https://retroverse.studio/">RetroVerse Studios</a> in Perth,
         Western Australia. This page's source is
         <a href="https://github.com/retroverse-studios/2600">on GitHub</a>, MIT licence.
-        The trailers are also <a href="https://www.youtube.com/@RetroVerse2600">on YouTube</a>, a new one each week.
+        The trailers are also <a href="https://www.youtube.com/@RetroVerse2600">on YouTube</a>, two new ones each week.
       </p>
       <p class="fine">
         Atari and Atari 2600 are trademarks of their owner. This is a hobby project with no

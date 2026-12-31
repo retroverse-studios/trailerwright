@@ -18,7 +18,7 @@ PAINT = ("vintage airbrushed 1980s game box art, very wide panorama, desert plai
          "of the picture, deep navy starry sky above fading to a thin band of orange and magenta light at the horizon, dark empty foreground, "
          "calm, rich painted texture, no people, no buildings, no words, no letters")
 SEED = 11
-ABOUT = """New games for the Atari 2600, a console from 1977, with a trailer for one of them each week: Westerns, wreck dives, city building, puzzles and singalongs.
+ABOUT = """New games for the Atari 2600, a console from 1977, with two trailers a week: Westerns, wreck dives, city building, puzzles and singalongs.
 
 Every game plays free in your browser, and most have a ROM for Stella or a real console:
 https://2600.retroverse.studio/
