@@ -54,5 +54,18 @@
   {"page": "mind-the-walls/site/index.html", "trailers": ["mind-the-walls"], "button": "<a class=\"btn main\" href=\"#world\"", "class": "btn", "stage": "<header id=\"top\"", "url": "https://mind-the-walls.retroverse.studio/"},
   {"page": "2600-goggles/site/index.html", "trailers": ["goggles"], "button": "<a class=\"go\" href=\"#tools\"", "class": "go quiet", "stage": "<figure class=\"set\"", "made": "The pages and the cartridges they make were recorded as they ran. The paintings, music and voice were made with generative AI models.", "url": "https://2600-goggles.retroverse.studio/"},
   {"page": "picture-cart/site/index.html", "trailers": ["picture-cart"], "own": true, "url": "https://picture-cart.retroverse.studio/"},
-  {"page": "switchbox/site/index.html", "trailers": ["switchbox"], "own": true, "url": "https://switchbox.retroverse.studio/"}
+  {"page": "switchbox/site/index.html", "trailers": ["switchbox"], "own": true, "url": "https://switchbox.retroverse.studio/"},
+  {"page": "lamp-down/site/index.html", "trailers": ["last-lamp-down"], "button": "<a class=\"btn primary\" href=\"last-lamp-down.bin\"", "class": "btn", "stage": "<div class=\"tv\" id=\"screen\"", "url": "https://last-lamp-down.retroverse.studio/"},
+  {"page": "cartridge-world/build/last-range/index.html", "trailers": ["last-range"], "own": true, "url": "https://last-range.retroverse.studio/"},
+  {"page": "cartridge-world/build/one-driver/index.html", "trailers": ["one-driver"], "own": true, "url": "https://one-driver.retroverse.studio/"},
+  {"page": "cartridge-world/build/space-age/index.html", "trailers": ["space-age"], "own": true, "url": "https://space-age.retroverse.studio/"},
+  {"page": "cartridge-world/build/long-war/index.html", "trailers": ["long-war"], "own": true, "url": "https://long-war.retroverse.studio/"},
+  {"page": "cartridge-world/build/chalice-kingdom/index.html", "trailers": ["chalice-kingdom"], "own": true, "url": "https://chalice-kingdom.retroverse.studio/"},
+  {"page": "cartridge-world/build/other-expeditions/index.html", "trailers": ["other-expeditions"], "own": true, "url": "https://other-expeditions.retroverse.studio/"},
+  {"page": "cartridge-world/build/the-resort/index.html", "trailers": ["the-resort"], "own": true, "url": "https://the-resort.retroverse.studio/"},
+  {"page": "cartridge-world/build/ark-cycle/index.html", "trailers": ["ark-cycle"], "own": true, "url": "https://ark-cycle.retroverse.studio/"},
+  {"page": "cartridge-world/build/lights-out/index.html", "trailers": ["lights-out"], "own": true, "url": "https://lights-out.retroverse.studio/"},
+  {"page": "cartridge-world/build/one-year/index.html", "trailers": ["one-year"], "own": true, "url": "https://one-year.retroverse.studio/"},
+  {"page": "cartridge-world/build/one-bad-day/index.html", "trailers": ["one-bad-day"], "own": true, "url": "https://one-bad-day.retroverse.studio/"},
+  {"page": "cartridge-world/build/cartridge-games/index.html", "trailers": ["cartridge-games"], "own": true, "url": "https://cartridge-games.retroverse.studio/"}
 ]

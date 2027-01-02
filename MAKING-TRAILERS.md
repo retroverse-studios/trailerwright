@@ -1,6 +1,6 @@
 # Making the trailers
 
-How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 47 follow the formula below and are made by one command. Cartwright and Cartridge Worlds are not games, so each has its own shot list; see [Trailers that are not for a game](#trailers-that-are-not-for-a-game).
+How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 48 follow the formula below and are made by one command. Cartwright and Cartridge Worlds are not games, so each has its own shot list; see [Trailers that are not for a game](#trailers-that-are-not-for-a-game).
 
 ## In short
 
@@ -220,7 +220,7 @@ make youtube              # build/youtube/, one folder for each trailer, and a p
 
 `trailers/youtube.json` holds the title, the description, the tags and the thumbnail's settings for each trailer. Its order is the order of release, so move an entry and run it again to change the plan. Each trailer's folder then has the full-size film, the captions, the thumbnail and the words. The page lists them with their dates, copies the words with a click, and has the steps for the channel and for each upload.
 
-- **The dates.** Two a week, on Tuesdays and Fridays, from 5 January 2027 to 13 July 2027. An entry that has gone out has `"posted": "2026-12-22"`, and one waiting in YouTube Studio has `"scheduled"` with its date. The rest take the next free days from `START` in `tools/youtube.py`, so after a missed week, move `START` and run it again.
+- **The dates.** Two a week, on Tuesdays and Fridays, from 5 January 2027 to 16 July 2027. An entry that has gone out has `"posted": "2026-12-22"`, and one waiting in YouTube Studio has `"scheduled"` with its date. The rest take the next free days from `START` in `tools/youtube.py`, so after a missed week, move `START` and run it again.
 - **The order.** Two Voices went first because it is Christmas carols. Some of the strongest games come next, one of each kind. To a new viewer every game is new, so when a game was made does not count. Each series is spread out, and the same playlist never comes up twice in a row, except that a series trailer goes out just before one of its own games: The Deep Six before Soundings, The Fortune Machines before ASTRON, the Hands-on Labs before the AI Lab, and Keepers before Junction. The first Dot & Dash trailer says another is coming, so The Open World goes after it. Long Haul is last.
 - **The playlists.** Their titles and descriptions are in `trailers/playlists.json`, and the page has buttons to copy them. They match the groups on the 2600 site, and each title says what is inside, because somebody searching has not heard of the series.
 - **The first line.** YouTube shows only the start of a description, so it opens with one sentence about the game and then the link to play it.

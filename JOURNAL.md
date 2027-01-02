@@ -136,4 +136,4 @@ It goes out on 5 February 2027, the day before the Chinese New Year. B3/S23 had 
 
 Last Lamp Down is too long a game to film by wandering, so its plan plays the whole of it. The first run looked right for two and a half minutes and was checked no further. Checked to the end, the film's console had gone its own way and was showing a QR code where a cavern should be. The cartridge's dice start from the console's timer, and two emulators start that timer differently. With the same first number, both play the same 36 minutes.
 
-The thirteen films wait in `trailers/waiting.json` until Michael has watched them.
+Michael said yes the same day, so each film is on its own page, and all thirteen are on the trailers page, where the worlds have a group to themselves.
