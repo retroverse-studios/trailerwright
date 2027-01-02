@@ -49,6 +49,7 @@ plans: node_modules
 	$(BUNDLE) tools/plans/runon.mjs && node build/plans/runon.mjs ../runon-2600/site/runon.bin ../runon-2600/build/runon.sym > build/plans/runon.txt && mv build/plans/runon.txt trailers/runon/steps.txt
 	$(BUNDLE) tools/plans/points-and-crossings.mjs && node build/plans/points-and-crossings.mjs ../points-and-crossings/build/points.bin ../points-and-crossings/build/points.sym 5 5 > build/plans/points-and-crossings.txt && mv build/plans/points-and-crossings.txt trailers/points-and-crossings/steps.txt
 	python3 -B tools/plans/please-go-on.py > build/plans/please-go-on.txt && mv build/plans/please-go-on.txt trailers/please-go-on/steps.txt
+	python3 -B tools/plans/last-lamp-down.py > build/plans/last-lamp-down.txt && mv build/plans/last-lamp-down.txt trailers/last-lamp-down/steps.txt
 	python3 -B tools/plans/piton.py 26 > build/plans/piton.txt && mv build/plans/piton.txt trailers/piton/steps.txt
 	python3 -B tools/plans/county-seat.py bank normal > build/plans/county-seat.txt && mv build/plans/county-seat.txt trailers/county-seat/steps.txt
 # Cartwright filmed as its starter game is made in it, and the cartridges it saves. About two minutes.

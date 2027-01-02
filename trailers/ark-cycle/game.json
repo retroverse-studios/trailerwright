@@ -1,0 +1,62 @@
+{
+ "world": "ark-cycle",
+ "title": "The\nArk Cycle",
+ "address": "ark-cycle.retroverse.studio",
+ "sub": "Five old cartridges, one way home",
+ "beats": [
+  {
+   "art": "ark-1",
+   "say": "The city was always going to fall."
+  },
+  {
+   "art": "ark-thread",
+   "say": "One small ship got out."
+  },
+  {
+   "art": "ark-aerial",
+   "wait": 1.1
+  },
+  {
+   "art": "ark-2",
+   "say": "It went from world to world, and took two of everything."
+  },
+  {
+   "art": "ark-3",
+   "say": "Some worlds did not want it there."
+  },
+  {
+   "art": "ark-4",
+   "say": "Some were already at war."
+  },
+  {
+   "art": "ark-thread",
+   "say": "The fuel never lasts.",
+   "zoom": [
+    1.35,
+    1.55
+   ],
+   "focus": [
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "art": "ark-5",
+   "say": "Somewhere there is a planet that will take them in."
+  }
+ ],
+ "closing": "ark-5",
+ "hit": "ark-cover",
+ "over": "ark-thread",
+ "music": {
+  "genre": "cinematic space opera trailer",
+  "about": "epic movie trailer score about the last ship from a drowned city. Opens very quiet: deep slow underwater tones, a far off choir and one music box note"
+ },
+ "crop": {
+  "ark-1": 0.75,
+  "ark-4": 0.8,
+  "ark-3": 0.3,
+  "ark-5": 0.3,
+  "ark-2": 0.4
+ }
+}

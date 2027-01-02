@@ -1,0 +1,61 @@
+{
+ "world": "space-age",
+ "title": "The\nSpace Age",
+ "address": "space-age.retroverse.studio",
+ "sub": "Three old cartridges, one flight number",
+ "beats": [
+  {
+   "art": "space-aerial",
+   "say": "Somebody had to go first."
+  },
+  {
+   "art": "space-1",
+   "say": "Flight one oh one went up, and it came home.",
+   "show": "Flight 101 went up, and it came home."
+  },
+  {
+   "art": "space-thread",
+   "say": "They kept the number."
+  },
+  {
+   "art": "space-2",
+   "say": "A generation later, it is a bus."
+  },
+  {
+   "art": "space-2",
+   "say": "It stops at every dome.",
+   "zoom": [
+    1.4,
+    1.5
+   ],
+   "focus": [
+    0.3,
+    0.9
+   ]
+  },
+  {
+   "art": "space-3",
+   "say": "A generation after that, somebody has to hold the edge of the map."
+  },
+  {
+   "art": "space-4",
+   "say": "Flight one oh one is a warship now.",
+   "show": "Flight 101 is a warship now."
+  }
+ ],
+ "closing": "space-thread",
+ "hit": "space-cover",
+ "over": "space-3",
+ "music": {
+  "genre": "1960s space race movie trailer",
+  "about": "epic movie trailer score about the first rocket and the last. Opens very quiet: slow radio beeps, one held organ note and a distant solo french horn"
+ },
+ "crop": {
+  "space-1": 0.45,
+  "space-3": 0.5,
+  "space-2": 0.3,
+  "space-4": 0.25,
+  "space-aerial": 0.35,
+  "space-cover": 0.5
+ }
+}

@@ -9,6 +9,8 @@ The order of youtube.json is the order of release: move an entry and run this ag
 Two go out a week, on the DAYS below. An entry with "posted": "2026-12-22" went out on that day,
 and one with "scheduled" is already in YouTube Studio with that date, so neither moves. The rest take the next free days from START, so if a week is missed, move START and run this again.
 
+The twelve Cartridge Worlds' own trailers stay off YouTube, so they have no entry. The series trailer is in the list.
+
 The playlists' titles and descriptions are in trailers/playlists.json. "playlist" in youtube.json is a
 playlist's "name" there.
 
@@ -176,7 +178,7 @@ def make(job):
 def check(entries):
     """YouTube's limits, and this project's own rules."""
     bad = []
-    made = {p.parent.name for p in (ROOT / "trailers").glob("*/game.json")} | {"last-spur"}
+    made = {p.parent.name for p in (ROOT / "trailers").glob("*/game.json") if "world" not in json.loads(p.read_text())} | {"last-spur"}
     names = [e["game"] for e in entries]
     bad += [f"{n}: no entry in youtube.json" for n in made - set(names)] + [f"{n}: in youtube.json twice" for n in set(names) if names.count(n) > 1]
     lists = {p["name"] for p in PLAYLISTS}

@@ -1,0 +1,64 @@
+{
+ "world": "long-war",
+ "title": "The\nLong War",
+ "address": "long-war.retroverse.studio",
+ "sub": "Five old cartridges, one war",
+ "beats": [
+  {
+   "art": "aerial-war",
+   "say": "Nobody remembers who fired first."
+  },
+  {
+   "art": "war-1",
+   "say": "It began with two tanks and a hedge."
+  },
+  {
+   "art": "war-2",
+   "say": "Then it reached the harbour."
+  },
+  {
+   "art": "war-3",
+   "say": "It went up the river."
+  },
+  {
+   "art": "war-4",
+   "say": "It crossed the desert."
+  },
+  {
+   "art": "war-thread",
+   "say": "There is one voice on the radio, all the way through."
+  },
+  {
+   "art": "war-cover",
+   "say": "Call sign, Wren.",
+   "show": "Call sign Wren."
+  },
+  {
+   "art": "war-5",
+   "say": "Nobody wins the last night."
+  },
+  {
+   "art": "war-thread",
+   "say": "You count how long the towns stayed lit.",
+   "zoom": [
+    1.3,
+    1.5
+   ]
+  }
+ ],
+ "closing": "war-1",
+ "hit": "war-5",
+ "over": "war-cover",
+ "music": {
+  "genre": "solemn marching war film trailer",
+  "about": "epic movie trailer score about a war nobody remembers starting. Opens very quiet: one distant snare drum and a low lonely trumpet in the mist"
+ },
+ "crop": {
+  "war-1": 0.7,
+  "war-2": 0.3,
+  "war-5": 0.7,
+  "war-4": 0.35,
+  "war-3": 0.5,
+  "war-cover": 0.25
+ }
+}

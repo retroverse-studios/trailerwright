@@ -1,0 +1,61 @@
+{
+ "world": "cartridge-games",
+ "title": "The Cartridge\nGames",
+ "address": "cartridge-games.retroverse.studio",
+ "sub": "Five old cartridges, one medal table",
+ "beats": [
+  {
+   "art": "games-aerial",
+   "say": "Every four years, the islands hold their games."
+  },
+  {
+   "art": "games-cover",
+   "say": "Every nation sends one athlete."
+  },
+  {
+   "art": "games-1",
+   "say": "The athlete does everything."
+  },
+  {
+   "art": "games-2",
+   "say": "Ten events in one day."
+  },
+  {
+   "art": "games-3",
+   "say": "Then a mountain."
+  },
+  {
+   "art": "games-4",
+   "say": "Then hockey."
+  },
+  {
+   "art": "games-thread",
+   "say": "Somebody has to carry the flame up there.",
+   "wait": 0.5
+  },
+  {
+   "art": "games-5",
+   "say": "Then there is swimming."
+  },
+  {
+   "card": true,
+   "say": "You pick the nation."
+  }
+ ],
+ "closing": "games-thread",
+ "hit": "games-cover",
+ "over": "games-aerial",
+ "wind": 0.2,
+ "music": {
+  "genre": "olympic stadium movie trailer",
+  "about": "triumphant sports movie trailer score. Opens very quiet: one solo trumpet far away in an empty stadium and a soft timpani roll"
+ },
+ "crop": {
+  "games-1": 0.05,
+  "games-2": 0,
+  "games-3": 0.45,
+  "games-4": 0.6,
+  "games-5": 0,
+  "games-cover": 0.25
+ }
+}

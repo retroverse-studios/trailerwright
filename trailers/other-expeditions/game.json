@@ -1,0 +1,67 @@
+{
+ "world": "other-expeditions",
+ "title": "The Other\nExpeditions",
+ "address": "other-expeditions.retroverse.studio",
+ "sub": "Three old cartridges, one rope",
+ "beats": [
+  {
+   "art": "expeditions-aerial",
+   "say": "Other people went down before you."
+  },
+  {
+   "art": "expeditions-1",
+   "say": "The first party had twenty minutes, in a jungle that goes round in a circle."
+  },
+  {
+   "art": "expeditions-2",
+   "say": "The second went down the mine, to bring the miners back."
+  },
+  {
+   "art": "expeditions-4",
+   "wait": 1.1
+  },
+  {
+   "art": "expeditions-thread",
+   "say": "Each of them left a rope for the next."
+  },
+  {
+   "art": "expeditions-cover",
+   "say": "The third was looking for a lost niece."
+  },
+  {
+   "art": "expeditions-3",
+   "say": "And her cat.",
+   "wait": 0.9
+  },
+  {
+   "art": "expeditions-thread",
+   "say": "Some of them came back.",
+   "zoom": [
+    1.3,
+    1.6
+   ],
+   "focus": [
+    0.5,
+    0.8
+   ]
+  }
+ ],
+ "closing": "expeditions-thread",
+ "closing_focus": [
+  0.5,
+  0.75
+ ],
+ "hit": "expeditions-3",
+ "over": "expeditions-aerial",
+ "music": {
+  "genre": "jungle adventure movie trailer",
+  "about": "epic adventure movie trailer score about going down a very deep hole. Opens very quiet: dripping water, one low hand drum and a breathy bamboo flute"
+ },
+ "crop": {
+  "expeditions-1": 0.75,
+  "expeditions-2": 0.45,
+  "expeditions-3": 0.25,
+  "expeditions-4": 0.35,
+  "expeditions-cover": 0.55
+ }
+}

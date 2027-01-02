@@ -131,3 +131,9 @@ It goes out on 5 February 2027, the day before the Chinese New Year. B3/S23 had 
 **The Fortune Machines again.** BESTION made nine, so the series trailer was cut again before it goes out. The score did not have to change: the machines are called a little faster, and there is a fifth answer, "They owe you a biscuit." It follows the sandwich.
 
 **On television, 2027-01-02.** The trailers go out on YouTube two a week, and Michael wanted them somewhere they all play now. He thought of the television in Switchbox, with a channel that plays them at random. `make tv` writes the list that channel reads, from the same file as the page of all the trailers, and checks that each film is online.
+
+**Twelve worlds and a lamp, 2027-01-02.** Michael asked which pages still had no trailer. Then he asked for one for each of the twelve Cartridge Worlds, kept off the YouTube list, and one for Last Lamp Down, which he had finished. He also wanted each of the two Stella trailers on its own game's page as well as the front one. The worlds share one shape and have their own words, music and one new painting each. The first cuts took the heads off several people, because the paintings are taller than the screen. So every picture now says which part of it to keep.
+
+Last Lamp Down is too long a game to film by wandering, so its plan plays the whole of it. The first run looked right for two and a half minutes and was checked no further. Checked to the end, the film's console had gone its own way and was showing a QR code where a cavern should be. The cartridge's dice start from the console's timer, and two emulators start that timer differently. With the same first number, both play the same 36 minutes.
+
+The thirteen films wait in `trailers/waiting.json` until Michael has watched them.

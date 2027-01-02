@@ -1,0 +1,63 @@
+{
+ "world": "the-resort",
+ "title": "The\nResort",
+ "address": "the-resort.retroverse.studio",
+ "sub": "Five old cartridges, one week",
+ "beats": [
+  {
+   "art": "aerial-resort",
+   "say": "You have booked a week at Halcyon Key."
+  },
+  {
+   "art": "resort-1",
+   "say": "Monday. Tennis, before it gets hot."
+  },
+  {
+   "art": "resort-2",
+   "say": "Tuesday. Baseball. The waiters are good.",
+   "show": "Tuesday. Baseball, and the waiters are good."
+  },
+  {
+   "art": "resort-3",
+   "say": "Wednesday. It rained."
+  },
+  {
+   "art": "resort-4",
+   "say": "Thursday. Golf, on a cliff."
+  },
+  {
+   "art": "resort-thread",
+   "say": "Nobody will talk about Friday.",
+   "wait": 0.5
+  },
+  {
+   "art": "resort-5",
+   "say": "They have put up a boxing ring."
+  },
+  {
+   "art": "resort-cover",
+   "say": "Enjoy your stay."
+  }
+ ],
+ "closing": "resort-thread",
+ "closing_focus": [
+  0.5,
+  0.55
+ ],
+ "hit": "resort-5",
+ "over": "aerial-resort",
+ "wind": 0.15,
+ "music": {
+  "genre": "1950s tropical lounge turning into an epic movie trailer",
+  "about": "movie trailer score about a holiday that is going too well. Opens very quiet and sunny: a soft vibraphone and brushed drums, slow tropical lounge, with one low worried string note under it"
+ },
+ "crop": {
+  "resort-1": 0.8,
+  "resort-2": 1,
+  "resort-5": 0.85,
+  "resort-4": 0.7,
+  "resort-3": 0.5,
+  "resort-cover": 0.6,
+  "aerial-resort": 0.3
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "what": "Films that are made and waiting for Michael to watch them. When he says yes, move each entry to the file it is named after. For the worlds, also put \"trailer\" in worlds/NAME.json in ../cartridge-world and run its tools/build.py. Then place.py, gallery.py, the documents' pages on this site, and make tv once they are online.",
+ "world trailer": {"name": "NAME", "seconds": 52, "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."},
+ "pages.json": [
+  {"page": "lamp-down/site/index.html", "trailers": ["last-lamp-down"], "button": "<a class=\"btn primary\" href=\"last-lamp-down.bin\"", "class": "btn", "stage": "<div class=\"tv\" id=\"screen\"", "url": "https://last-lamp-down.retroverse.studio/"},
+  {"page": "cartridge-world/build/last-range/index.html", "trailers": ["last-range"], "own": true, "url": "https://last-range.retroverse.studio/"},
+  {"page": "cartridge-world/build/one-driver/index.html", "trailers": ["one-driver"], "own": true, "url": "https://one-driver.retroverse.studio/"},
+  {"page": "cartridge-world/build/space-age/index.html", "trailers": ["space-age"], "own": true, "url": "https://space-age.retroverse.studio/"},
+  {"page": "cartridge-world/build/long-war/index.html", "trailers": ["long-war"], "own": true, "url": "https://long-war.retroverse.studio/"},
+  {"page": "cartridge-world/build/chalice-kingdom/index.html", "trailers": ["chalice-kingdom"], "own": true, "url": "https://chalice-kingdom.retroverse.studio/"},
+  {"page": "cartridge-world/build/other-expeditions/index.html", "trailers": ["other-expeditions"], "own": true, "url": "https://other-expeditions.retroverse.studio/"},
+  {"page": "cartridge-world/build/the-resort/index.html", "trailers": ["the-resort"], "own": true, "url": "https://the-resort.retroverse.studio/"},
+  {"page": "cartridge-world/build/ark-cycle/index.html", "trailers": ["ark-cycle"], "own": true, "url": "https://ark-cycle.retroverse.studio/"},
+  {"page": "cartridge-world/build/lights-out/index.html", "trailers": ["lights-out"], "own": true, "url": "https://lights-out.retroverse.studio/"},
+  {"page": "cartridge-world/build/one-year/index.html", "trailers": ["one-year"], "own": true, "url": "https://one-year.retroverse.studio/"},
+  {"page": "cartridge-world/build/one-bad-day/index.html", "trailers": ["one-bad-day"], "own": true, "url": "https://one-bad-day.retroverse.studio/"},
+  {"page": "cartridge-world/build/cartridge-games/index.html", "trailers": ["cartridge-games"], "own": true, "url": "https://cartridge-games.retroverse.studio/"}],
+ "gallery.json": [
+  {"group": "Adventures", "films": [
+   ["last-lamp-down", "Last Lamp Down", "Light five cold fires with a lamp that burns your money", "https://last-lamp-down.retroverse.studio/"]]},
+  {"group": "Cartridge Worlds", "films": [
+   ["last-range", "The Last Range", "A cattle drive, a town, a gold train and a duel. Then, a generation later, a biplane over the farms", "https://last-range.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["one-driver", "One Driver", "A whole career in six cartridges. The last one is the drive home", "https://one-driver.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["space-age", "The Space Age", "The launch, the commute and the frontier. Three carts, one space age", "https://space-age.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["long-war", "The Long War", "It started as two tanks and a hedge. It ended with the sky on fire", "https://long-war.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["chalice-kingdom", "The Chalice Kingdom", "A chalice, a dragon's hoard, a haunted manor and the dark beneath it. One kingdom, a few hundred years", "https://chalice-kingdom.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["other-expeditions", "The Other Expeditions", "Before anyone went down the trench, other people went down other holes. Some of them came back", "https://other-expeditions.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["the-resort", "The Resort", "Tennis, baseball, bowling, golf and boxing. One week at Halcyon Key", "https://the-resort.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["ark-cycle", "The Ark Cycle", "A city falls into the sea. One small ship gets out. The rest is the long way home", "https://ark-cycle.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["lights-out", "Lights Out", "One night the lights went out everywhere. All you could see was posts, eyes and a small lit square", "https://lights-out.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["one-year", "One Year", "Spring, summer, autumn, winter. Four carts, one farm, one year", "https://one-year.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["one-bad-day", "One Bad Day", "A robbery, a bomber, a jammed highway, a lunch rush and a fire. All before dinner", "https://one-bad-day.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}],
+   ["cartridge-games", "The Cartridge Games", "Five carts, ten years of 2600 sport, one games. Pick a nation and fill in the medal table", "https://cartridge-games.retroverse.studio/", {"go": "Read the chapters", "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."}]]}]
+}

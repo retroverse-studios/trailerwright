@@ -1,0 +1,80 @@
+{
+ "world": "one-driver",
+ "title": "One\nDriver",
+ "address": "one-driver.retroverse.studio",
+ "sub": "Six old cartridges, one career",
+ "beats": [
+  {
+   "art": "drive-1",
+   "say": "It starts with a borrowed engine.",
+   "zoom": [
+    1.55,
+    1.45
+   ],
+   "focus": [
+    0.85,
+    0.7
+   ]
+  },
+  {
+   "art": "drive-1",
+   "say": "The first race is over in six seconds.",
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "art": "drive-2",
+   "say": "Then it is Friday nights on Main Street."
+  },
+  {
+   "art": "drive-3",
+   "say": "Then there is a grandstand."
+  },
+  {
+   "art": "drive-4",
+   "say": "Then it is other countries."
+  },
+  {
+   "art": "drive-5",
+   "say": "Then one race that goes on for days."
+  },
+  {
+   "art": "drive-thread",
+   "say": "Same hands. Faster cars."
+  },
+  {
+   "art": "drive-cover",
+   "wait": 1.2
+  },
+  {
+   "art": "drive-6",
+   "say": "And when it is over, somebody has to drive home.",
+   "wait": 0.4
+  }
+ ],
+ "closing": "drive-5",
+ "hit": "drive-cover",
+ "over": "drive-6",
+ "quick": [
+  "drive-1",
+  "drive-3",
+  "drive-2",
+  "drive-5",
+  "drive-4"
+ ],
+ "music": {
+  "genre": "heartland rock movie trailer",
+  "about": "driving rock movie trailer score about a racing career. Opens quiet: one lonely electric guitar note over a low engine-like drone at dusk"
+ },
+ "crop": {
+  "drive-4": 0.95,
+  "drive-3": 0.7,
+  "drive-6": 0.75,
+  "drive-5": 0.75,
+  "drive-1": 0.55,
+  "drive-2": 0.55,
+  "drive-cover": 0.15
+ }
+}

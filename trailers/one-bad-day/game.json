@@ -1,0 +1,81 @@
+{
+ "world": "one-bad-day",
+ "title": "One\nBad Day",
+ "address": "one-bad-day.retroverse.studio",
+ "sub": "Five old cartridges, one Tuesday",
+ "beats": [
+  {
+   "art": "badday-thread",
+   "say": "Nothing ever happens in this town.",
+   "wait": 0.3,
+   "zoom": [
+    1.3,
+    1.4
+   ],
+   "focus": [
+    0.45,
+    1
+   ],
+   "y": 0.27
+  },
+  {
+   "art": "badday-2",
+   "say": "Nine in the morning. There is a crook in the department store."
+  },
+  {
+   "art": "badday-1",
+   "say": "Mid-morning. Somebody is on the roof with bombs."
+  },
+  {
+   "card": true,
+   "say": "The highway has stopped."
+  },
+  {
+   "art": "badday-3",
+   "say": "There is a chicken.",
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "wait": 0.4
+  },
+  {
+   "art": "badday-4",
+   "say": "Everybody wants lunch."
+  },
+  {
+   "art": "badday-5",
+   "say": "Now the newspaper is on fire."
+  },
+  {
+   "art": "badday-aerial",
+   "say": "It is still Tuesday.",
+   "wait": 0.3
+  }
+ ],
+ "closing": "badday-3",
+ "closing_focus": [
+  0.5,
+  0.3
+ ],
+ "hit": "badday-cover",
+ "over": "badday-aerial",
+ "wind": 0.15,
+ "music": {
+  "genre": "disaster movie trailer",
+  "about": "disaster movie trailer score about a small town having a very bad day. Opens very quiet and sweet: one glockenspiel and birdsong at dawn, then a low worried string note"
+ },
+ "crop": {
+  "badday-1": 0,
+  "badday-5": 0.8,
+  "badday-2": 0.75,
+  "badday-3": 0.3,
+  "badday-4": 0.6,
+  "badday-cover": 0.75,
+  "badday-aerial": 0.3
+ }
+}

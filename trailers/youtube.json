@@ -1387,5 +1387,28 @@
    "at": 34,
    "zoom": 1.12
   }
+ },
+ {
+  "game": "last-lamp-down",
+  "title": "Last Lamp Down: your lamp burns your money | Atari 2600 trailer",
+  "hook": "Five fires kept the town warm, and last night they went out. You are the last lamplighter, and your lamp burns cinders.",
+  "about": "Wren Tallow goes down a shaft with five dark regions in it, to light five furnaces. Her lamp burns cinders, and cinders are also her money. So every step in the dark is paid for. Burn them to see, bank them in the town, or carry them deeper and risk the lot.\n\nEach furnace has something lying on it, and its eye opens while you feed the fire. Each one you light gives you something new to carry.\n\nIt plays free in your browser, with a manual and a strategy guide on its page.",
+  "cart": "64K cartridge, 1 player",
+  "url": "https://last-lamp-down.retroverse.studio/",
+  "repo": "lamp-down",
+  "playlist": "Adventures",
+  "tags": [
+   "last lamp down",
+   "platform game",
+   "metroidvania",
+   "cave exploration"
+  ],
+  "thumb": {
+   "words": "Last Lamp\nDown",
+   "art": 1,
+   "at": 36.0,
+   "zoom": 1.15,
+   "light": 1.4
+  }
  }
 ]

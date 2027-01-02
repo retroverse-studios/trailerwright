@@ -16,6 +16,8 @@
  {"page": "please-go-on/index.html", "trailers": ["please-go-on"], "beside": "<div class=\"boxwrap\">", "keep": 0.5},
  {"page": "stake-and-claim/site/index.html", "trailers": ["stake-and-claim"], "on": "<section class=\"hero\""},
  {"page": "stellas-evolution/index.html", "trailers": ["stella-was-alone", "stella-was-together"], "on": "<section class=\"poster\""},
+ {"page": "stellas-evolution/alone/index.html", "trailers": ["stella-was-alone"], "button": "<a class=\"btn primary\" href=\"#play\"", "class": "btn", "stage": "<section class=\"game-head\"", "from": "../trailer", "url": "https://stellasevolution.retroverse.studio/alone/"},
+ {"page": "stellas-evolution/together/index.html", "trailers": ["stella-was-together"], "button": "<a class=\"btn primary\" href=\"#play\"", "class": "btn", "stage": "<section class=\"game-head\"", "from": "../trailer", "url": "https://stellasevolution.retroverse.studio/together/"},
  {"page": "still-life/index.html", "trailers": ["still-life"], "beside": "<div>\n      <div class=\"tv\"><canvas id=\"attract\"", "keep": 1},
  {"page": "two-voices/site/index.html", "trailers": ["two-voices"], "beside": "<div class=\"tv\"><img src=\"img/christmas/sing.png\"", "keep": 0},
  {"page": "wake-diver/site/index.html", "trailers": ["wake-diver"], "on": "<section class=\"poster\""},

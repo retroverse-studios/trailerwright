@@ -12,6 +12,7 @@ in a two-column hero that the card takes the place of, and "keep" how large that
 "button" is an element, in a hero's row of buttons, that a "Watch the trailer" button goes after; it takes "class" from
 the page's own buttons, and the film plays in place of the element that starts with "stage".
 "own" is for a page made by a program that writes the button itself: only the files are copied.
+"from" is where the files already are, such as "../trailer", for a second page on the same site: nothing is copied.
 "made" changes the line under the film, for a trailer with no cartridge in it. "url" is the live page, for tools/test-pages.mjs.
 """
 import html, json, pathlib, re, shutil, subprocess, sys
@@ -43,29 +44,31 @@ def card(name, many, kind, entry):
     title = html.escape(g.get("name", g["title"].replace("\n", ": ")))
     words = f"{title.split(': ')[-1]}: the trailer" if many else "Watch the trailer"
     s = seconds(name)
+    at = entry.get("from", "trailer")
     made = f' data-made="{html.escape(entry["made"])}"' if "made" in entry else ""
-    link = f'data-trailer data-captions="trailer/{name}.vtt" href="trailer/{name}.mp4"{made} aria-label="Watch the {title.removeprefix("The ")} trailer, {s} seconds"'
+    link = f'data-trailer data-captions="{at}/{name}.vtt" href="{at}/{name}.mp4"{made} aria-label="Watch the {title.removeprefix("The ")} trailer, {s} seconds"'
     play = '<span class="rv-play" aria-hidden="true"></span>'
     if kind == "button":
-        return f'<a class="{entry["class"]}" data-poster="trailer/{name}.jpg" {link}>{words} <span class="rv-time">0:{s}</span></a>'
+        return f'<a class="{entry["class"]}" data-poster="{at}/{name}.jpg" {link}>{words} <span class="rv-time">0:{s}</span></a>'
     if kind == "on":
-        return f'<a class="rv-go" data-poster="trailer/{name}.jpg" {link}>{play}<span class="rv-words">{words} <span>0:{s}</span></span></a>'
-    return (f'<a class="rv-card" {link}><img src="trailer/{name}.jpg" width="1280" height="720" alt="">'
+        return f'<a class="rv-go" data-poster="{at}/{name}.jpg" {link}>{play}<span class="rv-words">{words} <span>0:{s}</span></span></a>'
+    return (f'<a class="rv-card" {link}><img src="{at}/{name}.jpg" width="1280" height="720" alt="">'
             f'{play}<span class="rv-label"><span>{words}</span><span>0:{s}</span></span></a>')
 
 
 def place(entry):
     page = ALL / entry["page"]
-    out = page.parent / "trailer"
-    out.mkdir(exist_ok=True)
-    for n in entry["trailers"]:
-        for ext in ("mp4", "vtt", "jpg"):
-            if (W / f"{n}.{ext}").exists():
-                shutil.copyfile(W / f"{n}.{ext}", out / f"{n}.{ext}")
-            else:
-                print(f"  not made yet: {n}.{ext}")
-    for f in ("player.css", "player.js"):
-        shutil.copyfile(P / f, out / f)
+    if "from" not in entry:
+        out = page.parent / "trailer"
+        out.mkdir(exist_ok=True)
+        for n in entry["trailers"]:
+            for ext in ("mp4", "vtt", "jpg"):
+                if (W / f"{n}.{ext}").exists():
+                    shutil.copyfile(W / f"{n}.{ext}", out / f"{n}.{ext}")
+                else:
+                    print(f"  not made yet: {n}.{ext}")
+        for f in ("player.css", "player.js"):
+            shutil.copyfile(P / f, out / f)
     if entry.get("own"):
         print(entry["page"], "(files only)")
         return
@@ -96,7 +99,8 @@ def place(entry):
         j = s.index(">", i)
         s = s[:j] + " data-trailer-stage" + s[j:]
     if "trailer/player.js" not in s:
-        s = s.replace("</head>", '<link rel="stylesheet" href="trailer/player.css">\n<script src="trailer/player.js" defer></script>\n</head>', 1)
+        at = entry.get("from", "trailer")
+        s = s.replace("</head>", f'<link rel="stylesheet" href="{at}/player.css">\n<script src="{at}/player.js" defer></script>\n</head>', 1)
     page.write_text(s, encoding="utf-8")
     print(entry["page"])
 

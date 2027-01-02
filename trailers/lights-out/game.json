@@ -1,0 +1,70 @@
+{
+ "world": "lights-out",
+ "title": "Lights\nOut",
+ "address": "lights-out.retroverse.studio",
+ "sub": "Four old cartridges, one night",
+ "beats": [
+  {
+   "card": true,
+   "say": "One night, all the lights went out.",
+   "wait": 0.6,
+   "size": 76
+  },
+  {
+   "art": "lights-1",
+   "say": "First you have headlights."
+  },
+  {
+   "art": "lights-thread",
+   "say": "Then you have a match.",
+   "wait": 0.4
+  },
+  {
+   "art": "lights-2",
+   "say": "Something in the house can see without one."
+  },
+  {
+   "art": "lights-cover",
+   "say": "There is a stair in the cellar. It goes a long way down."
+  },
+  {
+   "art": "lights-3",
+   "say": "Then you have a lantern."
+  },
+  {
+   "art": "lights-4",
+   "say": "Then there is a house full of children, playing hide and seek."
+  },
+  {
+   "art": "lights-4",
+   "say": "They think this is wonderful.",
+   "zoom": [
+    1.5,
+    1.6
+   ],
+   "focus": [
+    0.55,
+    0.7
+   ]
+  },
+  {
+   "card": true,
+   "say": "Play it with the lights off."
+  }
+ ],
+ "closing": "lights-2",
+ "hit": "lights-3",
+ "over": "lights-1",
+ "music": {
+  "genre": "dark suspense movie trailer",
+  "about": "suspense movie trailer score about a night when every light went out. Opens almost silent: one low synthesizer note, a slow heartbeat and a far off music box"
+ },
+ "crop": {
+  "lights-1": 0.95,
+  "lights-cover": 0.7,
+  "lights-2": 0.6,
+  "lights-3": 0.4,
+  "lights-4": 0.75
+ },
+ "poster": "lights-2"
+}

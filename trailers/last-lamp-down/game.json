@@ -1,0 +1,70 @@
+{
+ "title": "LAST LAMP\nDOWN",
+ "name": "Last Lamp Down",
+ "say_title": "Last Lamp Down",
+ "maker": "RetroVerse Studios",
+ "address": "last-lamp-down.retroverse.studio",
+ "cart": "3E",
+ "rom": "../lamp-down/site/last-lamp-down.bin",
+ "story": [
+  {
+   "say": "Five fires kept the town warm. Last night, they all went out."
+  },
+  {
+   "say": "There is one lamplighter left."
+  },
+  {
+   "say": "Her lamp burns the only money she has."
+  }
+ ],
+ "cards": [
+  "Burn it",
+  "Bank it",
+  "Or go deeper"
+ ],
+ "art": [
+  {
+   "file": "../lamp-down/art/trailer-town.png"
+  },
+  {
+   "file": "../lamp-down/art/trailer-wren.png"
+  },
+  {
+   "file": "../lamp-down/art/trailer-cinders.png"
+  }
+ ],
+ "music": {
+  "genre": "cinematic orchestral dark fantasy adventure trailer",
+  "about": "epic movie trailer score about a lamplighter going down a cold mine shaft with one small flame. Opens very quiet: a lone music box, a low held cello note and wind in a deep shaft, cold and lonely but warm at its heart. A slow low drum like a heartbeat starts far below and comes steadily closer"
+ },
+ "credit": "Paintings, music and voice made with generative AI models\nMusic: Powered by Stability AI",
+ "poster": 1,
+ "steady": true,
+ "play": {
+  "steps": "steps.txt",
+  "keeps": "0-34 386-403 440-466 538-546 1088-1110 1194-1216 1630-1662"
+ },
+ "seed": 1,
+ "opening": 0.5,
+ "focus": [
+  0.5,
+  0.0
+ ],
+ "moments": [
+  10,
+  29.4,
+  79.4,
+  80.65,
+  54.4,
+  102.3,
+  133.9,
+  41.9,
+  64.0,
+  116.0,
+  150.5
+ ],
+ "closing": 117.95,
+ "hit": 121.7,
+ "linger": 0.5,
+ "sub": "For the Atari 2600"
+}

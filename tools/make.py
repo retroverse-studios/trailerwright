@@ -17,6 +17,8 @@ changed are remade. In it:
                                U D L R (stick), F (fire), S (Select), X (Reset) or _ (nothing) for so many frames.
                                "skip": 60 keeps the title, then jumps ahead to that many seconds
                                ("keep": 28 keeps the first 28 seconds instead of just the title).
+                               "keeps": "0-9 812.5-826" plays everything but keeps only those seconds, one after another,
+                               for a long game. Times in "moments" are then seconds of what was kept
                                "steps": "steps.txt" reads them from a file beside this one (tools/plans writes those),
                                and "left": "A" sets the left difficulty switch
     story                      three lines: "say" is spoken (and shown, unless there is a "show")
@@ -45,6 +47,8 @@ changed are remade. In it:
     linger                     how many seconds longer the big moment stays up, for words that take time to read. The title
                                waits for it, and is up for that much less
 
+A trailer for one of the Cartridge Worlds has "world" and "beats" in place of "rom", "story" and "cards": see tools/world.py.
+
 A trailer that is not for one game can leave the formula, and lay out its own film:
 
     shots                      every shot, as tools/trailer.py takes them. "rom", "cards" and "story" can then be left out
@@ -55,6 +59,7 @@ A trailer that is not for one game can leave the formula, and lay out its own fi
 import hashlib, json, os, pathlib, shutil, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw
+import world
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 B = ROOT / "build"
@@ -108,6 +113,8 @@ def moments(name, meta):
 
 
 def lines(g):
+    if "world" in g:
+        return world.said(g)
     if "say" in g:
         return {k: words for k, (_, words) in g["say"].items()}
     said = {f"story{i}": s["say"] for i, s in enumerate(g["story"])}
@@ -142,6 +149,15 @@ def art(name, g):
     """Cut each picture to the shape of the screen."""
     out = B / "art" / name
     out.mkdir(parents=True, exist_ok=True)
+    if "world" in g:                                 # its paintings are in the worlds' own repo
+        for a in world.pictures(g):
+            im = Image.open(ROOT.parent / "cartridge-world" / "art-src" / f"{a.split('~')[0]}.png").convert("RGB")
+            im = im.crop((8, 8, im.width - 8, im.height - 20))          # rough edges, and a scrawl in the corner
+            h = min(im.height, im.width * 9 / 16)
+            w, y = h * 16 / 9, (im.height - h) * g.get("crop", {}).get(a, 0.4)
+            x = (im.width - w) / 2
+            im.resize((1920, 1080), Image.LANCZOS, box=(x, y, x + w, y + h)).save(out / f"{a}.png")
+        return
     for i, a in enumerate(g["art"]):
         a = a if isinstance(a, dict) else {"file": a}
         im = Image.open(paint(out, i, a) if "paint" in a else ROOT / a["file"]).convert("RGB")
@@ -166,7 +182,7 @@ def music(name, g):
         if done or not f.exists():
             engine = os.environ.get("MUSIC_ENGINE", "stable-audio")
             with open(out / "composed.log", "w") as log:
-                run("canturia", "topic", "-g", m["genre"], "--instrumental", "-e", engine, "-t", "56", "-o", f, "--", f"{m['about']}. {END}", stdout=log, stderr=log)
+                run("canturia", "topic", "-g", m["genre"], "--instrumental", "-e", engine, "-t", "56", "-o", f, "--", f"{m['about']}. {m.get('ending', END)}", stdout=log, stderr=log)
             if done:
                 done()
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", "8000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
@@ -256,7 +272,7 @@ def seconds(f):
 
 def captions(name, g, at):
     stamp = lambda t: f"00:{int(t // 60):02d}:{t % 60:06.3f}"
-    said, starts, rows = {**lines(g), "title": g.get("name", g["title"]).replace("\n", " ")}, sorted(at.values()), ["WEBVTT", ""]     # as it is spelled, not as it is said
+    said, starts, rows = {**(world.shown(g) if "world" in g else lines(g)), "title": g.get("name", g["title"]).replace("\n", " ")}, sorted(at.values()), ["WEBVTT", ""]     # as it is spelled, not as it is said
     for k, t in at.items():
         until = min([t + seconds(B / "voice" / name / f"{k}.wav") - 0.3] + [s - 0.05 for s in starts if s > t])
         rows += [f"{stamp(t)} --> {stamp(until)}", said[k], ""]
@@ -283,7 +299,10 @@ def one(name, flags):
     if "--parts" in flags:
         return
     voice(name, g)
-    if "shots" in g:
+    if "world" in g:
+        shots, at, noises = world.cut(name, g, {k: seconds(B / "voice" / name / f"{k}.wav") - 0.5 for k in lines(g)})     # half a second of quiet is added to each
+        spec = {"title": g["title"], "length": world.LENGTH, "music": score, "voice_at": [[t, f"{name}/{k}"] for k, t in at.items()], "noises": noises, "shots": shots}
+    elif "shots" in g:
         at = {k: t for k, (t, _) in g["say"].items()}
         spec = {"title": g["title"], "length": g["length"], "music": score, "voice_at": [[t, f"{name}/{k}"] for k, t in at.items()], "noises": g["noises"], "shots": g["shots"]}
     else:

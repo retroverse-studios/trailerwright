@@ -1,0 +1,53 @@
+{
+ "world": "chalice-kingdom",
+ "title": "The Chalice\nKingdom",
+ "address": "chalice-kingdom.retroverse.studio",
+ "sub": "Four old cartridges, one kingdom",
+ "beats": [
+  {
+   "art": "chalice-aerial",
+   "say": "Somebody stole a chalice."
+  },
+  {
+   "art": "chalice-1",
+   "say": "A knight went and brought it home."
+  },
+  {
+   "art": "chalice-thread",
+   "say": "That was the happy part.",
+   "wait": 0.4
+  },
+  {
+   "art": "chalice-2",
+   "say": "The kingdom grew rich, and something moved in with the gold."
+  },
+  {
+   "art": "chalice-3",
+   "say": "Then there was only a house on a hill, and the chalice was in three pieces."
+  },
+  {
+   "art": "chalice-4",
+   "say": "Then the house was gone."
+  },
+  {
+   "art": "chalice-cover",
+   "say": "Nobody remembers what is under it.",
+   "wait": 0.3
+  }
+ ],
+ "closing": "chalice-4",
+ "hit": "chalice-2",
+ "over": "chalice-aerial",
+ "music": {
+  "genre": "dark fantasy movie trailer",
+  "about": "epic dark fantasy movie trailer score about a kingdom getting older. Opens very quiet: a single harp and a wooden flute in an empty stone hall"
+ },
+ "crop": {
+  "chalice-4": 0.85,
+  "chalice-3": 0.6,
+  "chalice-cover": 0.05,
+  "chalice-2": 0.35,
+  "chalice-1": 0.55,
+  "chalice-aerial": 0.25
+ }
+}
