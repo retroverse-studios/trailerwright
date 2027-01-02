@@ -66,7 +66,7 @@ def words_layer(shot):
     if big:
         size = shot.get("size", 118)
         colour = PALE if shot.get("caption") else GOLD
-        if shot.get("caption") and len(big) > 34:    # two lines, broken near the middle
+        if shot.get("caption") and len(big) > 34 and "\n" not in big:    # two lines, broken near the middle
             gaps = [i for i, c in enumerate(big) if c == " "]
             i = min(gaps, key=lambda i: abs(i - len(big) / 2))
             big = big[:i] + "\n" + big[i + 1:]

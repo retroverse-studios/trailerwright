@@ -127,3 +127,5 @@ The first cut of SABLON's trailer did a second job. Michael watched it, saw a pl
 **BESTION.** Michael read the script first and said yes. The story is the race for the twelve years, told up to the moment the Rat jumps, and the cartridge has the last word. The studio's server ran out of memory and froze halfway through, so the play was filmed and cut first, with plain cards where the paintings would go. That showed the big moment had thirteen words and a second and a quarter to read them in. A game's file can now hold that shot for longer. Michael watched the film and thought the QR code looked out of place, one white square among the dark screens, so it came out.
 
 It goes out on 5 February 2027, the day before the Chinese New Year. B3/S23 had that day and moved to the end of the list, so no other date changed.
+
+**The Fortune Machines again.** BESTION made nine, so the series trailer was cut again before it goes out. The score did not have to change: the machines are called a little faster, and there is a fifth answer, "They owe you a biscuit." It follows the sandwich.

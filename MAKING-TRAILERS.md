@@ -145,11 +145,11 @@ The first run at the big moment had the ghost catch the player one second after 
 
 If the cartridges change, run the plans again before filming: `python3 -B tools/plans/deep-six.py rail-ghost > trailers/deep-six/rail-ghost.txt`, and the same for `downclimb` and `cloudbase`.
 
-**The Fortune Machines** is one film for eight cartridges, and its script is in [`trailers/fortune-machines/SCRIPT.md`](trailers/fortune-machines/SCRIPT.md). The voice and the music are solemn, and the advice is about sandwiches and coats.
+**The Fortune Machines** is one film for nine cartridges, and its script is in [`trailers/fortune-machines/SCRIPT.md`](trailers/fortune-machines/SCRIPT.md). The voice and the music are solemn, and the advice is about sandwiches and coats.
 
-- **The play.** [`tools/plans/fortune-machines.mjs`](tools/plans/fortune-machines.mjs) shuffles ARCANON until the Tower and the Fool are both on the table, and takes BIORON to a day whose reading has a coat in it. The other six use the plans from their own trailers. HEXON's is held longer on one page, in `hexon.txt`.
+- **The play.** [`tools/plans/fortune-machines.mjs`](tools/plans/fortune-machines.mjs) shuffles ARCANON until the Tower and the Fool are both on the table, and takes BIORON to a day whose reading has a coat in it. BESTION's is a Snake with a friend who owes it a biscuit. The other six use the plans from their own trailers. HEXON's is held longer on one page, in `hexon.txt`.
 - **The words.** Each answer is shown twice, first on its page and then alone, large, with `strip`. A `strip` is measured on the 192 lines the film keeps, not on the 212 in the recording.
-- **The row.** [`tools/plans/fortune-machines.py`](tools/plans/fortune-machines.py) stands the arcade's eight painted cabinets in a line, and its painted dust sheets on the same spots.
+- **The row.** [`tools/plans/fortune-machines.py`](tools/plans/fortune-machines.py) stands the arcade's nine painted cabinets in a line, and its painted dust sheets on the same spots.
 - **The score.** [`tools/plans/fortune-machines-score.py`](tools/plans/fortune-machines-score.py) joins an organ piece in G minor to a fairground piece in G major, and makes the switch, the hum and the coin.
 
 Neither Cartwright's page nor Cartridge Worlds' has a painting at the top, so each gets a "Watch the trailer" button in its row of buttons, and the film plays in place of the big picture below: the tab carousel on Cartwright's page, the map on the Cartridge Worlds hub. The hub is written by `tools/build.py` in that repo, which makes the button itself from `"trailer"` in `worlds/hub.json`; `place.py` only copies the files there. The line under the film says there is no cartridge footage in them.

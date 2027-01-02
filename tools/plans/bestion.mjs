@@ -1,14 +1,16 @@
 #!/usr/bin/env node
 // Three turns of the wheel in BESTION, for its trailer.
-//   node build/plans/bestion.mjs ROM SYM
+//   node build/plans/bestion.mjs ROM SYM [biscuit]
 // The first birthday is the console's own, 11 September 1977, which makes it a Snake. Its friend is Pac-Man, 22 May 1980, a Monkey.
 // The last is 5 February 1985, a Rat that many lists call an Ox, and the wheel is left to stop by itself.
+// "biscuit" is the series trailer's: the same Snake, and a friend born in June 1978, a Horse whose element is earth. Fire feeds
+// earth, so the friend owes the Snake a biscuit.
 // The steps are printed, and what is on the screen, and when, goes to stderr.
 import fs from 'node:fs';
 import { makeConsole } from '../../app/console.js';
 import { written } from './written.mjs';
 
-const [romFile, symFile] = process.argv.slice(2), rom = new Uint8Array(fs.readFileSync(romFile));
+const [romFile, symFile, biscuit] = process.argv.slice(2), rom = new Uint8Array(fs.readFileSync(romFile));
 const at = Object.fromEntries(fs.readFileSync(symFile, 'utf8').split('\n').map((l) => l.match(/^(\S+)\s+([0-9a-f]{4})/)).filter(Boolean).map((m) => [m[1], parseInt(m[2], 16)]));
 const TITLE = 0, DATES = 1, QR = 3, DATE = 0, SPIN = 2, READ = 3, MENU = 4, PHONE = 1, FRIEND = 2, ANOTHER = 4;
 
@@ -42,6 +44,13 @@ function wheel(animal) {
 const page = (look, what) => { press('fire'); until(drawn, 'the words'); note(`  ${what}`); see(look); };
 function choose(i) { until(() => p('state') === MENU && drawn(), 'the menu'); see(24); while (p('pick') !== i) press('down', 14); see(16); press('fire'); }
 
+if (biscuit) {
+  see(330); note('the title'); press('fire'); ready(); set(11, 9, 1977, 4); see(30);
+  wheel('SNAKE'); see(60); for (const k of [1, 2, 3, 4]) page(20, `page ${k}`);
+  choose(FRIEND); ready(); set(16, 6, 1978, 3); see(40); note('a friend, 16 June 1978');
+  wheel('HORSE'); see(60); page(60, 'something to try'); page(300, 'THEY OWE YOU A BISCUIT');
+  console.log(written(held)); process.exit(0);
+}
 see(330); note('the title'); press('right'); see(70); note('  you and a friend'); press('left'); see(80); note('a coin'); press('fire');
 ready(); note('the birthday'); set(11, 9, 1977, 6); see(70); note('  is 11 Sep 1977');
 wheel('SNAKE'); see(150); page(190, 'what it is good at'); page(190, 'what gets it into trouble'); page(170, 'its element'); page(10, 'what next');

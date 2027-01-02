@@ -5,62 +5,70 @@
  "say": {
   "shut": [
    2.9,
-   "The arcade is shut. Eight machines stand in the dark."
+   "The arcade is shut. Nine machines stand in the dark."
   ],
   "coin": [
    7.4,
    "Then somebody finds a coin."
   ],
   "numbers": [
-   10.95,
+   10.9,
    "Numbers."
   ],
   "stars": [
-   12.7,
+   12.3,
    "Stars."
   ],
   "cards": [
-   14.45,
+   13.7,
    "Cards."
   ],
   "coins": [
-   16.2,
+   15.1,
    "Coins."
   ],
   "more": [
-   17.9,
+   16.5,
    "More cards."
   ],
   "runes": [
-   19.7,
+   17.9,
    "Runes."
   ],
   "sand": [
-   21.45,
+   19.3,
    "Sand."
   ],
+  "animals": [
+   20.7,
+   "Animals."
+  ],
   "sure": [
-   23.2,
+   22.1,
    "And one very sure computer."
   ],
   "ask": [
-   26.0,
+   24.85,
    "Ask them anything."
   ],
   "dog": [
-   28.35,
+   27.1,
    "Take the dog."
   ],
   "sandwich": [
-   30.85,
+   29.4,
    "Bring a sandwich."
   ],
+  "biscuit": [
+   31.7,
+   "They owe you a biscuit."
+  ],
   "coat": [
-   33.3,
+   33.95,
    "Put a coat on early."
   ],
   "borrow": [
-   35.6,
+   36.1,
    "Borrow a coat."
   ],
   "title": [
@@ -75,7 +83,7 @@
  "noises": [
   {
    "kind": "boom",
-   "at": 25.9,
+   "at": 24.75,
    "volume": 0.6
   },
   {
@@ -103,13 +111,13 @@
   {
    "at": 2.5,
    "art": "fortune-machines/0",
-   "over": "THE ARCADE IS SHUT. EIGHT MACHINES STAND IN THE DARK",
+   "over": "THE ARCADE IS SHUT.\nNINE MACHINES STAND IN THE DARK",
    "caption": true,
    "size": 66,
    "y": 0.79,
    "zoom": [
     1.0,
-    1.1
+    1.04
    ],
    "in": "fade",
    "in_time": 0.8
@@ -144,7 +152,7 @@
    "in": "flash"
   },
   {
-   "at": 12.5,
+   "at": 12.15,
    "clip": "fortune-machines-astron/play",
    "from": 31.0,
    "focus": [
@@ -158,7 +166,7 @@
    ]
   },
   {
-   "at": 14.25,
+   "at": 13.55,
    "clip": "fortune-machines-arcanon/play",
    "from": 47.1,
    "focus": [
@@ -172,7 +180,7 @@
    ]
   },
   {
-   "at": 16.0,
+   "at": 14.95,
    "clip": "fortune-machines-hexon/play",
    "from": 80.3,
    "focus": [
@@ -186,7 +194,7 @@
    ]
   },
   {
-   "at": 17.75,
+   "at": 16.35,
    "clip": "fortune-machines-esperon/play",
    "from": 14.0,
    "focus": [
@@ -200,7 +208,7 @@
    ]
   },
   {
-   "at": 19.5,
+   "at": 17.75,
    "clip": "fortune-machines-runon/play",
    "from": 46.0,
    "focus": [
@@ -214,7 +222,7 @@
    ]
   },
   {
-   "at": 21.25,
+   "at": 19.15,
    "clip": "fortune-machines-sablon/play",
    "from": 42.0,
    "focus": [
@@ -228,7 +236,21 @@
    ]
   },
   {
-   "at": 23.0,
+   "at": 20.55,
+   "clip": "fortune-machines-bestion/play",
+   "from": 25.55,
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 21.95,
    "clip": "fortune-machines-bioron/play",
    "from": 4.0,
    "focus": [
@@ -242,13 +264,13 @@
    ]
   },
   {
-   "at": 25.9,
+   "at": 24.75,
    "card": "ASK THEM ANYTHING",
    "size": 120,
    "in": "flash"
   },
   {
-   "at": 27.5,
+   "at": 26.35,
    "clip": "fortune-machines-arcanon/play",
    "from": 71.6,
    "focus": [
@@ -262,7 +284,7 @@
    ]
   },
   {
-   "at": 28.5,
+   "at": 27.25,
    "clip": "fortune-machines-arcanon/play",
    "from": 71.9,
    "strip": [
@@ -280,7 +302,7 @@
    "sound": 0.0
   },
   {
-   "at": 30.0,
+   "at": 28.65,
    "clip": "fortune-machines-sablon/play",
    "from": 65.4,
    "focus": [
@@ -294,7 +316,7 @@
    ]
   },
   {
-   "at": 31.0,
+   "at": 29.55,
    "clip": "fortune-machines-sablon/play",
    "from": 65.5,
    "strip": [
@@ -312,7 +334,39 @@
    "sound": 0.0
   },
   {
-   "at": 32.5,
+   "at": 30.95,
+   "clip": "fortune-machines-bestion/play",
+   "from": 31.0,
+   "focus": [
+    0.5,
+    0.9
+   ],
+   "sound": 0.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "at": 31.85,
+   "clip": "fortune-machines-bestion/play",
+   "from": 31.2,
+   "strip": [
+    0.727,
+    0.843
+   ],
+   "zoom": [
+    1.75,
+    1.81
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sound": 0.0
+  },
+  {
+   "at": 33.25,
    "clip": "fortune-machines-hexon/play",
    "from": 90.95,
    "focus": [
@@ -326,7 +380,7 @@
    ]
   },
   {
-   "at": 33.45,
+   "at": 34.15,
    "clip": "fortune-machines-hexon/play",
    "from": 91.0,
    "strip": [
@@ -344,9 +398,9 @@
    "sound": 0.0
   },
   {
-   "at": 35.0,
+   "at": 35.55,
    "clip": "fortune-machines-runon/play",
-   "from": 55.3,
+   "from": 54.2,
    "focus": [
     0.5,
     0.3
@@ -358,9 +412,9 @@
    ]
   },
   {
-   "at": 35.85,
+   "at": 36.45,
    "clip": "fortune-machines-runon/play",
-   "from": 55.6,
+   "from": 54.9,
    "strip": [
     0.722,
     0.8
@@ -376,7 +430,7 @@
    "sound": 0.0
   },
   {
-   "at": 37.25,
+   "at": 37.85,
    "clip": "fortune-machines-arcanon/play",
    "from": 52.0,
    "focus": [
@@ -391,7 +445,7 @@
    "in": "flash"
   },
   {
-   "at": 37.9,
+   "at": 38.38,
    "clip": "fortune-machines-hexon/play",
    "from": 82.6,
    "focus": [
@@ -406,7 +460,7 @@
    "in": "flash"
   },
   {
-   "at": 38.55,
+   "at": 38.91,
    "clip": "fortune-machines-runon/play",
    "from": 47.0,
    "focus": [
@@ -421,7 +475,7 @@
    "in": "flash"
   },
   {
-   "at": 39.2,
+   "at": 39.44,
    "clip": "fortune-machines-sablon/play",
    "from": 22.0,
    "focus": [
@@ -436,7 +490,7 @@
    "in": "flash"
   },
   {
-   "at": 39.85,
+   "at": 39.97,
    "clip": "fortune-machines-bioron/play",
    "from": 22.9,
    "focus": [
@@ -468,10 +522,10 @@
    "dim": 0.36,
    "zoom": [
     1.0,
-    1.05
+    1.02
    ],
    "over": "THE FORTUNE MACHINES",
-   "small": "EIGHT FORTUNE TELLERS FOR THE ATARI 2600",
+   "small": "NINE FORTUNE TELLERS FOR THE ATARI 2600",
    "size": 170,
    "small_size": 42,
    "in": "flash",
@@ -479,7 +533,7 @@
   },
   {
    "at": 46.5,
-   "card": "PLAY ALL EIGHT FREE IN YOUR BROWSER",
+   "card": "PLAY ALL NINE FREE IN YOUR BROWSER",
    "small": "fortune.retroverse.studio",
    "size": 60,
    "small_size": 46,
@@ -615,6 +669,15 @@
     "steps": "bioron.txt",
     "wander": "_",
     "seconds": 34
+   }
+  },
+  "bestion": {
+   "rom": "../bestion-2600/build/bestion.bin",
+   "cart": "3E",
+   "play": {
+    "steps": "bestion.txt",
+    "wander": "_",
+    "seconds": 35
    }
   }
  }
