@@ -44,6 +44,7 @@ plans: node_modules
 	node build/plans/fortune-machines.mjs bioron ../bioron-2600/build/bioron.bin ../bioron-2600/build/bioron.sym > build/plans/fm-bioron.txt && mv build/plans/fm-bioron.txt trailers/fortune-machines/bioron.txt
 	$(BUNDLE) tools/plans/sablon.mjs && node build/plans/sablon.mjs ../sablon-2600/site/sablon.bin ../sablon-2600/build/sablon.sym > build/plans/sablon.txt && mv build/plans/sablon.txt trailers/sablon/steps.txt
 	$(BUNDLE) tools/plans/bioron.mjs && node build/plans/bioron.mjs ../bioron-2600/build/bioron.bin ../bioron-2600/build/bioron.sym > build/plans/bioron.txt && mv build/plans/bioron.txt trailers/bioron/steps.txt
+	$(BUNDLE) tools/plans/bestion.mjs && node build/plans/bestion.mjs ../bestion-2600/build/bestion.bin ../bestion-2600/build/bestion.sym > build/plans/bestion.txt && mv build/plans/bestion.txt trailers/bestion/steps.txt
 	$(BUNDLE) tools/plans/runon.mjs && node build/plans/runon.mjs ../runon-2600/site/runon.bin ../runon-2600/build/runon.sym > build/plans/runon.txt && mv build/plans/runon.txt trailers/runon/steps.txt
 	$(BUNDLE) tools/plans/points-and-crossings.mjs && node build/plans/points-and-crossings.mjs ../points-and-crossings/build/points.bin ../points-and-crossings/build/points.sym 5 5 > build/plans/points-and-crossings.txt && mv build/plans/points-and-crossings.txt trailers/points-and-crossings/steps.txt
 	python3 -B tools/plans/please-go-on.py > build/plans/please-go-on.txt && mv build/plans/please-go-on.txt trailers/please-go-on/steps.txt

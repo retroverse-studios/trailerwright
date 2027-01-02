@@ -47,7 +47,8 @@
   ["esperon", "ESPERON", "A fox has already read your letter", "https://esperon-2600.retroverse.studio/"],
   ["sablon", "SABLON", "Poke the sand, and the Judge will see you now", "https://sablon-2600.retroverse.studio/"],
   ["bioron", "BIORON", "Three waves set out on the day you were born", "https://bioron-2600.retroverse.studio/"],
-  ["runon", "RUNON", "One squirrel carries all the messages, and it has one for you", "https://runon-2600.retroverse.studio/"]]},
+  ["runon", "RUNON", "One squirrel carries all the messages, and it has one for you", "https://runon-2600.retroverse.studio/"],
+  ["bestion", "BESTION", "Your Chinese horoscope, and the Ox would like a word", "https://bestion-2600.retroverse.studio/"]]},
  {"group": "Labs and life", "films": [
   ["hands-on-labs", "The Hands-on Labs", "Four labs, and four things to guess", "https://hands-on-labs.retroverse.studio/", {"go": "See all four"}],
   ["b3s23", "B3/S23", "Conway's Game of Life, with Red v Blue", "https://b3s23.retroverse.studio/"],

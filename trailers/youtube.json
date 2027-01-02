@@ -269,25 +269,28 @@
   "check": "The description says it is a prototype."
  },
  {
-  "game": "b3s23",
-  "title": "B3/S23: Conway's Game of Life on an Atari 2600 | Trailer",
-  "hook": "7,680 living cells on a 1977 console, with no processor in the cartridge.",
-  "about": "Set down a handful of cells, press the button and stand back. Each one lives or dies by its neighbours, and by nothing else.\n\nThen change the rule and watch the same cells build mazes and coral instead. Or fight over one board: in the duel, red and blue share the rule, and every newborn cell takes the side that most of its parents are on.",
-  "cart": "16K cartridge with 2K of RAM, 1 or 2 players",
-  "url": "https://b3s23.retroverse.studio/",
-  "repo": "b3s23",
-  "playlist": "Labs and life",
+  "game": "bestion",
+  "title": "BESTION: your Chinese horoscope on an Atari 2600 | Trailer",
+  "hook": "Long ago, twelve animals raced across a river, and one of them had a passenger. Find out which animal you are, on an Atari 2600.",
+  "about": "Put in a birthday and a wheel of years begins to turn. Twelve animals go by, slower and slower, and it stops at yours. The cartridge tells you what your animal is good at, what gets it into trouble, and which of the five elements your year has. Then put in a friend, and it reads the two of you together. A code on the screen sends the reading to your phone.\n\nA Chinese year does not begin on 1 January. It begins at the New Year, in January or February, and the cartridge knows the day for every year from 1900 to 2099. If you were born in those weeks, you may have been the wrong animal all your life. In 2027 the New Year is on 6 February, and the year is the Goat's. It is all just for fun.",
+  "cart": "64K cartridge, 1 player",
+  "url": "https://bestion-2600.retroverse.studio/",
+  "repo": "bestion-2600",
+  "playlist": "The Fortune Machines",
   "tags": [
-   "conway's game of life",
-   "game of life",
-   "cellular automata",
-   "6502"
+   "bestion",
+   "chinese horoscope",
+   "chinese zodiac",
+   "chinese new year",
+   "year of the goat",
+   "fortune teller"
   ],
   "thumb": {
-   "words": "B3/S23",
-   "art": 0,
-   "at": 34,
-   "zoom": 1.12
+   "words": "BESTION",
+   "art": 1,
+   "at": 4.0,
+   "zoom": 1.15,
+   "wide": 740
   }
  },
  {
@@ -1360,6 +1363,28 @@
    "at": 28,
    "zoom": 1.18,
    "light": 1.5
+  }
+ },
+ {
+  "game": "b3s23",
+  "title": "B3/S23: Conway's Game of Life on an Atari 2600 | Trailer",
+  "hook": "7,680 living cells on a 1977 console, with no processor in the cartridge.",
+  "about": "Set down a handful of cells, press the button and stand back. Each one lives or dies by its neighbours, and by nothing else.\n\nThen change the rule and watch the same cells build mazes and coral instead. Or fight over one board: in the duel, red and blue share the rule, and every newborn cell takes the side that most of its parents are on.",
+  "cart": "16K cartridge with 2K of RAM, 1 or 2 players",
+  "url": "https://b3s23.retroverse.studio/",
+  "repo": "b3s23",
+  "playlist": "Labs and life",
+  "tags": [
+   "conway's game of life",
+   "game of life",
+   "cellular automata",
+   "6502"
+  ],
+  "thumb": {
+   "words": "B3/S23",
+   "art": 0,
+   "at": 34,
+   "zoom": 1.12
   }
  }
 ]

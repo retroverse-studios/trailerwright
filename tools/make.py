@@ -42,6 +42,8 @@ changed are remade. In it:
     closing                    where the long shot before the big moment starts, if it does not run straight into it
     hit_look                   how the big moment is shown: {"zoom": [3, 3.2], "focus": [0.5, 0.9]} goes in close,
                                and "strip": [0.84, 0.9] shows only that band of the picture, for one line of words
+    linger                     how many seconds longer the big moment stays up, for words that take time to read. The title
+                               waits for it, and is up for that much less
 
 A trailer that is not for one game can leave the formula, and lay out its own film:
 
@@ -236,15 +238,16 @@ def cut(name, g, meta, score):
             clip(35 + i * 0.625, c[7 + i], zoom=[1.05, 1.12], **{"in": "flash"})
         clip(37.5, g.get("closing", hit - LEAD), zoom=[1.0, 1.25], sound=0.6, **{"in": "fade", "in_time": 0.3})
         clip(HIT, hit, **{"zoom": [1.25, 1.05], "sound": 1.2, "in": "flash", **g.get("hit_look", {})})
-    S.append({"at": 42.5, "art": f"{name}/0", "dim": 0.42, "zoom": [1.14, 1.0], "over": g["title"].upper(), "small": g.get("sub", "For the Atari 2600").upper(),
+    name_at = 42.5 + g.get("linger", 0)
+    S.append({"at": name_at, "art": f"{name}/0", "dim": 0.42, "zoom": [1.14, 1.0], "over": g["title"].upper(), "small": g.get("sub", "For the Atari 2600").upper(),
               "size": 150 if "\n" in g["title"] else 230, "small_size": 50, "in": "flash", "out": "fade"})
     S.append({"at": 47.5, "card": g.get("end", "Play it now in your browser").upper(), "small": g["address"], "size": 60, "small_size": 46,
               "in": "fade", "in_time": 0.4, "out": "fade", "out_time": 0.9,
               "foot": "Game footage recorded from the cartridge\n" + g["credit"]})
-    at = {"story0": 8.1, "story1": 15.5, "story2": 19.2, "card0": 22.6, "card1": 26.35, "card2": 30.1, "title": 42.8}
+    at = {"story0": 8.1, "story1": 15.5, "story2": 19.2, "card0": 22.6, "card1": 26.35, "card2": 30.1, "title": round(name_at + 0.3, 2)}
     return {"title": g["title"], "length": LENGTH, "music": score, "voice_at": [[t, f"{name}/{k}"] for k, t in at.items()],
             "noises": [{"kind": "wind", "at": 0, "for": 23, "volume": 0.4}, {"kind": "boom", "at": 22.5, "volume": 0.6}, {"kind": "boom", "at": HIT, "volume": 0.9},
-                       {"kind": "boom", "at": 42.5, "volume": 0.9}, {"kind": "wind", "at": 45.5, "for": 7, "volume": 0.3}], "shots": S}, at
+                       {"kind": "boom", "at": name_at, "volume": 0.9}, {"kind": "wind", "at": 45.5, "for": 7, "volume": 0.3}], "shots": S}, at
 
 
 def seconds(f):
