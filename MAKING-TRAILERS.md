@@ -195,6 +195,20 @@ On a page with a painting across the top, the painting is the poster and gets a 
 
 These commands change files in the games' own repos and commit nothing.
 
+## Putting them on television
+
+```sh
+make tv                   # site/trailers.json, the list for channel 10 in Switchbox
+```
+
+Channel 10 of the television in [Switchbox](https://switchbox.retroverse.studio/) plays every trailer in turn, in a new order each time round. It reads its list from this project's site. After adding or remaking a trailer:
+
+1. Put the trailer in `trailers/gallery.json`, run `make pages`, and push the game's own repo.
+2. When the game's page is online, run `make tv`. It looks at every film where it is published, and names any it cannot find. Those are left out until the next time.
+3. Push this repo. Switchbox picks up the new list within the hour, and needs no change of its own.
+
+The films are the smaller ones from `tools/web.py`, played from the games' own sites, so there is still one copy of each. To try a list before it is published, copy it to `site/` in Switchbox, which uses it on `localhost` only.
+
 ## Putting them on YouTube
 
 ```sh

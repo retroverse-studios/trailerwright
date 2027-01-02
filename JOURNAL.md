@@ -129,3 +129,5 @@ The first cut of SABLON's trailer did a second job. Michael watched it, saw a pl
 It goes out on 5 February 2027, the day before the Chinese New Year. B3/S23 had that day and moved to the end of the list, so no other date changed.
 
 **The Fortune Machines again.** BESTION made nine, so the series trailer was cut again before it goes out. The score did not have to change: the machines are called a little faster, and there is a fifth answer, "They owe you a biscuit." It follows the sandwich.
+
+**On television, 2027-01-02.** The trailers go out on YouTube two a week, and Michael wanted them somewhere they all play now. He thought of the television in Switchbox, with a channel that plays them at random. `make tv` writes the list that channel reads, from the same file as the page of all the trailers, and checks that each film is online.

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Making the trailers · Trailerwright</title>
-<meta name="description" content="How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 43 follow the…">
+<meta name="description" content="How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 47 follow the…">
 <meta name="theme-color" content="#0b0a0c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -19,7 +19,7 @@
 <main class="wrap doc-wrap">
 
 <article class="doc">
-<p>How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 43 follow the formula below and are made by one command. Cartwright and Cartridge Worlds are not games, so each has its own shot list; see <a href="#trailers-that-are-not-for-a-game">Trailers that are not for a game</a>.</p>
+<p>How the trailers for the RetroVerse games are made, with the settings, so that any of them can be made again or changed. The Last Spur trailer came first and was cut by hand. Another 47 follow the formula below and are made by one command. Cartwright and Cartridge Worlds are not games, so each has its own shot list; see <a href="#trailers-that-are-not-for-a-game">Trailers that are not for a game</a>.</p>
 <h2 id="in-short">In short</h2>
 <div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/make.py county-seat            <span class="co"># makes build/county-seat.mp4 and county-seat.vtt</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> watch                                   <span class="co"># every finished trailer on one page</span></span></code></pre></div>
@@ -304,6 +304,10 @@
 <td>Four readings, one from the bone bag, one from the wood and two from the stone. Which stone comes out depends on the frame the button is let go, so while the bag shakes the plan works out which it would be now, and lets go for the one the story needs. A person can only do it by luck</td>
 </tr>
 <tr>
+<td>BESTION</td>
+<td>Three birthdays. The first is the Atari 2600's own, 11 September 1977, a Snake. The second is Pac-Man's, 22 May 1980, a Monkey, and the cartridge calls them a fine pair. The third is 5 February 1985, a Rat that many lists call an Ox. Each time the wheel is left to slow down and stop by itself. Nothing is drawn by chance, so the same birthdays always give the same film</td>
+</tr>
+<tr>
 <td>Points &amp; Crossings</td>
 <td>One run of 104 seconds through all four places and into a second lap, without a crash. It reads what is on the track from the console's memory, goes for coins, bolts and ramps, and steps off a train's track as late as it dares. Twelve starts were tried, and the one used has six bolts and three stars</td>
 </tr>
@@ -333,7 +337,7 @@
 </tbody>
 </table>
 <p>Most trailers cut quickly near the end. A game whose moves take time to see can have <code>"unbroken": true</code>, which shows the last eleven seconds before the title in one shot, with no zoom. Piton uses it, because a swing cannot be read in a one-second shot.</p>
-<p>Other settings: <code>skip</code> and <code>keep</code> leave out the middle of a long game, <code>"left": "A"</code> sets the left difficulty switch (Two Voices needs it for three lanes), <code>focus</code> chooses the part of the picture to keep, and <code>lines</code> shows a game that draws lower on the screen than most.</p>
+<p>Other settings: <code>skip</code> and <code>keep</code> leave out the middle of a long game, <code>"left": "A"</code> sets the left difficulty switch (Two Voices needs it for three lanes), <code>focus</code> chooses the part of the picture to keep, and <code>lines</code> shows a game that draws lower on the screen than most. <code>linger</code> holds the big moment for longer, when its words take time to read, and the title waits for it. BESTION uses 1.5 seconds.</p>
 <h2 id="trailers-that-are-not-for-a-game">Trailers that are not for a game</h2>
 <p><code>shots</code> in a <code>game.json</code> replaces the formula with a shot list of its own, <code>say</code> holds the spoken lines and their times, and <code>also</code> plays more cartridges. The voice, the music, the captions and the big moment at 41.25 seconds work as before. The extra cartridges read their <code>steps</code> files from the trailer's own folder. Three extra kinds of thing can go in the list: <code>film</code> is a full-screen recording of a program, <code>hear</code> puts another clip's sound under a shot, and a <code>blip</code> is one short note.</p>
 <p><strong>Cartwright</strong> (<code>make cartwright-film</code>) shows the app's own starter game made from an empty project. <a href="https://github.com/retroverse-studios/trailerwright/blob/main/tools/plans/cartwright.mjs"><code>tools/plans/cartwright.mjs</code></a> opens the live app in a Chrome with no window and clicks the real grids, menus and buttons. It takes one picture of the page for every frame of film, so the pointer is smooth and the words stay sharp when the camera goes in close. The pointer is drawn on, because that Chrome has none. The cartridges come from the app's own Download ROM button. In the music shot a note is clicked every 14 frames, which is the speed of the tune, so what you hear is what is being drawn. Three more games made with the app's settings are in <code>tools/plans/cartwright.json</code>.</p>
@@ -346,11 +350,11 @@
 <li><strong>The score.</strong> <a href="https://github.com/retroverse-studios/trailerwright/blob/main/tools/plans/deep-six-score.py"><code>tools/plans/deep-six-score.py</code></a> joins two pieces. The first grows for 36 seconds and is cut dead at 40.5. The second is raised a tone, so that the note the first one was built on becomes the home of a major key. <code>"fill": false</code> keeps the silence empty. The pings are the sound the Soundings cartridge makes when it is switched on, and the last one is lower and further off.</li>
 </ul>
 <p>If the cartridges change, run the plans again before filming: <code>python3 -B tools/plans/deep-six.py rail-ghost &gt; trailers/deep-six/rail-ghost.txt</code>, and the same for <code>downclimb</code> and <code>cloudbase</code>.</p>
-<p><strong>The Fortune Machines</strong> is one film for eight cartridges, and its script is in <a href="fortune-machines-script.html"><code>trailers/fortune-machines/SCRIPT.md</code></a>. The voice and the music are solemn, and the advice is about sandwiches and coats.</p>
+<p><strong>The Fortune Machines</strong> is one film for nine cartridges, and its script is in <a href="fortune-machines-script.html"><code>trailers/fortune-machines/SCRIPT.md</code></a>. The voice and the music are solemn, and the advice is about sandwiches and coats.</p>
 <ul>
-<li><strong>The play.</strong> <a href="https://github.com/retroverse-studios/trailerwright/blob/main/tools/plans/fortune-machines.mjs"><code>tools/plans/fortune-machines.mjs</code></a> shuffles ARCANON until the Tower and the Fool are both on the table, and takes BIORON to a day whose reading has a coat in it. The other six use the plans from their own trailers. HEXON's is held longer on one page, in <code>hexon.txt</code>.</li>
+<li><strong>The play.</strong> <a href="https://github.com/retroverse-studios/trailerwright/blob/main/tools/plans/fortune-machines.mjs"><code>tools/plans/fortune-machines.mjs</code></a> shuffles ARCANON until the Tower and the Fool are both on the table, and takes BIORON to a day whose reading has a coat in it. BESTION's is a Snake with a friend who owes it a biscuit. The other six use the plans from their own trailers. HEXON's is held longer on one page, in <code>hexon.txt</code>.</li>
 <li><strong>The words.</strong> Each answer is shown twice, first on its page and then alone, large, with <code>strip</code>. A <code>strip</code> is measured on the 192 lines the film keeps, not on the 212 in the recording.</li>
-<li><strong>The row.</strong> <a href="https://github.com/retroverse-studios/trailerwright/blob/main/tools/plans/fortune-machines.py"><code>tools/plans/fortune-machines.py</code></a> stands the arcade's eight painted cabinets in a line, and its painted dust sheets on the same spots.</li>
+<li><strong>The row.</strong> <a href="https://github.com/retroverse-studios/trailerwright/blob/main/tools/plans/fortune-machines.py"><code>tools/plans/fortune-machines.py</code></a> stands the arcade's nine painted cabinets in a line, and its painted dust sheets on the same spots.</li>
 <li><strong>The score.</strong> <a href="https://github.com/retroverse-studios/trailerwright/blob/main/tools/plans/fortune-machines-score.py"><code>tools/plans/fortune-machines-score.py</code></a> joins an organ piece in G minor to a fairground piece in G major, and makes the switch, the hum and the coin.</li>
 </ul>
 <p>Neither Cartwright's page nor Cartridge Worlds' has a painting at the top, so each gets a "Watch the trailer" button in its row of buttons, and the film plays in place of the big picture below: the tab carousel on Cartwright's page, the map on the Cartridge Worlds hub. The hub is written by <code>tools/build.py</code> in that repo, which makes the button itself from <code>"trailer"</code> in <code>worlds/hub.json</code>; <code>place.py</code> only copies the files there. The line under the film says there is no cartridge footage in them.</p>
@@ -402,11 +406,20 @@
 <p>The poster is one of the trailer's three paintings. <code>"poster": 1</code> in <code>game.json</code> picks the second one. A title card made a poor poster: it is dim, and the play button sits on the words.</p>
 <p>On a page with a painting across the top, the painting is the poster and gets a large play button. On a page with words on one side and a picture on the other, the trailer takes the picture's place, or sits above it. A click plays the film where the hero was, with sound, and there is a button for full screen. When it ends the hero comes back. With scripts off, the link opens the film.</p>
 <p>These commands change files in the games' own repos and commit nothing.</p>
+<h2 id="putting-them-on-television">Putting them on television</h2>
+<div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> tv                   <span class="co"># site/trailers.json, the list for channel 10 in Switchbox</span></span></code></pre></div>
+<p>Channel 10 of the television in <a href="https://switchbox.retroverse.studio/">Switchbox</a> plays every trailer in turn, in a new order each time round. It reads its list from this project's site. After adding or remaking a trailer:</p>
+<ol type="1">
+<li>Put the trailer in <code>trailers/gallery.json</code>, run <code>make pages</code>, and push the game's own repo.</li>
+<li>When the game's page is online, run <code>make tv</code>. It looks at every film where it is published, and names any it cannot find. Those are left out until the next time.</li>
+<li>Push this repo. Switchbox picks up the new list within the hour, and needs no change of its own.</li>
+</ol>
+<p>The films are the smaller ones from <code>tools/web.py</code>, played from the games' own sites, so there is still one copy of each. To try a list before it is published, copy it to <code>site/</code> in Switchbox, which uses it on <code>localhost</code> only.</p>
 <h2 id="putting-them-on-youtube">Putting them on YouTube</h2>
-<div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> youtube              <span class="co"># build/youtube/, one folder for each trailer, and a page to copy the words from</span></span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> youtube              <span class="co"># build/youtube/, one folder for each trailer, and a page to copy the words from</span></span></code></pre></div>
 <p><code>trailers/youtube.json</code> holds the title, the description, the tags and the thumbnail's settings for each trailer. Its order is the order of release, so move an entry and run it again to change the plan. Each trailer's folder then has the full-size film, the captions, the thumbnail and the words. The page lists them with their dates, copies the words with a click, and has the steps for the channel and for each upload.</p>
 <ul>
-<li><strong>The dates.</strong> Two a week, on Tuesdays and Fridays, from 5 January 2027 to 9 July 2027. An entry that has gone out has <code>"posted": "2026-12-22"</code>, and one waiting in YouTube Studio has <code>"scheduled"</code> with its date. The rest take the next free days from <code>START</code> in <code>tools/youtube.py</code>, so after a missed week, move <code>START</code> and run it again.</li>
+<li><strong>The dates.</strong> Two a week, on Tuesdays and Fridays, from 5 January 2027 to 13 July 2027. An entry that has gone out has <code>"posted": "2026-12-22"</code>, and one waiting in YouTube Studio has <code>"scheduled"</code> with its date. The rest take the next free days from <code>START</code> in <code>tools/youtube.py</code>, so after a missed week, move <code>START</code> and run it again.</li>
 <li><strong>The order.</strong> Two Voices went first because it is Christmas carols. Some of the strongest games come next, one of each kind. To a new viewer every game is new, so when a game was made does not count. Each series is spread out, and the same playlist never comes up twice in a row, except that a series trailer goes out just before one of its own games: The Deep Six before Soundings, The Fortune Machines before ASTRON, the Hands-on Labs before the AI Lab, and Keepers before Junction. The first Dot &amp; Dash trailer says another is coming, so The Open World goes after it. Long Haul is last.</li>
 <li><strong>The playlists.</strong> Their titles and descriptions are in <code>trailers/playlists.json</code>, and the page has buttons to copy them. They match the groups on the 2600 site, and each title says what is inside, because somebody searching has not heard of the series.</li>
 <li><strong>The first line.</strong> YouTube shows only the start of a description, so it opens with one sentence about the game and then the link to play it.</li>
@@ -485,6 +498,10 @@
 <tr>
 <td>RUNON</td>
 <td>A tree as tall as the sky, one squirrel with all the messages, and a very long shake of the bag. The big moment is what the message says: "Nobody knows what it means. Really." That is the true answer for the rune PERTHO. <code>hit_look</code> shows only those two lines, large. No rune is shown without its name beside it, and the ones that hate groups misuse are left out</td>
+</tr>
+<tr>
+<td>BESTION</td>
+<td>The race across the river: tracks going down to the water, the Ox with the Rat on its head in a captain's cap, and the Rat jumping for the bank. The captain's cap is from the painting on the box. The closing shot is the wheel slowing down to the Rat, and the big moment is the Rat's advice about the Ox, 13 words long, so <code>linger</code> holds it for 2.75 seconds. An image model asked only for a jump sends the Rat back towards the Ox. Say "from left to right"</td>
 </tr>
 <tr>
 <td>Mawkin</td>

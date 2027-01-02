@@ -72,12 +72,15 @@ youtube:
 # The banner, profile picture and watermark for the channel itself.
 youtube-channel:
 	python3 tools/channel.py
-.PHONY: page-films cartwright-film worlds-pictures youtube youtube-channel roms plans watch trailer draft record voice pages test-pages
+.PHONY: page-films cartwright-film worlds-pictures youtube youtube-channel roms plans watch trailer draft record voice pages tv test-pages
 # The trailers on the games' own pages, and the page of all of them on the 2600 site. Commits nothing.
 pages:
 	python3 tools/web.py
 	python3 tools/place.py
 	python3 tools/gallery.py
+# The list that channel 10 in Switchbox plays from. Run it once the games' pages are online with their trailers, then push this repo.
+tv:
+	python3 tools/tv.py
 test-pages: node_modules
 	node tools/test-pages.mjs live
 	node tools/test-gallery.mjs
