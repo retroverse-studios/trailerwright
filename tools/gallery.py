@@ -41,6 +41,8 @@ for k, g in enumerate(json.loads((ROOT / "trailers" / "gallery.json").read_text(
           </article>""")
     groups.append(f'        <div class="film-group" data-group="{k}">\n        <h2 class="film-h">{html.escape(g["group"])}</h2>\n        <div class="films">\n' + "\n".join(cards) + "\n        </div>\n        </div>")
     pills.append(f'<button class="chip" type="button" aria-pressed="false" data-group="{k}">{html.escape(g["group"])}</button>')
+# The menu is the site's own. The trailers are under Watch and listen.
+nav = (SITE / "_src" / "nav.html").read_text(encoding="utf-8").strip().replace('href="listen.html"', 'href="listen.html" aria-current="page"')
 for f in ("player.css", "player.js"):
     (SITE / "trailer").mkdir(exist_ok=True)
     shutil.copyfile(ROOT / "tools" / "player" / f, SITE / "trailer" / f)
@@ -64,22 +66,7 @@ for f in ("player.css", "player.js"):
 </head>
 <body>
   <div class="stripe" aria-hidden="true"></div>
-  <nav class="nav" aria-label="Main">
-    <div class="container nav-inner">
-      <a class="wordmark" href="./">RetroVerse 2600</a>
-      <div class="nav-links">
-        <a href="./#games">Games</a>
-        <a href="./#listen">Switchbox</a>
-        <a href="trailers.html" aria-current="page">Trailers</a>
-        <a href="./#tools">Make your own</a>
-        <a href="./#reports">Reports</a>
-        <a href="./#read">Book</a>
-        <a href="./#community">Community</a>
-        <a href="https://www.youtube.com/@RetroVerse2600">YouTube</a>
-        <a class="nav-home" href="https://retroverse.studio/">RetroVerse Studios &rarr;</a>
-      </div>
-    </div>
-  </nav>
+  {nav}
   <main>
     <div data-trailer-stage></div>
     <section class="section section-tight">
